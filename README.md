@@ -142,7 +142,7 @@ O `visualizar.py` também abre os planos de uma impressora de wired que não faz
 ## Dados e imagens dos mobis
 
 Os dados de `web/dados/` já vêm prontos no repositório:
-- `wired.json`: o nome em português de cada caixa, os campos da janela dela e o modelo de preset que o editor usa;
+- `wired.json`: o nome em português de cada caixa, os campos da janela dela e o modelo de preset que o editor usa. A lista está atualizada até **20/12/2026**: caixas lançadas depois ainda não aparecem no Editar. Ao atualizar a lista, troque também essa data aqui e nas duas linhas do `web/index.html` que a mostram (na paleta e na tela inicial);
 - `sprites.json` e `sprites/`: as imagens dos mobis, em cada direção e estado, com a posição de cada uma.
 
 As duas ferramentas que geram esses dados leem arquivos que **não estão neste repositório** (o catálogo de caixas do autor e o cache do jogo). Elas ficam aqui para mostrar como os dados são feitos:

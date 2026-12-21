@@ -278,6 +278,7 @@ dl.conf dd { margin: 0; word-break: break-word; }
 #paleta-cats [data-cat="Condição"] { --rc: var(--cnd); } #paleta-cats [data-cat="Seletor"] { --rc: var(--slc); }
 #paleta-cats [data-cat="Extra"] { --rc: var(--xtra); } #paleta-cats [data-cat="Variável"] { --rc: var(--var); }
 #paleta-lista { flex: 1 1 auto; overflow-y: auto; margin: 0 -4px; padding: 0 4px; }
+.pal-data { flex: none; margin: 0; font-size: 11.5px; color: var(--sub); text-align: center; }   /* how recent the wired list is */
 #paleta > p { margin: 0; line-height: 1.5; flex: none; }
 .pal-item { display: flex; align-items: center; gap: 9px; padding: 4px 6px; border-radius: 6px; cursor: pointer; font-size: 13px; line-height: 1.25; }
 .pal-item:hover { background: var(--cartao); }
