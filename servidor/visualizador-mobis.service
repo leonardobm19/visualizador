@@ -1,4 +1,5 @@
-# Furni pictures of the Visualizador de Wired (servidor/mobis.py, with desenho.py and swf_furni.py), behind nginx.
+# Furni pictures of the Visualizador de Wired (servidor/mobis.py, with desenho.py, swf_furni.py and links.py, whose
+# rate limiter it uses), behind nginx.
 # Unlike the short-link service it must reach Habbo's servers (www.habbo.com.br and images.habbo.com) to read the
 # furni list and the furni files; it receives nothing but furni class names. It runs as a user of its own, sees the
 # system read-only and keeps its files only in /var/lib/visualizador-mobis. Needs Pillow (python3-pil).

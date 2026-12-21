@@ -244,7 +244,7 @@ Os modelos estão em `servidor/`:
 Instalação, uma vez só:
 1. copie `servidor/links.py` para `/opt/visualizador-links/` e `servidor/visualizador-links.service` para `/etc/systemd/system/`;
 2. `systemctl daemon-reload && systemctl enable --now visualizador-links`;
-   - para as imagens, copie `servidor/mobis.py`, `desenho.py` e `swf_furni.py` para `/opt/visualizador-mobis/` e `servidor/visualizador-mobis.service` para `/etc/systemd/system/`, e rode `systemctl enable --now visualizador-mobis`;
+   - para as imagens, copie `servidor/mobis.py`, `desenho.py`, `swf_furni.py` e `links.py` (o limite de pedidos vem dele) para `/opt/visualizador-mobis/` e `servidor/visualizador-mobis.service` para `/etc/systemd/system/`, e rode `systemctl enable --now visualizador-mobis`;
 3. cole os blocos do `nginx.exemplo.conf` no `server` do seu site, rode `nginx -t` e recarregue o nginx.
 
 Depois, para enviar cada versão nova, copie `publicar.exemplo.json` para `publicar.local.json`, preencha o endereço do servidor e as pastas, e rode:

@@ -1,5 +1,5 @@
 """Sends the site (web/) to the server and, when they changed, the short-link service (servidor/links.py) and the
-furni picture service (servidor/mobis.py, desenho.py, swf_furni.py).
+furni picture service (servidor/mobis.py, with desenho.py, swf_furni.py and the rate limiter from links.py).
 
     python ferramentas/publicar.py [--simular] [--sem-testes]
 
@@ -62,7 +62,7 @@ UNIM=%(unidade_mobis)s
 if [ -n "$SERVM" ]; then
   mkdir -p "$SERVM"
   MUDOU=
-  for f in mobis.py desenho.py swf_furni.py; do
+  for f in mobis.py desenho.py swf_furni.py links.py; do
     if ! cmp -s "$T/mobis/$f" "$SERVM/$f"; then install -m 644 "$T/mobis/$f" "$SERVM/$f"; MUDOU=1; fi
   done
   if [ -z "$MUDOU" ]; then
@@ -129,7 +129,7 @@ def pacote():
                 n += 1
                 total += os.path.getsize(caminho)
         tar.add(os.path.join(RAIZ, "servidor", "links.py"), arcname="links.py")
-        for f in ("mobis.py", "desenho.py", "swf_furni.py"):
+        for f in ("mobis.py", "desenho.py", "swf_furni.py", "links.py"):
             tar.add(os.path.join(RAIZ, "servidor", f), arcname="mobis/" + f)
     return buf.getvalue(), n, total
 
