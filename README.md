@@ -43,7 +43,7 @@ No painel, em **Exibição**:
 - **Afastar os stacks:** separa os pisos nas duas direções ao mesmo tempo.
 - **Afastar as linhas no X:** separa só as colunas (cada valor de x).
 - **Afastar as linhas no Y:** separa só as fileiras (cada valor de y). Bom para ver uma fileira de variáveis escondida atrás dos stacks.
-- **Transparência em volta do selecionado:** ao selecionar uma caixa, os outros stacks numa área em volta dela ficam transparentes. O padrão é 5 × 5; dá para escolher 3 × 3 até 11 × 11, todos os outros stacks, ou desligar. Os mobis que a caixa escolhe continuam visíveis.
+- **Esconder em volta do selecionado:** ao selecionar uma caixa, os outros stacks numa área em volta dela somem, com os nomes e as marcas, até a seleção acabar. O padrão é 5 × 5; dá para escolher 3 × 3 até 11 × 11, todos os outros stacks, ou não esconder. Os mobis que a caixa escolhe continuam visíveis.
 
 O chão mostra só a grade, do canto do preset em diante, mais a fileira e a coluna das coordenadas.
 

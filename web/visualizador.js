@@ -513,8 +513,6 @@
     if (L && (E.chao || E.editando)) desenharChao(L);
     E.desenhados = [];
     var esc = E.foco, rs = E.sel ? retangulo(E.sel) : null, viuSel = false;
-    // see-through area: every other stack within an area×area square around the selected one (E.area 0 = off)
-    var meia = E.sel && E.area ? (E.area - 1) / 2 : -1;
     var movido = E.editando && E.movendo != null ? E.porId[E.movendo] : null;   // picked up with Alt + click
     var fantasma = E.editando && E.alvo && (E.ferramenta || movido) ? fantasmaDe(movido) : null;
     E.itens.forEach(function (it) {
@@ -527,9 +525,10 @@
         frente = r[0] < rs[0] + rs[2] && rs[0] < r[0] + r[2] && r[1] < rs[1] + rs[3] && rs[1] < r[1] + r[3];
       }
       if (it === E.sel) viuSel = true;
-      var perto = meia >= 0 && (it.x !== E.sel.x || it.y !== E.sel.y) && Math.abs(it.x - E.sel.x) <= meia &&
-        Math.abs(it.y - E.sel.y) <= meia && !(E.ligados && E.ligados.has(it.id));
-      ctx.globalAlpha = it === movido ? 0.3 : apagado ? 0.18 : frente || perto ? 0.22 : 1;
+      // hidden area: the other stacks around the selected box are not drawn (and can't be clicked) while it is
+      // selected; the furni it picks stay (user, 2026-12-21, in place of the see-through layers)
+      if (naArea(it.x, it.y) && !(E.ligados && E.ligados.has(it.id))) return;
+      ctx.globalAlpha = it === movido ? 0.3 : apagado ? 0.18 : frente ? 0.22 : 1;
       if (sp) {
         var src = srcDe(sp.img), c = imagem(src);
         if (c.ok) {
@@ -554,6 +553,11 @@
     if (L && E.coords && (E.chao || E.editando)) desenharCoords(L);
     desenharMarcas();
     if (E.rotulos) desenharNomes();
+  }
+
+  function naArea(x, y) {   // a tile of the hidden area×area square around the selected box (E.area 0 = off); its own tile stays
+    var meia = E.sel && E.area ? (E.area - 1) / 2 : -1;
+    return meia >= 0 && (x !== E.sel.x || y !== E.sel.y) && Math.abs(x - E.sel.x) <= meia && Math.abs(y - E.sel.y) <= meia;
   }
 
   function retangulo(it) {
@@ -688,7 +692,7 @@
   function desenharNomes() {
     if (E.cam.z < 0.45) return;
     Object.keys(E.nomes).forEach(function (k) {
-      var pilha = E.pilhas[k]; if (!pilha || !E.nomes[k]) return;
+      var pilha = E.pilhas[k]; if (!pilha || !E.nomes[k] || naArea(pilha[0].x, pilha[0].y)) return;
       var topo = pilha[pilha.length - 1];
       var d = E.desenhados.find(function (q) { return q.it === topo; });
       var p = mundo(topo.x, topo.y, topo.z);
