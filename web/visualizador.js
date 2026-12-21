@@ -403,10 +403,18 @@
   }
 
   function ordenar() {
+    // Drawing order as one fixed key, so the sort stays consistent: flat furni lying on the floor first (they never cover
+    // anything), then by the front-most tile, height and id. The old rule "flat before non-flat at the same height,
+    // anywhere" made a loop with the tile order and shuffled stacks (user, 2026-12-21: boxes 9-12 of y1:x1 drawn
+    // before boxes 1-8, so a glass top showed in the middle of the stack).
+    function chave(it) {
+      return [it.plano && it.z < 0.01 ? 0 : 1, it.x + it.y + (it.plano ? 0 : it.dx - 1 + it.dy - 1),
+              Math.round(it.z * 100), it.plano ? 0 : 1, it.id];
+    }
+    E.itens.forEach(function (it) { it.ordem = chave(it); });
     E.itens.sort(function (a, b) {
-      var fa = a.x + a.y + (a.plano ? 0 : a.dx - 1 + a.dy - 1), fb = b.x + b.y + (b.plano ? 0 : b.dx - 1 + b.dy - 1);
-      if (a.plano !== b.plano && Math.abs(a.z - b.z) < 0.01) return a.plano ? -1 : 1;
-      return fa - fb || a.z - b.z || a.id - b.id;
+      for (var i = 0; i < a.ordem.length; i++) if (a.ordem[i] !== b.ordem[i]) return a.ordem[i] - b.ordem[i];
+      return 0;
     });
   }
 
