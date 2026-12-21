@@ -1475,8 +1475,10 @@
   }
 
   function pegada(cls, rot) {   // [dx, dy]: the tiles a furni covers in a direction
+    // Habbo: in directions 0 and 4 the furni list's x size runs along the room's x, in 2 and 6 the sizes swap
+    // (the game's own pictures agree: a 2 x 1 fence in direction 0 runs along x).
     var sp = spriteDe(cls), d = sp && sp.dims ? sp.dims : dimsCatalogo(cls) || [1, 1, 0.5];
-    return rot === 0 || rot === 4 ? [d[1], d[0]] : [d[0], d[1]];
+    return rot === 2 || rot === 6 ? [d[1], d[0]] : [d[0], d[1]];
   }
 
   function alturaSob(x, y, dx, dy, fora) {   // the top of the furni under a dx × dy area (furni bigger than a tile count where they reach)
