@@ -127,6 +127,8 @@ body.movendo #tela { cursor: grabbing; }
 .inicio-pontos li:nth-child(3) { border-top-color: var(--cnd); }
 .inicio-pontos b { display: block; color: var(--texto); font-size: 15px; margin-bottom: 4px; }
 .inicio-pe { color: var(--sub); font-size: 12.5px; line-height: 1.7; margin: 22px 0 0; }
+.inicio-pe a { color: var(--acento-2); text-decoration: underline; text-underline-offset: 2px; }
+.inicio-pe a:hover, .inicio-pe a:focus-visible { color: var(--texto); }
 
 /* ---------- side panel ---------- */
 #painel { flex: 0 0 384px; overflow-y: auto; background: var(--painel); border-left: 1px solid var(--borda); padding-bottom: 48px; }

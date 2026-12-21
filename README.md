@@ -1,6 +1,6 @@
 # Visualizador de Wired
 
-**Site:** https://wiredswiki.com/visualizador/
+**Site:** https://wiredswiki.com/visualizador/ · **Código:** https://github.com/leonardobm19/visualizador
 
 Mostra stacks, montagens e quartos de wired do Habbo em 3D, no mesmo ângulo do jogo e com as imagens reais dos mobis. Abre um preset do [G-Presets](https://github.com/sirjonasxx/G-Presets) (o arquivo que o `:ep` salva) e, ao clicar numa caixa, mostra:
 - o nome da caixa;
@@ -230,4 +230,4 @@ Veja o [CONTRIBUTING.md](CONTRIBUTING.md). Em resumo: abra uma issue contando o 
 
 O código está sob a licença [MIT](LICENSE).
 
-As imagens dos mobis e os nomes das caixas são do Habbo (Sulake) e não fazem parte dessa licença. Eles estão aqui como em qualquer fansite, só para mostrar os stacks.
+As imagens dos mobis e os nomes das caixas são do Habbo (Sulake) e não fazem parte dessa licença (veja o [NOTICE](NOTICE)). Eles estão aqui como em qualquer fansite, só para mostrar os stacks.
