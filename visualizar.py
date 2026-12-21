@@ -13,6 +13,10 @@ Options:
     --passos ARQUIVO.json    tutorial steps: [{"titulo": "...", "texto": "...", "marcas": [1, 2], "pisos": ["y2:x5"]}]
     --deslocamento X,Y       room tile of the preset's corner (default 1,1 for plans and presets: the :ip tile
                              is y1:x1; exports from ":ep all" already carry room coordinates: 0,0)
+    --sem-rede               do not fetch from Habbo the pictures of furni the site does not bundle (they stay blocks)
+
+Furni the site does not bundle are drawn from Habbo's own files, as the site's furni service does (servidor/mobis.py),
+and kept in the same local cache folder the local server uses, so each furni is downloaded once.
 
 In a plan, any box, variable or mobi can carry a mark: "marca": {"tipo": "mao", "texto": "..."}. The pointer
 variable and the boxes that use it get a "mao" mark on their own (the server refuses the pointer on print).
@@ -24,11 +28,14 @@ import json
 import os
 import re
 import sys
+import tempfile
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 WEB = os.path.join(AQUI, "web")
 RAIZ = os.path.dirname(AQUI)
 sys.path.insert(0, os.path.join(RAIZ, "impressora-wired"))
+sys.path.insert(0, os.path.join(AQUI, "servidor"))
+RE_GLIFO = re.compile(r"^bc_alpha1_[a-z0-9]+_recolorable$")   # BC letter blocks: the page draws them as letters
 
 TEXTO_PONTEIRO = ("O servidor recusa o Ponteiro na impressão (aviso missing_variable). Abra a caixa e configure à mão: "
                   "alvo Usuário, nome {nome}, Variável de contexto identificadora {ctx}. Pronto.")
@@ -146,7 +153,38 @@ def sha256_csp(texto):
     return "'sha256-%s'" % base64.b64encode(hashlib.sha256(texto.encode("utf-8")).digest()).decode()
 
 
-def embutir(pac):
+def do_habbo(classes, avisar):
+    """{class: sprite entry with data: pictures} for furni drawn from Habbo's files, through the furni service's code
+    and its local cache folder; furni it cannot draw are left out."""
+    if not classes:
+        return {}
+    try:
+        import mobis
+        m = mobis.Mobis(os.path.join(tempfile.gettempdir(), "visualizador-mobis-local"), atualizar=False)
+        if not m.itens or __import__("time").time() - m.lista_em > mobis.LIM["lista_horas"] * 3600:
+            m.atualizar_lista()
+    except Exception as e:   # no network, or the list did not come: the file is made anyway, with blocks
+        avisar("lista de mobis do Habbo não veio (%s): os mobis sem imagem ficam como bloco" % e)
+        return {}
+    saida = {}
+    for cls in classes:
+        try:
+            e = json.loads(m._sprite(m._nome(cls), "visualizar"))
+        except Exception:
+            continue
+        copia = {"dims": e["dims"], "dirs": {}, "nome": e.get("nome", "")}
+        if e.get("dir") is not None:
+            copia["dir"] = e["dir"]
+        for d, estados in e["dirs"].items():
+            copia["dirs"][d] = {}
+            for s_, v in estados.items():
+                raw = open(os.path.join(m.pasta, "img", v["img"]), "rb").read()
+                copia["dirs"][d][s_] = {**v, "img": "data:image/png;base64," + base64.b64encode(raw).decode()}
+        saida[cls] = copia
+    return saida
+
+
+def embutir(pac, rede=True, avisar=print):
     """Standalone HTML: viewer code and style inline, the pictures this preset uses and every box name."""
     sprites_idx = json.load(open(os.path.join(WEB, "dados", "sprites.json"), encoding="utf-8"))
     wired_idx = json.load(open(os.path.join(WEB, "dados", "wired.json"), encoding="utf-8"))
@@ -165,6 +203,9 @@ def embutir(pac):
                     cache[v["img"]] = "data:image/png;base64," + base64.b64encode(raw).decode()
                 copia["dirs"][d][s] = {**v, "img": cache[v["img"]]}
         sprites[cls] = copia
+    if rede:
+        sprites.update(do_habbo([c for c in classes if c not in sprites and c not in wired_idx and not RE_GLIFO.match(c)],
+                                avisar))
     wired = wired_idx   # every box's name and template (~90 KB), so the file can also be edited by hand
     emb = json.dumps({"sprites": sprites, "wired": wired, "pacote": sem_proto(pac)}, ensure_ascii=False, separators=(",", ":"))
     emb = emb.replace("<", "\\u003c")   # no text of a preset can close the script or open a comment in it
@@ -182,13 +223,14 @@ def embutir(pac):
                       lambda m: '<meta http-equiv="Content-Security-Policy" content="%s">' % politica, html)
     if n != 1:
         raise SystemExit("index.html: the Content-Security-Policy meta was not found")
-    html = re.sub(r'(<!--[^>]*-->\s*)?<meta name="vw-links"[^>]*>\s*', '', html)   # no short-link service in a file
+    # a file has no short-link service and no furni picture service
+    html = re.sub(r'(<!--[^>]*-->\s*)?<meta name="vw-(links|mobis)"[^>]*>\s*', '', html)
     html = re.sub(r'<link rel="stylesheet" href="estilo\.css(\?v=[0-9a-f]*)?">', lambda m: "<style>\n" + css + "</style>", html)
     html = html.replace("<!--EMBUTIDO-->", "<script>" + dados_js + "</script>")
     html = re.sub(r'<script src="visualizador\.js(\?v=[0-9a-f]*)?"></script>', lambda m: "<script>" + codigo_js + "</script>", html)
     if re.search(r'<script src="visualizador\.js|<link rel="stylesheet" href="estilo\.css', html):
         raise SystemExit("index.html: the style or script link was not inlined")
-    faltam = [c for c in classes if c not in sprites]
+    faltam = [c for c in classes if c not in sprites and not RE_GLIFO.match(c)]
     return html, faltam
 
 
@@ -204,12 +246,13 @@ def main():
     ap.add_argument("entrada")
     ap.add_argument("--saida"); ap.add_argument("--titulo"); ap.add_argument("--descricao")
     ap.add_argument("--marcas"); ap.add_argument("--passos"); ap.add_argument("--deslocamento")
+    ap.add_argument("--sem-rede", action="store_true")
     args = ap.parse_args()
     pac = montar_pacote(args.entrada, args)
     saida = args.saida or pasta_padrao(args.entrada)
     os.makedirs(saida, exist_ok=True)
     nome = "".join(c for c in pac["titulo"] if c not in '<>:"/\\|?*').strip() or "visual"
-    html, faltam = embutir(pac)
+    html, faltam = embutir(pac, rede=not args.sem_rede)
     caminho_html = os.path.join(saida, nome + ".html")
     open(caminho_html, "w", encoding="utf-8", newline="\n").write(html)
     json.dump(pac, open(os.path.join(saida, nome + ".pacote.json"), "w", encoding="utf-8", newline="\n"), ensure_ascii=False)

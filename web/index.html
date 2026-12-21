@@ -9,9 +9,12 @@
 <meta name="description" content="Veja stacks de wired do Habbo em 3D: abra um preset do G-Presets, leia a configuração de cada caixa, monte à mão e compartilhe por link.">
 <!-- where this copy of the site has its short-link service (servidor/links.py); take the line out if it has none -->
 <meta name="vw-links" content="api/links">
+<!-- where it has its furni picture service (servidor/mobis.py); without it, furni the site has no picture of stay blocks.
+     data-v is the service's VERSAO_DESENHO (ferramentas/versao.py copies it), so browsers drop pictures drawn before -->
+<meta name="vw-mobis" content="api/mobis" data-v="2">
 <title>Visualizador de Wired</title>
 <link rel="icon" href="data:image/png;base64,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">
-<link rel="stylesheet" href="estilo.css?v=ea4d918634">
+<link rel="stylesheet" href="estilo.css?v=a28a8ce7e6">
 </head>
 <body>
 <header id="topo">
@@ -48,18 +51,38 @@
     </div>
     <input id="arquivo" type="file" accept=".json,application/json" hidden>
   </div>
+  <nav class="social" aria-label="Comunidade e código">
+    <a href="https://discord.gg/habbowired" target="_blank" rel="noopener noreferrer" title="Discord da The Wired Faculty" aria-label="Discord da The Wired Faculty"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189z"/></svg></a>
+    <a href="https://github.com/leonardobm19/visualizador" target="_blank" rel="noopener noreferrer" title="Código no GitHub" aria-label="Código no GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a>
+  </nav>
 </header>
 <main>
   <section id="palco">
     <canvas id="tela"></canvas>
     <div id="paleta" hidden>
-      <strong class="paleta-titulo">Caixas e mobis</strong>
-      <input id="paleta-busca" type="search" placeholder="Procurar caixa ou mobi…" autocomplete="off" spellcheck="false">
-      <div id="paleta-cats"></div>
-      <div id="paleta-lista"></div>
-      <p class="sub">Escolha uma caixa e clique no chão ou num stack para colocar em cima. <kbd>Esc</kbd> solta a ferramenta.<br>Como no jogo: <kbd>Alt</kbd> + clique move a caixa, <kbd>Ctrl</kbd> + clique remove.</p>
+      <div class="pal-abas" role="tablist">
+        <button data-aba="wired" class="ativo" role="tab" aria-selected="true">Wired</button>
+        <button data-aba="mobis" role="tab" aria-selected="false">Mobis</button>
+      </div>
+      <div id="pal-wired" class="pal-corpo">
+        <input id="paleta-busca" type="search" placeholder="Procurar caixa…" autocomplete="off" spellcheck="false">
+        <div id="paleta-cats"></div>
+        <div id="paleta-lista"></div>
+      </div>
+      <div id="pal-mobis" class="pal-corpo" hidden>
+        <input id="mobis-busca" type="search" placeholder="Procurar mobi pelo nome…" autocomplete="off" spellcheck="false">
+        <div class="m-filtros">
+          <select id="mobis-cat" aria-label="Categoria"></select>
+          <button id="mobis-bc" aria-pressed="false" title="Mostrar só os mobis do Builders Club">Só BC</button>
+        </div>
+        <div id="mobis-info" class="sub"></div>
+        <div id="mobis-grade"></div>
+        <div id="mobis-detalhe" hidden></div>
+      </div>
+      <p class="sub">Escolha e clique no chão ou num stack para colocar em cima. <kbd>Esc</kbd> solta.<br>Como no jogo: <kbd>Alt</kbd> + clique move, <kbd>Ctrl</kbd> + clique remove.</p>
     </div>
     <div id="aviso-edicao" hidden></div>
+    <div id="carregando" hidden></div>
     <div id="dica" hidden></div>
     <div id="toast" role="alert" hidden><span id="toast-txt"></span><button id="toast-x" title="Fechar" aria-label="Fechar">×</button></div>
     <div id="zoom">
@@ -87,7 +110,9 @@
           <li><b>Monte</b>Ponha as caixas à mão, configure e baixe o preset para imprimir com <code>:ip</code>.</li>
           <li><b>Compartilhe</b>Um link leva o preset inteiro: ninguém precisa trocar arquivo.</li>
         </ul>
-        <p class="inicio-pe">Nada sai do seu computador: o arquivo é lido só no navegador.<br>Projeto de fã, sem ligação com o Habbo ou a Sulake.</p>
+        <p class="inicio-contribuir"><b>Quer contribuir com o projeto?</b> O código é aberto, e toda ajuda é bem-vinda.
+          <a href="https://github.com/leonardobm19/visualizador/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">Clique aqui e veja como</a></p>
+        <p class="inicio-pe">O arquivo é lido só no navegador: ao site vão só os nomes dos mobis sem imagem, para buscar a imagem.<br>Projeto de fã, sem ligação com o Habbo ou a Sulake.</p>
       </div>
     </div>
   </section>
@@ -125,6 +150,6 @@
   </aside>
 </main>
 <!--EMBUTIDO-->
-<script src="visualizador.js?v=4b0b876747"></script>
+<script src="visualizador.js?v=14a88cf066"></script>
 </body>
 </html>

@@ -1,6 +1,8 @@
 # Visualizador de Wired
 
-**Site:** https://wiredswiki.com/visualizador/ · **Código:** https://github.com/leonardobm19/visualizador
+**Site:** https://wiredswiki.com/visualizador/ · **Código:** https://github.com/leonardobm19/visualizador · **Discord:** [The Wired Faculty](https://discord.gg/habbowired), para tirar dúvidas de wired
+
+Quer contribuir? Veja o [CONTRIBUTING.md](CONTRIBUTING.md).
 
 Mostra stacks, montagens e quartos de wired do Habbo em 3D, no mesmo ângulo do jogo e com as imagens reais dos mobis. Abre um preset do [G-Presets](https://github.com/sirjonasxx/G-Presets) (o arquivo que o `:ep` salva) e, ao clicar numa caixa, mostra:
 - o nome da caixa;
@@ -8,7 +10,7 @@ Mostra stacks, montagens e quartos de wired do Habbo em 3D, no mesmo ângulo do 
 - a configuração, com os mesmos campos da janela do jogo;
 - os mobis que ela escolhe, ligados por linhas no desenho.
 
-Também dá para **montar à mão**, sem arquivo nenhum: escolher as caixas, empilhar, configurar e baixar como preset. E dá para **compartilhar por link**: o link leva o preset inteiro, e ninguém precisa trocar arquivo.
+Também dá para **montar à mão**, sem arquivo nenhum: escolher as caixas wired e qualquer mobi de chão do Habbo, empilhar, configurar e baixar como preset. E dá para **compartilhar por link**: o link leva o preset inteiro, e ninguém precisa trocar arquivo.
 
 *English: a 3D viewer and editor for Habbo wired stacks. It opens G-Presets presets in the browser, explains each box's settings, lets you build stacks by hand and share them by link. The interface is in Brazilian Portuguese. Code under the MIT licence.*
 
@@ -16,7 +18,7 @@ Também dá para **montar à mão**, sem arquivo nenhum: escolher as caixas, emp
 
 ## Rodar no seu computador
 
-Precisa só do Python 3.8 ou mais novo. Na pasta do projeto:
+Precisa do Python 3.8 ou mais novo e, para desenhar os mobis, do [Pillow](https://pypi.org/project/pillow/) (`pip install pillow`). Na pasta do projeto:
 
 ```
 python ferramentas/servidor.py
@@ -24,7 +26,7 @@ python ferramentas/servidor.py
 
 Depois abra `http://localhost:8767/`. Para ver um exemplo: `http://localhost:8767/?p=exemplos/ponteiro-de-variavel.json`.
 
-O servidor local manda o navegador conferir cada arquivo antes de usar a cópia guardada, manda os mesmos cabeçalhos de segurança do site publicado e responde os links curtos numa pasta temporária.
+O servidor local manda o navegador conferir cada arquivo antes de usar a cópia guardada, manda os mesmos cabeçalhos de segurança do site publicado e responde os links curtos e as imagens dos mobis, guardando os dois numa pasta temporária.
 
 ## O que tem aqui
 
@@ -32,7 +34,7 @@ O servidor local manda o navegador conferir cada arquivo antes de usar a cópia 
 |---|---|
 | `web/` | O site: `index.html`, `visualizador.js`, `estilo.css` e os dados em `web/dados/`. É estático e não usa biblioteca nenhuma. |
 | `visualizar.py` | Gera uma vista em **arquivo único**: um `.html` com tudo dentro, que abre com dois cliques e sem internet. |
-| `servidor/` | O serviço de links curtos (`links.py`) e os modelos para instalar no servidor. |
+| `servidor/` | Os serviços do site: links curtos (`links.py`) e imagens dos mobis (`mobis.py`, que usa `desenho.py` e `swf_furni.py`), com os modelos para instalar no servidor. |
 | `ferramentas/` | Servidor local, testes, publicação e as ferramentas que geram os dados. |
 
 ## Ver o que está atrás
@@ -54,7 +56,9 @@ Ao clicar numa caixa, o painel mostra a configuração do mesmo jeito que o modo
 ## Montar à mão (botão Editar)
 
 1. **Novo** começa do zero; **Editar** também funciona em cima de um preset aberto.
-2. Na paleta da esquerda, escolha uma caixa (por categoria ou pela busca) e clique no chão. Clicar num stack põe a caixa em cima dele. A ferramenta continua ativa para pôr várias; **Esc** solta.
+2. Na paleta da esquerda, escolha o que colocar e clique no chão. Clicar num stack põe em cima dele. A ferramenta continua ativa para pôr várias; **Esc** solta.
+   - **Aba Wired:** as caixas, por categoria ou pela busca.
+   - **Aba Mobis:** qualquer mobi de chão do Habbo, com o ícone do jogo. Procure pelo nome (sem precisar de acento) ou pelo nome de classe, filtre por categoria ou só os BC, e use "Usados por último" para voltar aos mobis recentes. Ao escolher um mobi, o cartão de baixo mostra o tamanho, a altura e as cores; **Girar** escolhe a direção em que ele vai entrar. Mobis maiores que um piso ocupam todos os pisos deles, e o que for posto em cima fica na altura certa.
 3. Clique numa caixa para configurar no painel:
    - nome do stack, texto, atraso, opções;
    - **variáveis por nome**: a caixa de variável ganha um nome, e as caixas que usam variável (Mudar Valor, Dar, Condição, Texto de variável, Ponteiro) escolhem esse nome numa lista;
@@ -62,7 +66,7 @@ Ao clicar numa caixa, o painel mostra a configuração do mesmo jeito que o modo
    - Mandar Sinal: uma vez, para cada mobi ou para cada usuário;
    - **mobis escolhidos**: "Escolher no desenho" e clique nos mobis (de novo para tirar);
    - uma anotação livre e a marca (vermelho, amarelo, azul) com o texto.
-4. **Subir/Descer** troca a ordem na pilha, **x±1/y±1** move o stack inteiro, **Girar**, **Apagar** (ou Delete). **Ctrl+Z** desfaz.
+4. **Subir/Descer** troca a ordem na pilha, **x±1/y±1** move o stack inteiro, **Girar** (passa só pelas direções que o mobi tem), **Apagar** (ou Delete). **Ctrl+Z** desfaz.
    - **Atalhos do jogo:** **Alt + clique** pega a caixa, que passa a seguir o mouse; o clique seguinte solta no piso ou em cima do stack de destino, e as caixas que estavam em cima dela descem (**Esc** cancela). **Ctrl + clique** remove a caixa. Com a tecla apertada, a caixa sob o mouse fica azul (mover) ou vermelha (remover).
 5. No botão **Exportar**, no topo:
    - **Preset do G-Presets**: vai para a pasta `presets` do G-Presets e é impresso com `:ip`. O canto do que está na tela vira o piso do `:ip`, então uma exportação `:ep` de um quarto também sai como preset normal;
@@ -129,6 +133,9 @@ Aceita presets e exportações do G-Presets e pacotes do próprio visualizador.
   - Cada passo destaca as caixas e os pisos dele e apaga o resto.
   - As setas do teclado avançam e voltam.
 - `--descricao`, `--deslocamento X,Y`: o deslocamento é o piso do quarto onde fica o canto do preset.
+- `--sem-rede`: não busca no Habbo as imagens dos mobis que o site não traz; eles ficam como bloco.
+
+Os mobis que não estão em `web/dados/` são desenhados a partir dos arquivos do Habbo, pelo mesmo código do serviço de imagens, e entram no `.html`. Eles ficam guardados na mesma pasta temporária do servidor local, então cada mobi é baixado uma vez só.
 
 O `visualizar.py` também abre os planos de uma impressora de wired que não faz parte deste repositório. Ela só é usada quando a pasta `impressora-wired` está ao lado desta; sem ela, o resto funciona igual.
 
@@ -139,10 +146,24 @@ Os dados de `web/dados/` já vêm prontos no repositório:
 - `sprites.json` e `sprites/`: as imagens dos mobis, em cada direção e estado, com a posição de cada uma.
 
 As duas ferramentas que geram esses dados leem arquivos que **não estão neste repositório** (o catálogo de caixas do autor e o cache do jogo). Elas ficam aqui para mostrar como os dados são feitos:
-- `ferramentas/extrair_sprites.py` lê os `.swf` que o cliente do Habbo guarda em `%LOCALAPPDATA%\Microsoft\Windows\INetCache` e monta cada mobi igual ao quarto. Precisa do [Pillow](https://pypi.org/project/pillow/). A biblioteca só cresce: para incluir mobis novos, entre no jogo num quarto que tenha esses mobis e rode o script de novo.
+- `ferramentas/extrair_sprites.py` lê os `.swf` que o cliente do Habbo guarda em `%LOCALAPPDATA%\Microsoft\Windows\INetCache` e monta cada mobi igual ao quarto. Precisa do [Pillow](https://pypi.org/project/pillow/). A biblioteca só cresce: para incluir mobis novos, entre no jogo num quarto que tenha esses mobis e rode o script de novo. Depois de mudar o desenho (`servidor/desenho.py`), `--refazer` desenha de novo só os mobis que já estão nela.
 - `ferramentas/info_wired.py` gera o `wired.json`.
 
-Um mobi que ainda não está na biblioteca aparece como um bloco simples, com a cor do mobi quando é recolorível.
+### Serviço de imagens (`servidor/mobis.py`)
+
+O site traz pronta só a biblioteca acima. Qualquer outro mobi de chão vem deste serviço, que roda junto do site:
+- **Lista de mobis:** baixa a lista oficial do Habbo Brasil (`furnidata`) e a atualiza uma vez por dia. O menu do Editar recebe uma versão enxuta (nome, tamanho, categoria, BC e cores) com cerca de 200 KB.
+- **Imagens sob demanda:** na primeira vez que alguém pede um mobi, o serviço baixa o arquivo dele do servidor de imagens do Habbo, desenha cada direção e estado (com as cores das variações `*n`) e guarda o resultado. Depois disso, o mobi sai da pasta, sem baixar de novo. Só desenha de novo quando o Habbo publica uma revisão nova do mobi.
+- **Ícones:** usa o ícone do próprio Habbo e, quando ele não existe, uma miniatura do desenho.
+- `x` e `x*0` são o mesmo mobi: o Habbo lista alguns só com `*0`, e o serviço aceita os dois nomes.
+- **Como o desenho segue o jogo** (`servidor/desenho.py`):
+  - a cor 0 de uma variação também pinta (a Lâmpada do Dragão de Fogo é `*0`, vermelha);
+  - um quadro que a animação pede e o arquivo não tem fica sem desenho, como no jogo. Por isso o estado normal das lâmpadas sai sem o fogo, que só existe no estado aceso;
+  - camadas de luz (`ink="ADD"`) somam luz ao que está atrás: o fundo preto delas não vira caixa preta;
+  - uma imagem do arquivo pode ter vários nomes (o Habbo reaproveita a imagem de um quadro em outros), e todos valem.
+- **Versão do desenho:** quando o desenho muda, suba `VERSAO_DESENHO` em `servidor/mobis.py` e rode `ferramentas/versao.py`. O serviço desenha cada mobi de novo, e a página passa a pedir as imagens com `?v=` novo, então o navegador não fica com as antigas guardadas.
+
+Ao abrir um preset, a página pede ao serviço só os mobis que ela não tem. Um mobi que nem o serviço consegue desenhar aparece como um bloco simples do tamanho dele, com a cor do mobi quando é recolorível. Sem o serviço (por exemplo, abrindo o `index.html` direto do disco), o Editar mostra só as caixas wired e os mobis da biblioteca.
 
 ## Aparência
 
@@ -177,6 +198,16 @@ Outros cuidados:
 - limita os links por visitante e o espaço total, e não tem endereço que liste os links;
 - não registra o endereço de quem cria ou abre um link.
 
+**Imagens dos mobis.** O `servidor/mobis.py`:
+- recebe só nomes de classe de mobi, e recusa qualquer nome fora do formato do Habbo;
+- busca arquivos só em `https://www.habbo.com.br` (a lista) e `https://images.habbo.com` (os mobis), segue redirecionamentos só para esses dois endereços e recusa qualquer outro;
+- abre os arquivos do Habbo com limite de tamanho (8 MB por arquivo, 64 MB descompactado, 4096 × 4096 pixels por imagem);
+- limita os desenhos por visitante e no total, desenha no máximo 3 mobis ao mesmo tempo e para de guardar quando a pasta chega a 4 GB;
+- devolve as imagens re-codificadas por ele mesmo, nunca o arquivo do Habbo como veio;
+- não registra o endereço de quem pede.
+
+A página só fica sabendo dos nomes de classe dos mobis sem imagem: o preset em si não sai do navegador.
+
 O visualizador não julga o que as caixas fazem no jogo. Antes de imprimir um preset de outra pessoa, olhe as caixas na vista 3D.
 
 Achou uma falha? Veja o [SECURITY.md](SECURITY.md).
@@ -186,16 +217,20 @@ Achou uma falha? Veja o [SECURITY.md](SECURITY.md).
 ```
 node ferramentas/testar_validacao.js
 python ferramentas/testar_links.py
+python ferramentas/testar_mobis.py
 ```
 
 - O primeiro passa a validação do site nos exemplos (devem abrir sem mudar nada) e em 30 presets quebrados de propósito (devem ser recusados), e confere que a configuração da caixa Web API é apagada. Para testar outros arquivos, passe os caminhos.
 - O segundo sobe o serviço de links curtos numa pasta temporária e confere o que ele aceita e tudo o que deve recusar.
+- O terceiro testa o serviço de imagens sem internet, com um Habbo de mentira: a lista, o desenho e as cores, as falhas, os limites e as respostas HTTP.
 
-Depois de mudar `web/visualizador.js` ou `web/estilo.css`, rode `python ferramentas/versao.py`: ele põe um número de versão nos links do `index.html` (`visualizador.js?v=…`), para o navegador não ficar com a cópia antiga guardada.
+Depois de mudar `web/visualizador.js`, `web/estilo.css` ou o `VERSAO_DESENHO` de `servidor/mobis.py`, rode `python ferramentas/versao.py`: ele põe um número de versão nos links do `index.html` (`visualizador.js?v=…`) e na tag `vw-mobis` (`data-v`), para o navegador não ficar com a cópia antiga guardada.
 
 ## Publicar a sua cópia
 
-O site é a pasta `web/`: basta enviar para qualquer hospedagem estática. Sem o serviço de links curtos, tire a linha `<meta name="vw-links">` do `index.html`, e o botão Encurtar não aparece.
+O site é a pasta `web/`: basta enviar para qualquer hospedagem estática.
+- Sem o serviço de links curtos, tire a linha `<meta name="vw-links">` do `index.html`, e o botão Encurtar não aparece.
+- Sem o serviço de imagens, tire a linha `<meta name="vw-mobis">`: o Editar fica só com as caixas wired e a biblioteca de `web/dados/`.
 
 Para um tutorial que deve ficar fixo no site, ponha o `.pacote.json` em `web/exemplos/` e use o endereço `…/?p=exemplos/<nome>.json`.
 
@@ -204,10 +239,12 @@ Para um tutorial que deve ficar fixo no site, ponha o `.pacote.json` em `web/exe
 Os modelos estão em `servidor/`:
 - `nginx.exemplo.conf`: os blocos `location` do site e do serviço, com os cabeçalhos de segurança. O servidor local manda os mesmos cabeçalhos, então o que é testado aqui é o que vai ao ar.
 - `visualizador-links.service`: o serviço de links curtos no systemd, com um usuário só dele, sem acesso ao resto do servidor e sem acesso à internet.
+- `visualizador-mobis.service`: o serviço de imagens no systemd, também com um usuário só dele. Ele precisa de internet para buscar os arquivos do Habbo e do Pillow (`apt install python3-pil`).
 
 Instalação, uma vez só:
 1. copie `servidor/links.py` para `/opt/visualizador-links/` e `servidor/visualizador-links.service` para `/etc/systemd/system/`;
 2. `systemctl daemon-reload && systemctl enable --now visualizador-links`;
+   - para as imagens, copie `servidor/mobis.py`, `desenho.py` e `swf_furni.py` para `/opt/visualizador-mobis/` e `servidor/visualizador-mobis.service` para `/etc/systemd/system/`, e rode `systemctl enable --now visualizador-mobis`;
 3. cole os blocos do `nginx.exemplo.conf` no `server` do seu site, rode `nginx -t` e recarregue o nginx.
 
 Depois, para enviar cada versão nova, copie `publicar.exemplo.json` para `publicar.local.json`, preencha o endereço do servidor e as pastas, e rode:
@@ -216,7 +253,7 @@ Depois, para enviar cada versão nova, copie `publicar.exemplo.json` para `publi
 python ferramentas/publicar.py
 ```
 
-Ele roda os testes, envia a pasta `web/` e troca a pasta do site de uma vez, guardando a versão anterior ao lado. Se o `links.py` mudou, ele também atualiza o serviço. `--simular` mostra o que seria enviado, sem conectar.
+Ele roda os testes, envia a pasta `web/` e troca a pasta do site de uma vez, guardando a versão anterior ao lado. Se o `links.py` ou os arquivos do serviço de imagens mudaram, ele também os atualiza e reinicia o serviço. `--simular` mostra o que seria enviado, sem conectar.
 
 - **Endereço:** se puder, use um subdomínio só para o visualizador. O rascunho e as marcas ficam guardados por endereço no navegador, e assim um problema num site não alcança o outro. Numa pasta de um site maior (como `…/visualizador/`), os cabeçalhos do modelo valem só para essa pasta.
 - **Só HTTPS**, e sem listagem de pastas (`autoindex off`, que é o padrão).
@@ -224,7 +261,7 @@ Ele roda os testes, envia a pasta `web/` e troca a pasta do site de uma vez, gua
 
 ## Contribuir
 
-Veja o [CONTRIBUTING.md](CONTRIBUTING.md). Em resumo: abra uma issue contando o que quer mudar, mantenha o site sem bibliotecas e rode os dois testes antes de enviar.
+Veja o [CONTRIBUTING.md](CONTRIBUTING.md). Em resumo: abra uma issue contando o que quer mudar, mantenha o site sem bibliotecas e rode os três testes antes de enviar.
 
 ## Licença
 

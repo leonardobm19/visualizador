@@ -1,0 +1,35 @@
+# Furni pictures of the Visualizador de Wired (servidor/mobis.py, with desenho.py and swf_furni.py), behind nginx.
+# Unlike the short-link service it must reach Habbo's servers (www.habbo.com.br and images.habbo.com) to read the
+# furni list and the furni files; it receives nothing but furni class names. It runs as a user of its own, sees the
+# system read-only and keeps its files only in /var/lib/visualizador-mobis. Needs Pillow (python3-pil).
+[Unit]
+Description=Imagens de mobis do Visualizador de Wired
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+ExecStart=/usr/bin/python3 -I /opt/visualizador-mobis/mobis.py --pasta /var/lib/visualizador-mobis --porta 8772 --prefixo /visualizador/api
+DynamicUser=yes
+StateDirectory=visualizador-mobis
+Restart=on-failure
+RestartSec=5
+
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+RestrictNamespaces=yes
+RestrictRealtime=yes
+LockPersonality=yes
+SystemCallArchitectures=native
+CapabilityBoundingSet=
+MemoryMax=800M
+TasksMax=64
+
+[Install]
+WantedBy=multi-user.target

@@ -2,5 +2,7 @@
   "ssh": "usuario@seu-servidor",
   "site": "/var/www/visualizador",
   "servico": "/opt/visualizador-links",
-  "unidade": "visualizador-links"
+  "unidade": "visualizador-links",
+  "servico_mobis": "/opt/visualizador-mobis",
+  "unidade_mobis": "visualizador-mobis"
 }

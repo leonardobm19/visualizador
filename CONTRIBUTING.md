@@ -14,9 +14,10 @@ Abra uma issue contando o que você quer mudar ou o erro que achou. Para um erro
 python ferramentas/servidor.py          # o site em http://localhost:8767/
 node ferramentas/testar_validacao.js    # a validação do que vem de fora
 python ferramentas/testar_links.py      # o serviço de links curtos
+python ferramentas/testar_mobis.py      # o serviço de imagens dos mobis
 ```
 
-Depois de mudar `web/visualizador.js` ou `web/estilo.css`, rode `python ferramentas/versao.py`.
+Depois de mudar `web/visualizador.js`, `web/estilo.css` ou o `VERSAO_DESENHO` de `servidor/mobis.py`, rode `python ferramentas/versao.py`.
 
 Teste no navegador o que você mudou, com um dos exemplos de `web/exemplos/`, e confira se o console não mostra erro.
 

@@ -70,7 +70,10 @@
     cam: { x: 0, y: 0, z: 1 }, espaco: 1, fx: 1, fy: 1, area: 5, rotulos: true, coords: true, chao: true, soMarcados: false,
     sel: null, hover: null, ligados: null, achados: null, foco: null, passo: -1, feitos: {},
     editando: false, ferramenta: null, alvo: null, escolhendo: false, movendo: null, tecla: null, historico: [], cat: 'Ativador',
-    desenhados: [], sujo: true
+    desenhados: [], sujo: true,
+    // furni from the site's picture service: requests on the way ('c') or refused ('x'), names, and the furni menu
+    pedidos: Object.create(null), promessas: Object.create(null), nomeMobi: Object.create(null), chegaram: [], tChegou: null,
+    aba: 'wired', catM: null, catEstado: null, mSel: null, mMax: 60, mBc: false, rotFer: null
   };
 
   /* ---------- loading ---------- */
@@ -359,7 +362,7 @@
     });
     pr.furni.forEach(function (f) {
       var sp = spriteDe(f.className);
-      var dims = sp && sp.dims ? sp.dims : [1, 1, 0.5];
+      var dims = sp && sp.dims ? sp.dims : dimsCatalogo(f.className) || [1, 1, 0.5];
       var r = f.rotation || 0, dx = dims[0], dy = dims[1];
       if (r === 0 || r === 4) { var t = dx; dx = dy; dy = t; }
       var it = { id: f.id, f: f, cls: f.className, x: f.location.x, y: f.location.y, z: +f.location.z || 0, rot: r,
@@ -386,6 +389,7 @@
     ordenar();
     E.sel = selId != null ? E.porId[selId] || null : null;
     E.ligados = ligadosDe(E.sel);
+    buscarImagens();
     E.sujo = true;
   }
 
@@ -411,7 +415,7 @@
     var w = E.wired[cls]; if (w) return w.pt;
     var m = /^bc_alpha1_([a-z0-9]+)_recolorable$/.exec(cls);
     if (m) return m[1] === 'num' ? 'Bloco BC · número' : 'Bloco BC · letra ' + m[1].toUpperCase();
-    return cls;
+    return nomeMobi(cls) || cls;
   }
   function glifoDe(cls, estado) {   // the character a BC letter or number block shows, or null
     var m = /^bc_alpha1_([a-z0-9]+)_recolorable$/.exec(cls); if (!m) return null;
@@ -569,23 +573,30 @@
     return null;
   }
 
-  function caixaFalsa(it, p, apagado) {   // furni without a picture yet: a plain block
-    var h = 14, x = p[0], y = p[1];
+  function caixaFalsa(it, p, apagado) {   // furni without a picture (yet): a plain block over its whole footprint
+    var h = 14, dx = it.dx || 1, dy = it.dy || 1;
+    var c = function (a, b) { var q = mundo(it.x + a - 0.5, it.y + b - 0.5, it.z); return [q[0], q[1] - h]; };
+    var t = c(0, 0), r = c(dx, 0), b = c(dx, dy), l = c(0, dy);   // the top face's corners: top, right, bottom, left
+    var face = function (pts) { ctx.beginPath(); ctx.moveTo(pts[0][0], pts[0][1]); for (var i = 1; i < pts.length; i++) ctx.lineTo(pts[i][0], pts[i][1]); ctx.closePath(); ctx.fill(); };
     ctx.fillStyle = it.cor || (it.w ? '#5b6b85' : '#8a8f7a');
-    ctx.beginPath(); ctx.moveTo(x, y - MEIO_H - h); ctx.lineTo(x + MEIO_W, y - h); ctx.lineTo(x, y + MEIO_H - h); ctx.lineTo(x - MEIO_W, y - h); ctx.closePath(); ctx.fill();
+    face([t, r, b, l]);
     ctx.fillStyle = 'rgba(0,0,0,.25)';
-    ctx.beginPath(); ctx.moveTo(x - MEIO_W, y - h); ctx.lineTo(x, y + MEIO_H - h); ctx.lineTo(x, y + MEIO_H); ctx.lineTo(x - MEIO_W, y); ctx.closePath(); ctx.fill();
+    face([l, b, [b[0], b[1] + h], [l[0], l[1] + h]]);
     ctx.fillStyle = 'rgba(0,0,0,.45)';
-    ctx.beginPath(); ctx.moveTo(x + MEIO_W, y - h); ctx.lineTo(x, y + MEIO_H - h); ctx.lineTo(x, y + MEIO_H); ctx.lineTo(x + MEIO_W, y); ctx.closePath(); ctx.fill();
+    face([r, b, [b[0], b[1] + h], [r[0], r[1] + h]]);
     var dest = destaque(it);
-    if (dest && !apagado) { ctx.strokeStyle = dest[0]; ctx.lineWidth = 2; ctx.stroke(); }
+    if (dest && !apagado) {
+      ctx.strokeStyle = dest[0]; ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.moveTo(t[0], t[1]); ctx.lineTo(r[0], r[1]); ctx.lineTo(b[0], b[1]); ctx.lineTo(l[0], l[1]); ctx.closePath(); ctx.stroke();
+    }
     if (it.glifo != null) {
+      var mx = (t[0] + b[0]) / 2, my = (t[1] + b[1]) / 2 + 6;
       ctx.font = 'bold 15px system-ui, sans-serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
       var cor = corTexto(it.cor);
       ctx.lineWidth = 3; ctx.strokeStyle = cor === '#fff' ? 'rgba(0,0,0,.55)' : 'rgba(255,255,255,.5)';
-      ctx.strokeText(it.glifo, x, y - h + 6); ctx.fillStyle = cor; ctx.fillText(it.glifo, x, y - h + 6);
+      ctx.strokeText(it.glifo, mx, my); ctx.fillStyle = cor; ctx.fillText(it.glifo, mx, my);
     }
-    E.desenhados.push({ it: it, x: x - MEIO_W, y: y - MEIO_H - h, w: 2 * MEIO_W, h: 2 * MEIO_H + h, c: null });
+    E.desenhados.push({ it: it, x: l[0], y: t[1], w: r[0] - l[0], h: b[1] + h - t[1], c: null });
   }
 
   function losango(x, y) {
@@ -694,13 +705,16 @@
 
   function fantasmaDe(movido) {   // where the chosen tool, or the furni being moved, would land: on top of the target tile's pile
     var z = topo(E.alvo.x, E.alvo.y);
-    if (!movido) return { cls: E.ferramenta, x: E.alvo.x, y: E.alvo.y, z: z };
+    if (!movido) {
+      var r = rotacaoInicial(E.ferramenta), pg = pegada(E.ferramenta, r);
+      return { cls: E.ferramenta, rot: r, x: E.alvo.x, y: E.alvo.y, z: alturaSob(E.alvo.x, E.alvo.y, pg[0], pg[1], null) };
+    }
     if (movido.x === E.alvo.x && movido.y === E.alvo.y) z -= alturaDe({ className: movido.cls });   // its own tile: on top of what is left
     return { it: movido, cls: movido.cls, x: E.alvo.x, y: E.alvo.y, z: Math.max(0, z) };
   }
 
   function desenharFantasma(g) {
-    var p = mundo(g.x, g.y, g.z), sp = g.it ? escolherSprite(g.it) : spriteDir(g.cls, 2, null);
+    var p = mundo(g.x, g.y, g.z), sp = g.it ? escolherSprite(g.it) : spriteDir(g.cls, g.rot, null);
     ctx.globalAlpha = 0.6;
     if (sp) {
       var src = srcDe(sp.img), c = imagem(src);
@@ -817,6 +831,7 @@
     if (E.editando && E.ferramenta) {
       var a = it ? { x: it.x, y: it.y } : telaParaPiso(ev.clientX, ev.clientY);
       if (a.x < 0 || a.y < 0 || a.x > LIM.coord || a.y > LIM.coord) return;   // nothing before the :ip corner or too far from it
+      if (E.pedidos[E.ferramenta] === 'c') return;   // its picture is still on the way: placed now, its height would be wrong
       colocar(E.ferramenta, a.x, a.y);
       return;
     }
@@ -1068,6 +1083,305 @@
     E.sujo = true;
   }
 
+  /* ---------- furni from the site's picture service (servidor/mobis.py) and the furni menu ---------- */
+  var RE_IMG_M = /^[0-9a-f]{16}_[0-7]_[0-9]{1,3}\.png$/, RE_CLS_M = /^[A-Za-z0-9_.\-]{1,80}(\*[0-9]{1,4})?$/;
+  var CATS_M = [['', 'Todas as categorias'], ['recentes', 'Usados por último'], ['chair', 'Cadeiras e sofás'], ['table', 'Mesas'],
+    ['bed', 'Camas'], ['shelf', 'Estantes'], ['rug', 'Tapetes'], ['floor', 'Pisos'], ['lighting', 'Luzes'], ['divider', 'Divisórias'],
+    ['gate', 'Portões'], ['games', 'Jogos'], ['music sound_fx', 'Som e música'], ['roller', 'Rolos'], ['teleport', 'Teleportes'],
+    ['trophy', 'Troféus'], ['pets', 'Mascotes'], ['vending_machine', 'Máquinas de itens'],
+    ['wired wired_trigger wired_effect wired_condition wired_add_on', 'Wired'], ['other', 'Outros']];
+  var filaM = [], ativosM = 0;
+
+  function apiMobis() {   // where this copy of the site has its furni service, or null (a one-file view has none)
+    var m = document.querySelector('meta[name="vw-mobis"]');
+    if (!m || !m.content || !/^https?:$/.test(location.protocol)) return null;
+    try { var u = new URL(m.content, baseDoLink()); return u.origin === location.origin ? u.href.replace(/\/+$/, '') : null; } catch (e) { return null; }
+  }
+
+  function versaoMobis() {   // the drawing version of the service's pictures: a new one makes browsers ask again
+    var m = document.querySelector('meta[name="vw-mobis"]'), v = m && m.getAttribute('data-v');
+    return v && /^\d{1,4}$/.test(v) ? '?v=' + v : '';
+  }
+
+  function urlIcone(api, cls) { return api + '/icone/' + encodeURIComponent(cls) + versaoMobis(); }
+
+  function faltaImagem(cls) { return !E.sprites[cls] && !E.wired[cls] && glifoDe(cls, null) == null && RE_CLS_M.test(cls); }
+
+  function entradaMobi(d, api) {   // a sprite entry from the service, checked, with its pictures' addresses; or null
+    if (!ehObj(d) || !Array.isArray(d.dims) || d.dims.length !== 3 || !ehObj(d.dirs)) return null;
+    if (!d.dims.every(function (n) { return typeof n === 'number' && isFinite(n) && n >= 0 && n <= 100; }) || d.dims[0] < 1 || d.dims[1] < 1) return null;
+    var dirs = Object.create(null), n = 0;
+    for (var k in d.dirs) {
+      if (!/^[0-7]$/.test(k) || !ehObj(d.dirs[k])) return null;
+      dirs[k] = Object.create(null);
+      for (var s in d.dirs[k]) {
+        var p = d.dirs[k][s];
+        if (!/^\d{1,3}$/.test(s) || !ehObj(p) || typeof p.img !== 'string' || !RE_IMG_M.test(p.img)) return null;
+        if (![p.ox, p.oy, p.w, p.h].every(function (v) { return Number.isInteger(v) && Math.abs(v) <= 4096; }) || p.w < 1 || p.h < 1) return null;
+        dirs[k][s] = { img: api + '/img/' + p.img, ox: p.ox, oy: p.oy, w: p.w, h: p.h };
+        n++;
+      }
+    }
+    if (!n) return null;
+    return { fonte: 'site', dims: [Math.round(d.dims[0]), Math.round(d.dims[1]), d.dims[2]], dirs: dirs,
+             dir: Number.isInteger(d.dir) && d.dir >= 0 && d.dir <= 7 ? d.dir : null, nome: typeof d.nome === 'string' ? d.nome.slice(0, 120) : '' };
+  }
+
+  function pedirMobi(cls) {   // promise of the furni's sprite entry; the service is asked once per furni
+    if (E.sprites[cls]) return Promise.resolve(E.sprites[cls]);
+    if (E.promessas[cls]) return E.promessas[cls];
+    if (!apiMobis() || !faltaImagem(cls) || E.pedidos[cls] === 'x') return Promise.reject(erroNosso('sem imagem'));
+    E.pedidos[cls] = 'c';
+    var p = E.promessas[cls] = new Promise(function (ok, falha) { filaM.push({ cls: cls, ok: ok, falha: falha }); proximoMobi(); });
+    mostrarCarregando();
+    return p;
+  }
+
+  function proximoMobi() { while (ativosM < 6 && filaM.length) baixarMobi(filaM.shift()); }
+
+  function baixarMobi(t) {
+    var api = apiMobis();
+    ativosM++;
+    fetch(api + '/sprite/' + encodeURIComponent(t.cls) + versaoMobis(), { credentials: 'omit' })
+      .then(function (r) {
+        if (!r.ok) { var e = erroNosso('erro ' + r.status); e.status = r.status; throw e; }
+        return r.json();
+      })
+      .then(function (d) {
+        var e = entradaMobi(d, api);
+        if (!e) throw erroNosso('formato');
+        E.sprites[t.cls] = e;
+        if (e.nome) E.nomeMobi[t.cls] = e.nome;
+        delete E.pedidos[t.cls];
+        E.chegaram.push(t.cls);
+        t.ok(e);
+      })
+      .catch(function (e) {
+        E.pedidos[t.cls] = 'x';
+        // busy or a network hiccup: asked again a minute later; a furni the service cannot draw stays a block
+        if (!e.status || e.status === 429 || e.status >= 500) setTimeout(function () { if (E.pedidos[t.cls] === 'x') delete E.pedidos[t.cls]; }, 60000);
+        t.falha(e);
+      })
+      .then(function () { ativosM--; delete E.promessas[t.cls]; proximoMobi(); chegou(); });
+  }
+
+  function chegou() {   // pictures arrived: the scene is rebuilt once for all of them, not once per furni
+    mostrarCarregando();
+    if (E.tChegou) return;
+    E.tChegou = setTimeout(function () {
+      E.tChegou = null;
+      var vieram = E.chegaram;
+      E.chegaram = [];
+      if (E.pacote && vieram.length) {
+        montar();
+        if (!emUso()) painel();
+      }
+      if (E.editando) { mobisDetalhe(); avisoEdicao(); }
+      E.sujo = true;
+    }, 80);
+  }
+  function emUso() {   // someone is typing in the panel: drawing it again would take the text box away
+    var a = document.activeElement;
+    return !!(a && a.closest && a.closest('#painel') && /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName));
+  }
+
+  function buscarImagens() {   // asks the service for every furni on stage that has no picture
+    if (!apiMobis()) return;
+    var vistos = Object.create(null);
+    E.itens.forEach(function (it) {
+      if (vistos[it.cls]) return;
+      vistos[it.cls] = 1;
+      if (faltaImagem(it.cls) && !E.pedidos[it.cls]) pedirMobi(it.cls).catch(function () {});
+    });
+  }
+
+  function mostrarCarregando() {
+    var n = 0, b = $('carregando');
+    for (var k in E.pedidos) if (E.pedidos[k] === 'c') n++;
+    b.hidden = !n || !E.pacote;
+    if (n) b.textContent = 'Buscando a imagem de ' + n + (n === 1 ? ' mobi…' : ' mobis…');
+  }
+
+  function nomeMobi(cls) {   // the furni's name in the game, when the service, a one-file view or the furni list gave it
+    if (E.nomeMobi[cls]) return E.nomeMobi[cls];
+    var sp = E.sprites[cls];
+    if (sp && typeof sp.nome === 'string' && sp.nome) return sp.nome.slice(0, 120);
+    var m = E.catM && E.catM.porBase[cls.split('*')[0]];
+    return m ? m.nome : '';
+  }
+  function dimsCatalogo(cls) {   // a furni's size from the furni list, while its picture is not here
+    var m = E.catM && E.catM.porBase[cls.split('*')[0]];
+    return m ? [m.x, m.y, 1] : null;
+  }
+
+  function direcoes(cls) {
+    var sp = spriteDe(cls);
+    return sp && sp.dirs ? Object.keys(sp.dirs).map(Number).sort(function (a, b) { return a - b; }) : [];
+  }
+  function rotacaoInicial(cls) {   // the direction a furni is placed in: the one chosen in the menu, the game's default, or its first
+    var ds = direcoes(cls), sp = spriteDe(cls);
+    if (!ds.length) return 0;
+    if (E.ferramenta === cls && E.rotFer != null && ds.indexOf(E.rotFer) >= 0) return E.rotFer;
+    if (sp.dir != null && ds.indexOf(sp.dir) >= 0) return sp.dir;
+    return ds.indexOf(0) >= 0 ? 0 : ds[0];
+  }
+  function proximaDir(cls, r) {   // "Girar": the furni's next direction, skipping the ones it does not have
+    var ds = direcoes(cls);
+    if (ds.length < 2) return (r + 2) % 8;
+    for (var i = 0; i < ds.length; i++) if (ds[i] > r) return ds[i];
+    return ds[0];
+  }
+
+  function recentes() {
+    try {
+      var r = JSON.parse(localStorage.getItem('vw:mobis-recentes') || '[]');
+      return Array.isArray(r) ? r.filter(function (c) { return typeof c === 'string' && RE_CLS_M.test(c); }).slice(0, 24) : [];
+    } catch (e) { return []; }
+  }
+  function lembrarMobi(cls) {
+    var r = recentes().filter(function (c) { return c !== cls; });
+    r.unshift(cls);
+    try { localStorage.setItem('vw:mobis-recentes', JSON.stringify(r.slice(0, 24))); } catch (e) { /* private mode */ }
+  }
+
+  function norm(s) { return String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); }
+
+  function carregarCatalogo() {
+    if (E.catM || E.catEstado === 'c') return;
+    var api = apiMobis();
+    if (!api) { E.catEstado = 'sem'; mobisLista(); return; }
+    E.catEstado = 'c';
+    mobisLista();
+    fetch(api + '/catalogo', { credentials: 'omit' })
+      .then(function (r) { if (!r.ok) throw erroNosso('erro ' + r.status); return r.json(); })
+      .then(function (d) {
+        E.catM = lerCatalogo(d); E.catEstado = 'ok';
+        mobisLista();
+        if (E.pacote) { montar(); if (!emUso()) painel(); }   // names and sizes of furni still without a picture
+      })
+      .catch(function () { E.catEstado = 'erro'; mobisLista(); });
+  }
+
+  function lerCatalogo(d) {   // the furni list from the service, checked value by value
+    if (!ehObj(d) || !Array.isArray(d.m) || !Array.isArray(d.cats) || d.m.length > 40000) throw erroNosso('formato');
+    var cats = d.cats.map(function (c) { return typeof c === 'string' ? c.slice(0, 40) : 'other'; });
+    var inteiro = function (v, a, b, pad) { return Number.isInteger(v) && v >= a && v <= b ? v : pad; };
+    var lista = [], porBase = Object.create(null);
+    d.m.forEach(function (e) {
+      if (!Array.isArray(e) || typeof e[0] !== 'string' || !/^[A-Za-z0-9_.\-]{1,80}$/.test(e[0]) || porBase[e[0]]) return;
+      var nome = typeof e[1] === 'string' && e[1].trim() ? e[1].slice(0, 120) : e[0];
+      var vars = (Array.isArray(e[7]) ? e[7] : []).filter(function (v) { return Array.isArray(v) && Number.isInteger(v[0]) && v[0] >= 0 && v[0] < 10000; })
+        .map(function (v) { return [v[0], typeof v[1] === 'string' && /^[0-9a-f]{6}$/.test(v[1]) ? v[1] : '']; });
+      var outros = (Array.isArray(e[8]) ? e[8] : []).filter(function (s) { return typeof s === 'string'; }).map(function (s) { return s.slice(0, 120); });
+      var m = { base: e[0], nome: nome, nomeN: norm(nome), x: inteiro(e[2], 1, 64, 1), y: inteiro(e[3], 1, 64, 1), cat: cats[e[4]] || 'other', bc: e[5] === 1,
+                dir: inteiro(e[6], 0, 7, 0), vars: vars.length ? vars : null, zero: e[9] === 1,
+                chave: ' ' + norm(nome + ' ' + outros.join(' ')) + ' ' + e[0].toLowerCase().replace(/[_.\-]+/g, ' ') + ' ' + e[0].toLowerCase() };
+      lista.push(m); porBase[m.base] = m;
+    });
+    return { lista: lista, porBase: porBase };
+  }
+
+  function clsVar(m, n) { return n || m.zero ? m.base + '*' + n : m.base; }   // some furni exist only as "base*0", "base*1"…
+
+  function mobisAchados() {   // the furni list after the category, "BC only" and the search words, best matches first
+    var q = norm($('mobis-busca').value.trim()), cat = $('mobis-cat').value, termos = q.split(/[\s*]+/).filter(Boolean), lista;
+    if (cat === 'recentes') {
+      lista = [];
+      var vistos = Object.create(null);
+      recentes().forEach(function (c) { var m = E.catM.porBase[c.split('*')[0]]; if (m && !vistos[m.base]) { vistos[m.base] = 1; lista.push(m); } });
+    } else {
+      var cats = cat ? cat.split(' ') : null;
+      lista = cats ? E.catM.lista.filter(function (m) { return cats.indexOf(m.cat) >= 0; }) : E.catM.lista;
+    }
+    if (E.mBc) lista = lista.filter(function (m) { return m.bc; });
+    if (!termos.length) return lista;
+    var res = [], frase = termos.join(' ');
+    lista.forEach(function (m, i) {
+      var pts = 0;
+      for (var k = 0; k < termos.length; k++) {   // every word must be there; the start of the name counts most
+        var p = m.chave.indexOf(' ' + termos[k]);
+        if (p === 0) pts += 3; else if (p > 0) pts += 2; else if (m.chave.indexOf(termos[k]) > 0) pts += 1; else return;
+      }
+      // the words together, in the order typed: the name itself first, then names that start with them
+      if (m.nomeN === frase) pts += 8; else if (m.nomeN.indexOf(frase) === 0) pts += 4; else if (m.chave.indexOf(' ' + frase) > 0) pts += 2;
+      res.push([pts, i, m]);
+    });
+    res.sort(function (a, b) { return b[0] - a[0] || a[1] - b[1]; });
+    return res.map(function (r) { return r[2]; });
+  }
+
+  function mobisLista() {
+    var box = $('mobis-grade'), info = $('mobis-info');
+    if (E.catEstado !== 'ok') {
+      info.textContent = '';
+      box.innerHTML = '<p class="sub m-aviso">' + (E.catEstado === 'sem' ? 'A lista de mobis do Habbo vem do site: aqui só aparecem as caixas wired e os mobis que vieram com este arquivo.' :
+        E.catEstado === 'erro' ? 'A lista de mobis não carregou. <button data-m="recarregar">Tentar de novo</button>' : 'Carregando a lista de mobis do Habbo…') + '</p>';
+      return;
+    }
+    var achados = mobisAchados(), api = apiMobis(), ult = $('mobis-cat').value === 'recentes' ? recentes() : null;
+    info.textContent = achados.length ? achados.length.toLocaleString('pt-BR') + (achados.length === 1 ? ' mobi' : ' mobis') : '';
+    box.innerHTML = achados.slice(0, E.mMax).map(function (m) {
+      var n = m.vars ? m.vars[0][0] : 0;
+      if (ult) { var r = ult.find(function (c) { return c.split('*')[0] === m.base; }); if (r) n = +(r.split('*')[1] || 0); }
+      return '<button class="m-item' + (E.mSel === m ? ' ativo' : '') + '" data-base="' + esc(m.base) + '" data-n="' + n + '" title="' +
+        esc(m.nome + '\n' + m.base + ' · ' + m.x + ' × ' + m.y + (m.bc ? ' · BC' : '') + (m.vars ? ' · ' + m.vars.length + ' cores' : '')) + '">' +
+        '<img loading="lazy" src="' + esc(urlIcone(api, clsVar(m, n))) + '" alt="">' +
+        '<span>' + esc(m.nome) + '</span>' + (m.vars ? '<i class="m-cores">' + m.vars.length + '</i>' : '') + (m.bc ? '<i class="m-bc">BC</i>' : '') + '</button>';
+    }).join('') + (achados.length > E.mMax ? '<button class="m-mais" data-m="mais">Mostrar mais (' + (achados.length - E.mMax).toLocaleString('pt-BR') + ' restantes)</button>' :
+      achados.length ? '' : '<p class="sub m-aviso">Nenhum mobi encontrado' + (E.mBc ? ' entre os BC' : '') + '.</p>');
+  }
+
+  function mobiDaFerramenta() { return E.mSel && E.ferramenta && E.ferramenta.split('*')[0] === E.mSel.base ? E.mSel : null; }
+
+  function mobisMarcar() {   // the chosen tile, without drawing the list again (its icons and its scroll stay)
+    if (!mobiDaFerramenta()) E.mSel = null;
+    Array.prototype.forEach.call($('mobis-grade').querySelectorAll('.m-item'), function (b) { b.classList.toggle('ativo', !!E.mSel && b.dataset.base === E.mSel.base); });
+    mobisDetalhe();
+  }
+
+  function mobisDetalhe() {
+    var box = $('mobis-detalhe'), m = mobiDaFerramenta();
+    box.hidden = !m;
+    if (!m) { box.innerHTML = ''; return; }
+    var cls = E.ferramenta, sp = E.sprites[cls], est = E.pedidos[cls], api = apiMobis();
+    var pic = sp ? spriteDir(cls, rotacaoInicial(cls), null) : null;
+    var h = '<div class="m-topo"><div class="m-prev"><img src="' + esc(pic ? srcDe(pic.img) : urlIcone(api, cls)) + '" alt=""></div>' +
+      '<div class="m-info"><b>' + esc(nomeMobi(cls) || m.nome) + '</b><span class="mono">' + esc(cls) + '</span><span class="sub">' + m.x + ' × ' + m.y +
+      (m.x * m.y > 1 ? ' pisos' : ' piso') + (sp ? ' · altura ' + String(+sp.dims[2].toFixed(2)).replace('.', ',') : '') + (m.bc ? ' · BC' : '') + '</span></div></div>';
+    if (m.vars) h += '<div class="m-vars" title="Cores">' + m.vars.map(function (v) {
+      var c = clsVar(m, v[0]);
+      return '<button data-var="' + v[0] + '"' + (c === cls ? ' class="ativo"' : '') + ' title="' + esc(c) + '"' +
+        (v[1] ? ' style="--amostra:#' + v[1] + '"' : '') + '><img loading="lazy" src="' + esc(urlIcone(api, c)) + '" alt=""></button>';
+    }).join('') + '</div>';
+    h += '<div class="m-acoes">' + (direcoes(cls).length > 1 ? '<button data-m="girar" title="Direção em que o mobi vai ser colocado">Girar</button>' : '') +
+      '<button data-m="soltar">Soltar</button></div>';
+    h += '<p class="sub">' + (est === 'c' ? 'Carregando a imagem…' : est === 'x' && !sp ? 'Este mobi não tem imagem aqui: ele entra como um bloco do tamanho dele.' :
+      'Clique no chão ou num stack para colocar. <kbd>Esc</kbd> solta.') + '</p>';
+    box.innerHTML = h;
+  }
+
+  function escolherMobi(m, n, trocarCor) {
+    var cls = clsVar(m, n);
+    if (E.ferramenta === cls && !trocarCor) { E.ferramenta = null; E.alvo = null; mobisMarcar(); avisoEdicao(); E.sujo = true; return; }   // a second click puts it down
+    if (E.ferramenta === cls) return;
+    E.movendo = null; document.body.classList.remove('movendo'); E.escolhendo = false;
+    E.mSel = m; E.ferramenta = cls; E.rotFer = null;
+    mobisMarcar(); avisoEdicao(); E.sujo = true;
+    if (!E.sprites[cls]) pedirMobi(cls).then(null, function () {}).then(function () { if (E.ferramenta === cls) { mobisDetalhe(); avisoEdicao(); E.sujo = true; } });
+  }
+
+  function abas() {   // the editor's palette: wired boxes or the furni list
+    var mob = E.aba === 'mobis';
+    $('pal-wired').hidden = mob; $('pal-mobis').hidden = !mob;
+    $('paleta').classList.toggle('largo', mob);
+    Array.prototype.forEach.call(document.querySelectorAll('[data-aba]'), function (b) { b.classList.toggle('ativo', b.dataset.aba === E.aba); b.setAttribute('aria-selected', b.dataset.aba === E.aba); });
+    if (!mob) return;
+    if (!$('mobis-cat').options.length) $('mobis-cat').innerHTML = CATS_M.map(function (c) { return '<option value="' + c[0] + '">' + c[1] + '</option>'; }).join('');
+    if (!E.catM) carregarCatalogo();
+    else if (!$('mobis-grade').children.length) mobisLista();
+    mobisMarcar();
+  }
+
   /* ---------- editor ---------- */
   function editar(ligar) {
     if (!E.pacote && ligar) { novoProjeto(); return; }
@@ -1096,10 +1410,11 @@
   function catDe(cls) { var w = E.wired[cls]; return w ? (CATS.indexOf(w.cat) >= 0 ? w.cat : 'Outros') : 'Outros'; }
 
   function paleta() {
+    abas();
     $('paleta-cats').innerHTML = CATS.map(function (c) { return '<button data-cat="' + c + '"' + (c === E.cat ? ' class="ativo"' : '') + '>' + c + '</button>'; }).join('');
     var q = $('paleta-busca').value.trim().toLowerCase();
     var classes = Object.keys(E.wired).filter(function (c) { return E.wired[c].modelo || /^wf_(antenna|button|upcounter|game_upcounter|label|tile|colortile)/.test(c); });
-    Object.keys(E.sprites).forEach(function (c) { if (!E.wired[c] && !/^(cat|dog|clothing_|badge_display|present_gen|post_it)/.test(c)) classes.push(c); });
+    Object.keys(E.sprites).forEach(function (c) { if (!E.wired[c] && E.sprites[c].fonte !== 'site' && !/^(cat|dog|clothing_|badge_display|present_gen|post_it)/.test(c)) classes.push(c); });
     ['num'].concat(LETRAS_BC).forEach(function (l) { var c = 'bc_alpha1_' + l + '_recolorable'; if (classes.indexOf(c) < 0) classes.push(c); });
     classes = classes.filter(function (c) {
       if (q) return c.toLowerCase().indexOf(q) >= 0 || nomeCls(c).toLowerCase().indexOf(q) >= 0;
@@ -1147,14 +1462,25 @@
     return sp && sp.dims ? sp.dims[2] : 1;
   }
 
-  function topo(x, y) {
+  function pegada(cls, rot) {   // [dx, dy]: the tiles a furni covers in a direction
+    var sp = spriteDe(cls), d = sp && sp.dims ? sp.dims : dimsCatalogo(cls) || [1, 1, 0.5];
+    return rot === 0 || rot === 4 ? [d[1], d[0]] : [d[0], d[1]];
+  }
+
+  function alturaSob(x, y, dx, dy, fora) {   // the top of the furni under a dx × dy area (furni bigger than a tile count where they reach)
     var z = 0;
-    E.pacote.preset.furni.forEach(function (f) { if (f.location.x === x && f.location.y === y) z = Math.max(z, f.location.z + alturaDe(f)); });
+    E.pacote.preset.furni.forEach(function (f) {
+      if (fora && fora(f)) return;
+      var p = pegada(f.className, f.rotation || 0);
+      if (f.location.x < x + dx && x < f.location.x + p[0] && f.location.y < y + dy && y < f.location.y + p[1]) z = Math.max(z, f.location.z + alturaDe(f));
+    });
     return Math.round(z * 1000) / 1000;
   }
 
-  function empilhar(x, y, ordem) {   // puts a tile's furni one on top of the other, in the given order
-    var z = 0;
+  function topo(x, y) { return alturaSob(x, y, 1, 1, null); }
+
+  function empilhar(x, y, ordem) {   // puts a tile's furni one on top of the other, in the given order, over any bigger furni reaching the tile
+    var z = alturaSob(x, y, 1, 1, function (f) { return f.location.x === x && f.location.y === y; });
     ordem.forEach(function (f) { f.location.z = Math.round(z * 1000) / 1000; z += alturaDe(f); });
   }
 
@@ -1173,15 +1499,15 @@
     guardar();
     var pr = E.pacote.preset, id = pr.furni.reduce(function (m, f) { return Math.max(m, f.id); }, 0) + 1;
     var n = pr.furni.filter(function (f) { return f.className === cls; }).length;
-    var f = { rotation: 0, name: cls + '[' + n + ']', className: cls, location: { x: x, y: y, z: topo(x, y) }, id: id };
-    var sp = spriteDe(cls);
-    if (sp && sp.dirs && !sp.dirs['0']) f.rotation = +Object.keys(sp.dirs)[0];
+    var rot = rotacaoInicial(cls), pg = pegada(cls, rot);
+    var f = { rotation: rot, name: cls + '[' + n + ']', className: cls, location: { x: x, y: y, z: alturaSob(x, y, pg[0], pg[1], null) }, id: id };
     if (glifoDe(cls, null) != null) {
       f.state = '0';
       pr.recolorables = pr.recolorables || [];
       pr.recolorables.push({ red: '255', green: '255', blue: '255', furniId: id });
     }
     pr.furni.push(f);
+    if (!E.wired[cls] && glifoDe(cls, null) == null) lembrarMobi(cls);
     var m = E.wired[cls] && E.wired[cls].modelo;
     if (m) {
       var e = JSON.parse(JSON.stringify(m.e)); e.wiredId = id;
@@ -1462,7 +1788,7 @@
     if (a === 'remover') remover(it);
     else if (a === 'sobe') moverNaPilha(it, 1);
     else if (a === 'desce') moverNaPilha(it, -1);
-    else if (a === 'girar') { guardar(); it.f.rotation = (it.f.rotation + 2) % 8; mudou(); }
+    else if (a === 'girar') { guardar(); it.f.rotation = proximaDir(it.cls, it.f.rotation); mudou(); }
     else if (a === 'escolher') { E.escolhendo = !E.escolhendo; E.ferramenta = null; avisoEdicao(); painelSel(); paleta(); }
     else if (a[0] === 'm') moverPilha(it, a[1] === 'x' ? (a[2] === '+' ? 1 : -1) : 0, a[1] === 'y' ? (a[2] === '+' ? 1 : -1) : 0);
   }
@@ -1759,19 +2085,46 @@
     else if (t.dataset.proj) { guardar(); E.pacote[t.dataset.proj] = t.value; mudou(); }
   });
   $('paleta').addEventListener('click', function (ev) {
+    var ab = ev.target.closest('[data-aba]');
+    if (ab) { E.aba = ab.dataset.aba; abas(); if (E.aba === 'mobis') $('mobis-busca').focus(); return; }
+    var mb = ev.target.closest('[data-base]');
+    if (mb && E.catM && E.catM.porBase[mb.dataset.base]) { escolherMobi(E.catM.porBase[mb.dataset.base], +mb.dataset.n || 0); return; }
+    var vr = ev.target.closest('[data-var]');
+    if (vr && E.mSel) { escolherMobi(E.mSel, +vr.dataset.var || 0, true); return; }
+    var mm = ev.target.closest('[data-m]');
+    if (mm) {
+      var q = mm.dataset.m;
+      if (q === 'mais') { E.mMax += 60; mobisLista(); }
+      else if (q === 'recarregar') { E.catEstado = null; carregarCatalogo(); }
+      else if (q === 'girar' && E.ferramenta) { E.rotFer = proximaDir(E.ferramenta, rotacaoInicial(E.ferramenta)); mobisDetalhe(); E.sujo = true; }
+      else if (q === 'soltar') { E.ferramenta = null; E.alvo = null; mobisMarcar(); avisoEdicao(); E.sujo = true; }
+      return;
+    }
     var c = ev.target.closest('[data-cat]');
     if (c) { E.cat = c.dataset.cat; $('paleta-busca').value = ''; paleta(); return; }
     var i = ev.target.closest('[data-cls]');
-    if (i) { E.movendo = null; document.body.classList.remove('movendo'); E.ferramenta = E.ferramenta === i.dataset.cls ? null : i.dataset.cls; E.escolhendo = false; paleta(); avisoEdicao(); E.sujo = true; }
+    if (i) { E.movendo = null; document.body.classList.remove('movendo'); E.ferramenta = E.ferramenta === i.dataset.cls ? null : i.dataset.cls; E.escolhendo = false; E.mSel = null; paleta(); avisoEdicao(); E.sujo = true; }
   });
   $('paleta-busca').addEventListener('input', paleta);
+  var tBuscaM = null;
+  if ($('mobis-busca')) $('mobis-busca').addEventListener('input', function () {
+    clearTimeout(tBuscaM);
+    tBuscaM = setTimeout(function () { E.mMax = 60; $('mobis-grade').scrollTop = 0; mobisLista(); }, 90);
+  });
+  if ($('mobis-cat')) $('mobis-cat').addEventListener('change', function () { E.mMax = 60; $('mobis-grade').scrollTop = 0; mobisLista(); });
+  if ($('mobis-bc')) $('mobis-bc').addEventListener('click', function () {
+    E.mBc = !E.mBc; this.classList.toggle('ativo', E.mBc); this.setAttribute('aria-pressed', E.mBc);
+    E.mMax = 60; $('mobis-grade').scrollTop = 0; mobisLista();
+  });
+  // an icon Habbo does not have, and the service could not make: an empty tile instead of a broken picture
+  $('paleta').addEventListener('error', function (ev) { if (ev.target.tagName === 'IMG') ev.target.classList.add('sem'); }, true);
   $('busca').addEventListener('input', function () { buscar(this.value); });
   $('busca').addEventListener('keydown', function (ev) {
     if (ev.key === 'Enter' && listaAchados.length) { posAchado = (posAchado + 1) % listaAchados.length; selecionar(listaAchados[posAchado], true); }
   });
   // index.html and this script must be the same version: a browser that kept an old index.html in its cache lacks
   // the newer buttons. Say so instead of failing half way.
-  var faltando = ['bt-compartilhar', 'menu-link', 'op-area', 'toast', 'bt-escolher', 'bt-inicio', 'bt-encurtar'].filter(function (id) { return !$(id); });
+  var faltando = ['bt-compartilhar', 'menu-link', 'op-area', 'toast', 'bt-escolher', 'bt-inicio', 'bt-encurtar', 'mobis-grade', 'carregando'].filter(function (id) { return !$(id); });
   if (faltando.length) {
     document.body.insertAdjacentHTML('afterbegin', '<p style="margin:0;padding:8px 12px;background:#5a1d1d;color:#fff">' +
       'Esta página está desatualizada no cache do navegador. Aperte Ctrl+F5 para carregar a versão nova.</p>');
