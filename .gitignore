@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+
+# vistas geradas pelo visualizar.py
+saida/
+
+# configuração de publicação de cada pessoa (endereço do servidor)
+publicar.local.json
+
+# nunca: chaves e arquivos de teste
+.env
+_*
+!__init__.py

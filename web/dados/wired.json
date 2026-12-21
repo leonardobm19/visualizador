@@ -1,0 +1,12846 @@
+{
+"conf_chooser_disable": {
+"campos": "Mobi sem diálogo (página Novidades). Desativa o comando :chooser no quarto",
+"cat": "Arquivo",
+"formato": "fora",
+"pt": "Desativador de :chooser"
+},
+"wf_act_adjust_clock": {
+"campos": "Escolha o tipo: Aumentar / Diminuir / Configurar valor; N minutos (barra); N segundos (barra); Selecionar Mobi; Atraso; avançado",
+"cat": "Efeito",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [
+100
+],
+"items": [],
+"options": [
+0,
+0,
+0,
+0
+],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "effects"
+},
+"opcoes": [
+[
+"op",
+3,
+"Tipo",
+[
+[
+0,
+"Aumentar"
+],
+[
+1,
+"Diminuir"
+]
+]
+],
+[
+"num",
+1,
+"Minutos"
+],
+[
+"num",
+0,
+"Segundos"
+],
+[
+"op",
+2,
+"+ 0,5 s",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+]
+],
+"pt": "Ajustar o tempo do contador"
+},
+"wf_act_bot_clothes": {
+"campos": "Nome do Bot; Copiar os meus visuais (prévia + botão); Atraso; avançado",
+"cat": "Efeito",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [],
+"items": [],
+"options": [],
+"secondItems": [],
+"userSources": [
+100
+],
+"variableIds": []
+},
+"tipo": "effects"
+},
+"opcoes": [
+[
+"texto",
+"bot<TAB>visual"
+]
+],
+"pt": "Bot muda de roupa"
+},
+"wf_act_bot_follow_avatar": {
+"campos": "Nome do Bot; Começar a seguir / Parar de seguir; Atraso; avançado",
+"cat": "Arquivo",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [],
+"items": [],
+"options": [
+1
+],
+"secondItems": [],
+"userSources": [
+100,
+0
+],
+"variableIds": []
+},
+"tipo": "effects"
+},
+"opcoes": [
+[
+"texto",
+"Nome do bot"
+],
+[
+"op",
+0,
+"Ação",
+[
+[
+1,
+"Começar a seguir"
+],
+[
+0,
+"Parar de seguir"
+]
+]
+]
+],
+"pt": "Bot segue o usuário"
+},
+"wf_act_bot_give_handitem": {
+"campos": "Nome do Bot: Dar item de mão usando um Bot (caixa); Item de mão: lista (padrão Suco); botão Copiar meu item de mão; Atraso; avançado",
+"cat": "Efeito",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [],
+"items": [],
+"options": [
+2
+],
+"secondItems": [],
+"userSources": [
+100,
+0
+],
+"variableIds": []
+},
+"tipo": "effects"
+},
+"opcoes": [
+[
+"texto",
+"Nome do bot"
+],
+[
+"op",
+0,
+"Item de mão",
+[
+[
+0,
+"Nenhum"
+],
+[
+2,
+"Suco"
+],
+[
+5,
+"Leite"
+],
+[
+7,
+"Água"
+],
+[
+8,
+"Café"
+],
+[
+9,
+"Café Descafeinado"
+],
+[
+10,
+"Café com leite"
+],
+[
+27,
+"Chá Árabe"
+],
+[
+1126,
+"Arma"
+],
+[
+1127,
+"Antídoto"
+],
+[
+1128,
+"Arco"
+]
+]
+]
+],
+"pt": "Bot dá item de mão"
+},
+"wf_act_bot_move": {
+"campos": "Nome do Bot (texto); Selecionar Mobi; Atraso; avançado",
+"cat": "Efeito",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [
+100
+],
+"items": [],
+"options": [],
+"secondItems": [],
+"userSources": [
+100
+],
+"variableIds": []
+},
+"tipo": "effects"
+},
+"opcoes": [
+[
+"texto",
+"Nome do bot"
+]
+],
+"pt": "Bot se muda ao Mobi"
+},
+"wf_act_bot_talk": {
+"campos": "Nome do Bot; Mensagem; Conversar / Gritar; Ocultar o nome do bot no chat; Largura Balão de Fala (seção); Atraso; avançado",
+"cat": "Efeito",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [],
+"items": [],
+"options": [
+0,
+-1,
+0
+],
+"secondItems": [],
+"userSources": [
+100
+],
+"variableIds": []
+},
+"tipo": "effects"
+},
+"opcoes": [
+[
+"texto",
+"bot<TAB>mensagem"
+],
+[
+"op",
+0,
+"Tipo",
+[
+[
+0,
+"Conversar"
+],
+[
+1,
+"Gritar"
+]
+]
+],
+[
+"op",
+1,
+"Largura do balão",
+[
+[
+-1,
+"padrão"
+],
+[
+0,
+"Largo"
+],
+[
+1,
+"Normal"
+],
+[
+2,
+"Fino"
+]
+]
+],
+[
+"op",
+2,
+"Ocultar o nome do bot",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+]
+],
+"pt": "Bot fala a todos os usuários"
+},
+"wf_act_bot_talk_to_avatar": {
+"campos": "Nome do Bot; Mensagem; Sussurrar / Conversar; Ocultar o nome do bot no chat; Largura Balão de Fala; Atraso; avançado",
+"cat": "Efeito",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [],
+"items": [],
+"options": [
+0,
+-1,
+0
+],
+"secondItems": [],
+"userSources": [
+100,
+0
+],
+"variableIds": []
+},
+"tipo": "effects"
+},
+"opcoes": [
+[
+"texto",
+"bot<TAB>mensagem"
+],
+[
+"op",
+0,
+"Tipo",
+[
+[
+0,
+"Conversar"
+],
+[
+1,
+"Sussurrar"
+]
+]
+],
+[
+"op",
+1,
+"Largura do balão",
+[
+[
+-1,
+"padrão"
+],
+[
+0,
+"Largo"
+],
+[
+1,
+"Normal"
+],
+[
+2,
+"Fino"
+]
+]
+],
+[
+"op",
+2,
+"Ocultar o nome do bot",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+]
+],
+"pt": "Bot fala ou sussurra ao usuário ativado"
+},
+"wf_act_bot_teleport": {
+"campos": "Nome do Bot; Selecionar Mobi; Atraso; avançado",
+"cat": "Arquivo",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [
+100
+],
+"items": [],
+"options": [],
+"secondItems": [],
+"userSources": [
+100
+],
+"variableIds": []
+},
+"tipo": "effects"
+},
+"opcoes": [
+[
+"texto",
+"Nome do bot"
+]
+],
+"pt": "Teletransportar Bot ao Mobi"
+},
+"wf_act_call_stacks": {
+"campos": "Selecionar Mobi [0/20] (as pilhas a executar); Atraso; avançado",
+"cat": "Efeito",
+"formato": "sem",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [
+100
+],
+"items": [],
+"options": [],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "effects"
+},
+"pt": "Faz pilhas de wireds"
+},
+"wf_act_cancel_transaction": {
+"campos": "Cancelar transação: Contrato especificado / Qualquer transação em andamento; Selecionar Mobi; Atraso; avançado. Dica: empilhar Iniciar Transação sobre ela troca a transação sem fechar a janela",
+"cat": "Baú",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [
+100
+],
+"items": [],
+"options": [
+0
+],
+"secondItems": [],
+"userSources": [
+0
+],
+"variableIds": []
+},
+"tipo": "effects"
+},
+"opcoes": [
+[
+"op",
+0,
+"Cancelar",
+[
+[
+0,
+"Contrato especificado"
+],
+[
+1,
+"Qualquer transação em andamento"
+]
+]
+]
+],
+"pt": "Cancelar Transação"
+},
+"wf_act_change_var_val": {
+"campos": "Selecione uma variável (busca) + alternador de tipo (mobi/usuário/contexto/sala); Operação: Atribuir / Somar / Subtrair / Multiplicar / Dividir / Potência / Módulo; '... mostrar avançado' adiciona: Configurar mínimo / Configurar máximo / Aleatório com limite superior / Valor absoluto / Bitwise AND/OR/XOR/NOT / Deslocamento à esquerda (<<) / à direita (>>) / Bit count / Get Bit / Set Bit / Clear Bit / Toggle Bit / Next|Previous Low|High Bit (Inclusive|Exclusive); Valor referência (número, ou outra variável pelo alternador); Atraso (s); Variável de destino: Use o usuário acionador",
+"cat": "Variável",
+"formato": "ok",
+"modelo": {
+"altura": 0.65,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [
+0,
+200
+],
+"items": [],
+"options": [
+1,
+0,
+0,
+0,
+0,
+-10,
+0
+],
+"secondItems": [],
+"userSources": [
+0,
+200
+],
+"variableIds": [
+"0",
+"0"
+]
+},
+"tipo": "effects"
+},
+"opcoes": [
+[
+"var",
+0,
+"Variável"
+],
+[
+"op",
+0,
+"Dono",
+[
+[
+0,
+"mobi"
+],
+[
+1,
+"usuário"
+],
+[
+-10,
+"global"
+],
+[
+-20,
+"contexto"
+]
+]
+],
+[
+"op",
+1,
+"Operação",
+[
+[
+0,
+"Atribuir"
+],
+[
+1,
+"Somar"
+],
+[
+2,
+"Subtrair"
+],
+[
+3,
+"Multiplicar"
+],
+[
+4,
+"Dividir"
+],
+[
+5,
+"Potência"
+],
+[
+6,
+"Módulo"
+],
+[
+40,
+"Configurar mínimo"
+],
+[
+41,
+"Configurar máximo"
+],
+[
+50,
+"Aleatório com limite superior"
+],
+[
+60,
+"Valor absoluto"
+],
+[
+100,
+"Bitwise AND"
+],
+[
+101,
+"Bitwise OR"
+],
+[
+102,
+"Bitwise XOR"
+],
+[
+103,
+"Bitwise NOT"
+],
+[
+104,
+"Deslocamento à esquerda (<<)"
+],
+[
+105,
+"Deslocamento à direita (>>)"
+],
+[
+110,
+"Bit count"
+],
+[
+115,
+"Get Bit"
+],
+[
+116,
+"Set Bit"
+],
+[
+117,
+"Clear Bit"
+],
+[
+118,
+"Toggle Bit"
+],
+[
+111,
+"Next Low Bit (Inclusive)"
+],
+[
+112,
+"Next High Bit (Inclusive)"
+],
+[
+113,
+"Previous Low Bit (Inclusive)"
+],
+[
+114,
+"Previous High Bit (Inclusive)"
+],
+[
+119,
+"Next Low Bit (Exclusive)"
+],
+[
+120,
+"Next High Bit (Exclusive)"
+],
+[
+121,
+"Previous Low Bit (Exclusive)"
+],
+[
+122,
+"Previous High Bit (Exclusive)"
+]
+]
+],
+[
+"num",
+4,
+"Valor"
+]
+],
+"pt": "Mudar Valor Variável"
+},
+"wf_act_chase": {
+"campos": "Selecionar Mobi; Atraso; avançado",
+"cat": "Efeito",
+"formato": "sem",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [
+100
+],
+"items": [],
+"options": [],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "effects"
+},
+"pt": "Perseguir"
+},
+"wf_act_click_conf": {
+"campos": "Ao clicar em um usuário: Padrão / Clique no usuário, mas ande por trás dele / Clique atravessa o usuário; Ao clicar em um mobi: Padrão / Clique atravessa o mobi; Atraso; avançado",
+"cat": "Efeito",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [],
+"items": [],
+"options": [
+0,
+0
+],
+"secondItems": [],
+"userSources": [
+0
+],
+"variableIds": []
+},
+"tipo": "effects"
+},
+"opcoes": [
+[
+"op",
+0,
+"Usuário",
+[
+[
+0,
+"Padrão"
+],
+[
+1,
+"Clique no usuário mas ande por trás"
+],
+[
+2,
+"Clique atravessa o usuário"
+]
+]
+],
+[
+"op",
+1,
+"Mobi",
+[
+[
+0,
+"Padrão"
+],
+[
+1,
+"Clique atravessa o mobi"
+]
+]
+]
+],
+"pt": "Definir Configurações de Clique"
+},
+"wf_act_close_ui": {
+"campos": "Grupo de Janelas: Fechar a janela do mesmo grupo de janelas (caixa). Atraso (segundos): 0, com barra. Selecione uma interface Wired: mobis escolhidos [0/20] (as setas trocam a fonte, por exemplo para mobis do seletor). Selecionar usuários fonte: usuário acionador (as setas trocam a fonte).",
+"cat": "Interface",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [
+100
+],
+"items": [],
+"options": [
+1
+],
+"secondItems": [],
+"userSources": [
+0
+],
+"variableIds": []
+},
+"tipo": "effects"
+},
+"pt": "Fechar Interface"
+},
+"wf_act_control_clock": {
+"campos": "Selecione a Opção: Começar / Parar / Reset / Pausa / Reiniciar; Selecionar Mobi; Atraso; avançado",
+"cat": "Efeito",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [
+100
+],
+"items": [],
+"options": [
+0
+],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "effects"
+},
+"opcoes": [
+[
+"op",
+0,
+"Ação",
+[
+[
+0,
+"Começar"
+],
+[
+1,
+"Parar"
+],
+[
+2,
+"Reset"
+],
+[
+3,
+"Pausa"
+],
+[
+4,
+"Reiniciar"
+]
+]
+]
+],
+"pt": "Controlar Cronômetro"
+},
+"wf_act_flee": {
+"campos": "Selecionar Mobi [0/20]; Atraso; avançado. Mobi foge do usuário mais próximo (oposto de Perseguir)",
+"cat": "Arquivo",
+"formato": "sem",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [
+100
+],
+"items": [],
+"options": [],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "effects"
+},
+"pt": "Fugir"
+},
+"wf_act_freeze": {
+"campos": "Escolha um efeito: lista (padrão Wired Freeze); Descongelar ao teletransportar; Atraso; avançado",
+"cat": "Efeito",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [],
+"items": [],
+"options": [
+0,
+0
+],
+"secondItems": [],
+"userSources": [
+0
+],
+"variableIds": []
+},
+"tipo": "effects"
+},
+"opcoes": [
+[
+"op",
+0,
+"Efeito",
+[
+[
+0,
+"Wired Freeze"
+],
+[
+1,
+"Congelado"
+],
+[
+2,
+"Raio-X"
+],
+[
+3,
+"Passarinhos"
+],
+[
+4,
+"Armadilha"
+]
+]
+],
+[
+"op",
+1,
+"Descongelar ao teletransportar",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+]
+],
+"pt": "Congelar Habbo"
+},
+"wf_act_furni_to_furni": {
+"campos": "Atraso; Os móveis em movimento: Use o item de ativação (seletor com setas); Os mobis alvo: Use mobis escolhidos [0/20] (seletor com setas + botão de escolha)",
+"cat": "Efeito",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [
+0,
+100
+],
+"items": [],
+"options": [],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "effects"
+},
+"pt": "Mover Mobi a Mobi"
+},
+"wf_act_furni_to_user": {
+"campos": "Selecionar Mobi; Atraso; Os móveis em movimento: Use mobis escolhidos; O usuário alvo: Use o usuário acionador",
+"cat": "Efeito",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [
+100
+],
+"items": [],
+"options": [],
+"secondItems": [],
+"userSources": [
+0
+],
+"variableIds": []
+},
+"tipo": "effects"
+},
+"pt": "Mover Mobi a Habbo"
+},
+"wf_act_give_currency": {
+"campos": "Modo recompensas: Dê a quantidade especificada / Dê tudo; Quantidade a dar (pode ser variável); Pop-up de recompensas (texto) + Mostrar pop-up por padrão; Categoria de lucros (Jogos…); Atraso; Baús: Use mobis escolhidos; Usuários para premiar: Use o usuário acionador. MOVE MOEDA REAL guardada no baú",
+"cat": "Baú",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [
+100,
+200
+],
+"items": [],
+"options": [
+0,
+1,
+0,
+-20,
+1,
+11
+],
+"secondItems": [],
+"userSources": [
+0,
+200
+],
+"variableIds": [
+"0"
+]
+},
+"tipo": "effects"
+},
+"opcoes": [
+[
+"op",
+0,
+"Modo",
+[
+[
+0,
+"Dê a quantidade"
+],
+[
+1,
+"Dê tudo"
+]
+]
+],
+[
+"num",
+1,
+"Quantidade"
+],
+[
+"op",
+4,
+"Mostrar pop-up",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"op",
+5,
+"Categoria",
+[
+[
+11,
+"Jogos"
+],
+[
+13,
+"Agências"
+]
+]
+],
+[
+"texto",
+"Pop-up"
+]
+],
+"pt": "Entregar Moeda do Baú"
+},
+"wf_act_give_furni": {
+"campos": "Modo: quantidade especificada / Dê tudo; Quantidade; Pop-up; Tipo de iteração do baú; Atraso; Baús; Usuários para premiar",
+"cat": "Baú",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [
+100,
+200
+],
+"items": [],
+"options": [
+0,
+1,
+0,
+-20,
+1,
+0
+],
+"secondItems": [],
+"userSources": [
+0,
+200
+],
+"variableIds": [
+"0"
+]
+},
+"tipo": "effects"
+},
+"opcoes": [
+[
+"op",
+0,
+"Modo",
+[
+[
+0,
+"Dê a quantidade"
+],
+[
+1,
+"Dê tudo"
+]
+]
+],
+[
+"num",
+1,
+"Quantidade"
+],
+[
+"op",
+4,
+"Mostrar pop-up",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"texto",
+"Pop-up"
+]
+],
+"pt": "Entregar Mobi do Baú"
+},
+"wf_act_give_score": {
+"campos": "Configurar pontuação: N (barra, padrão 5); Tipo de efeito: Adicionar pontos / Remover pontos; Atraso; avançado",
+"cat": "Efeito",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [],
+"items": [],
+"options": [
+5,
+0
+],
+"secondItems": [],
+"userSources": [
+0
+],
+"variableIds": []
+},
+"tipo": "effects"
+},
+"opcoes": [
+[
+"num",
+0,
+"Pontos (negativo remove)"
+]
+],
+"pt": "Dar Pontos"
+},
+"wf_act_give_score_tm": {
+"campos": "Configurar pontuação N; Tipo de efeito: Adicionar / Remover pontos; Escolha um time: Vermelho / Verde / Azul / Amarelo; Atraso",
+"cat": "Efeito",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [],
+"items": [],
+"options": [
+5,
+0,
+1
+],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "effects"
+},
+"opcoes": [
+[
+"num",
+0,
+"Pontos (negativo remove)"
+],
+[
+"op",
+2,
+"Time",
+[
+[
+1,
+"Vermelho"
+],
+[
+2,
+"Verde"
+],
+[
+3,
+"Azul"
+],
+[
+4,
+"Amarelo"
+]
+]
+]
+],
+"pt": "Pontuação recebida (pontos para equipe)"
+},
+"wf_act_give_var": {
+"campos": "Selecione uma variável (busca) + alternador de tipo (mobi/usuário/contexto/sala); Substituir variável existente; Valor inicial (se a variável tem valor); Atraso (s); Variável de destino: Use o usuário acionador (cycler)",
+"cat": "Variável",
+"formato": "ok",
+"modelo": {
+"altura": 0.65,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [
+0,
+200
+],
+"items": [],
+"options": [
+1,
+0,
+0,
+0,
+0,
+-10,
+0
+],
+"secondItems": [],
+"userSources": [
+0,
+200
+],
+"variableIds": [
+"0",
+"0"
+]
+},
+"tipo": "effects"
+},
+"opcoes": [
+[
+"var",
+0,
+"Variável"
+],
+[
+"op",
+0,
+"Dono",
+[
+[
+0,
+"mobi"
+],
+[
+1,
+"usuário"
+],
+[
+-10,
+"global"
+],
+[
+-20,
+"contexto"
+]
+]
+],
+[
+"num",
+2,
+"Valor inicial"
+],
+[
+"op",
+3,
+"Substituir variável existente",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+]
+],
+"pt": "Dar Variável"
+},
+"wf_act_init_transaction": {
+"campos": "Tipo de transação: Normal / Multiplicador / Multiplicador automático; Seleção de multiplicador (10); Tempo acabou: Cancelar negociação automaticamente depois de N s (300); Atraso; Baús; Contratos (mobis secundários); Selecionar usuários fonte. Abre janela de pagamento/troca para o usuário",
+"cat": "Baú",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [
+100,
+101,
+200
+],
+"items": [],
+"options": [
+0,
+10,
+0,
+-20,
+0,
+300
+],
+"secondItems": [],
+"userSources": [
+0,
+200
+],
+"variableIds": [
+"0",
+"0",
+"0"
+]
+},
+"tipo": "effects"
+},
+"opcoes": [
+[
+"op",
+0,
+"Tipo",
+[
+[
+0,
+"Normal"
+],
+[
+1,
+"Multiplicador"
+],
+[
+2,
+"Multiplicador automático"
+]
+]
+],
+[
+"num",
+1,
+"Seleção de multiplicador"
+],
+[
+"op",
+4,
+"Cancelar automaticamente",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"num",
+5,
+"Depois de (s)"
+]
+],
+"pt": "Iniciar Transação"
+},
+"wf_act_join_team": {
+"campos": "Escolha um time: Vermelho / Verde / Azul / Amarelo; Escolha o tipo: Wired / Battle Banzai / Freeze; Atraso; avançado",
+"cat": "Efeito",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [],
+"items": [],
+"options": [
+1,
+0
+],
+"secondItems": [],
+"userSources": [
+0
+],
+"variableIds": []
+},
+"tipo": "effects"
+},
+"opcoes": [
+[
+"op",
+0,
+"Time",
+[
+[
+1,
+"Vermelho"
+],
+[
+2,
+"Verde"
+],
+[
+3,
+"Azul"
+],
+[
+4,
+"Amarelo"
+]
+]
+],
+[
+"op",
+1,
+"Tipo",
+[
+[
+0,
+"Wired"
+],
+[
+1,
+"Battle Banzai"
+],
+[
+2,
+"Freeze"
+]
+]
+]
+],
+"pt": "Entrar na Equipe"
+},
+"wf_act_kick_user": {
+"campos": "Mensagem (texto); Atraso; avançado",
+"cat": "Efeito",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [],
+"items": [],
+"options": [],
+"secondItems": [],
+"userSources": [
+0
+],
+"variableIds": []
+},
+"tipo": "effects"
+},
+"opcoes": [
+[
+"texto",
+"Mensagem"
+]
+],
+"pt": "Kickar Usuário"
+},
+"wf_act_leave_team": {
+"campos": "Atraso; avançado",
+"cat": "Efeito",
+"formato": "sem",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [],
+"items": [],
+"options": [],
+"secondItems": [],
+"userSources": [
+0
+],
+"variableIds": []
+},
+"tipo": "effects"
+},
+"pt": "Sair da Equipe"
+},
+"wf_act_log": {
+"campos": "link Visualizar registros; Nível de registro (lista, padrão INFO); Mensagem de registro; Atraso",
+"cat": "Efeito",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [],
+"items": [],
+"options": [
+0
+],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "effects"
+},
+"opcoes": [
+[
+"op",
+0,
+"Nível",
+[
+[
+0,
+"INFO"
+],
+[
+1,
+"WARN"
+],
+[
+2,
+"ERROR"
+],
+[
+3,
+"DEBUG"
+]
+]
+],
+[
+"texto",
+"Mensagem"
+]
+],
+"pt": "Escrever nos logs"
+},
+"wf_act_match_to_sshot": {
+"campos": "link 'Selecionar Mobi para aplicar uma Condição'; critérios: Atual estado do Mobi / Atual direção / Atual posição no Quarto / Altura atual; Selecionar Mobi; Atraso; avançado",
+"cat": "Efeito",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [
+100
+],
+"items": [],
+"options": [
+0,
+0,
+0,
+0,
+1
+],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "effects"
+},
+"opcoes": [
+[
+"op",
+0,
+"Estado",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"op",
+1,
+"Direção",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"op",
+2,
+"Posição",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"op",
+3,
+"Altura",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+]
+],
+"pt": "Mobis que voltam à programação original"
+},
+"wf_act_move_furni_as_group": {
+"campos": "ajuda: move um grupo mantendo as distâncias; recomendado com 'Condição WIRED: Pode Realizar Movimentos'; Deslocamentos X=, Y=; Atraso; Os móveis em movimento: Use mobis escolhidos [0/20]; Local de destino: Use o usuário acionador (alternador mobi/usuário)",
+"cat": "Efeito",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [
+100,
+0
+],
+"items": [],
+"options": [
+1,
+0,
+0
+],
+"secondItems": [],
+"userSources": [
+0
+],
+"variableIds": []
+},
+"tipo": "effects"
+},
+"opcoes": [
+[
+"num",
+1,
+"Deslocamento X"
+],
+[
+"num",
+2,
+"Deslocamento Y"
+]
+],
+"pt": "Mover Móbis em Grupo"
+},
+"wf_act_move_rotate": {
+"campos": "Mover Mobi: Nenhum movimento + 8 direções + 2 aleatórios (diag/eixos) ; Girar Mobi: Nenhuma rotação / sentido horário / anti horário / direções aleatórias; Selecionar Mobi; Atraso; avançado",
+"cat": "Efeito",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [
+100
+],
+"items": [],
+"options": [
+0,
+0,
+1
+],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "effects"
+},
+"opcoes": [
+[
+"op",
+0,
+"Mover",
+[
+[
+0,
+"Nenhum movimento"
+],
+[
+4,
+"Linha 1, 1ª seta"
+],
+[
+8,
+"Linha 1, 2ª seta (→)"
+],
+[
+5,
+"Linha 1, 3ª seta (↘)"
+],
+[
+9,
+"Linha 1, 4ª seta (↓)"
+],
+[
+6,
+"Linha 2, 1ª seta"
+],
+[
+10,
+"Linha 2, 2ª seta (←)"
+],
+[
+7,
+"Linha 2, 3ª seta (↖)"
+],
+[
+11,
+"Linha 2, 4ª seta (↑)"
+],
+[
+2,
+"Linha 3: ⇄ dois lados"
+],
+[
+3,
+"Linha 3: ⇅ dois lados"
+],
+[
+1,
+"Linha 3: ✕ aleatório"
+]
+]
+],
+[
+"op",
+1,
+"Girar",
+[
+[
+0,
+"Nenhuma"
+],
+[
+1,
+"Horário"
+],
+[
+2,
+"Anti-horário"
+],
+[
+3,
+"Aleatória"
+]
+]
+]
+],
+"pt": "Mover e Rotacionar Mobi"
+},
+"wf_act_move_rotate_user": {
+"campos": "Mover usuário: Nenhum movimento + 8 direções; Girar usuário: Nenhuma rotação + 8 direções + horário/anti-horário; Atraso; avançado",
+"cat": "Efeito",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [],
+"items": [],
+"options": [
+-1,
+-1
+],
+"secondItems": [],
+"userSources": [
+0
+],
+"variableIds": []
+},
+"tipo": "effects"
+},
+"opcoes": [
+[
+"op",
+0,
+"Mover",
+[
+[
+-1,
+"Nenhum movimento"
+],
+[
+0,
+"↗ Norte"
+],
+[
+1,
+"→ Nordeste"
+],
+[
+2,
+"↘ Leste"
+],
+[
+3,
+"↓ Sudeste"
+],
+[
+4,
+"↙ Sul"
+],
+[
+5,
+"← Sudoeste"
+],
+[
+6,
+"↖ Oeste"
+],
+[
+7,
+"↑ Noroeste"
+]
+]
+],
+[
+"op",
+1,
+"Girar",
+[
+[
+-1,
+"Nenhuma rotação"
+],
+[
+0,
+"↗ Norte"
+],
+[
+1,
+"→ Nordeste"
+],
+[
+2,
+"↘ Leste"
+],
+[
+3,
+"↓ Sudeste"
+],
+[
+4,
+"↙ Sul"
+],
+[
+5,
+"← Sudoeste"
+],
+[
+6,
+"↖ Oeste"
+],
+[
+7,
+"↑ Noroeste"
+],
+[
+9,
+"Horário"
+],
+[
+10,
+"Anti-horário"
+]
+]
+]
+],
+"pt": "Move e Gira Usuário"
+},
+"wf_act_move_to_dir": {
+"campos": "Direção de Início (8 direções); Quando o movimento é bloqueado: Esperar / Girar à direita 45 / Girar à direita 90 / Girar à esquerda 45 / Girar à esquerda 90 / Voltar para trás / Girar em direção aleatória; Ao colidir com o usuário: Bloquear movimentos de mobis (marcado); Selecionar Mobi; Atraso; avançado",
+"cat": "Efeito",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [
+100
+],
+"items": [],
+"options": [
+0,
+0,
+1
+],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "effects"
+},
+"opcoes": [
+[
+"op",
+0,
+"Direção inicial",
+[
+[
+0,
+"↗ Norte"
+],
+[
+1,
+"→ Nordeste"
+],
+[
+2,
+"↘ Leste"
+],
+[
+3,
+"↓ Sudeste"
+],
+[
+4,
+"↙ Sul"
+],
+[
+5,
+"← Sudoeste"
+],
+[
+6,
+"↖ Oeste"
+],
+[
+7,
+"↑ Noroeste"
+]
+]
+],
+[
+"op",
+1,
+"Quando bloqueado",
+[
+[
+0,
+"Esperar"
+],
+[
+1,
+"Girar à direita 45"
+],
+[
+2,
+"Girar à direita 90"
+],
+[
+3,
+"Girar à esquerda 45"
+],
+[
+4,
+"Girar à esquerda 90"
+],
+[
+5,
+"Voltar"
+],
+[
+6,
+"Direção aleatória"
+]
+]
+],
+[
+"op",
+2,
+"Bloquear movimentos",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+]
+],
+"pt": "Mudar Direção Mobi"
+},
+"wf_act_neg_call_stacks": {
+"campos": "igual a Faz pilhas de wireds; título 'WIRED EFEITO NEGATIVO' (provavelmente roda quando as condições da pilha falham; não verificado)",
+"cat": "Efeito",
+"formato": "sem",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [
+100
+],
+"items": [],
+"options": [],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "effects"
+},
+"pt": "Faz pilhas (EFEITO NEGATIVO)"
+},
+"wf_act_neg_log": {
+"campos": "igual a Escrever nos logs; título 'EFEITO NEGATIVO WIRED'",
+"cat": "Efeito",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [],
+"items": [],
+"options": [
+0
+],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "effects"
+},
+"opcoes": [
+[
+"op",
+0,
+"Nível",
+[
+[
+0,
+"INFO"
+],
+[
+1,
+"WARN"
+],
+[
+2,
+"ERROR"
+],
+[
+3,
+"DEBUG"
+]
+]
+],
+[
+"texto",
+"Mensagem"
+]
+],
+"pt": "Escrever nos logs (EFEITO NEGATIVO)"
+},
+"wf_act_neg_send_signal": {
+"campos": "igual a Mandar Sinal; título 'WIRED EFEITO NEGATIVO'",
+"cat": "Efeito",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [
+100,
+200
+],
+"items": [],
+"options": [
+0,
+0
+],
+"secondItems": [],
+"userSources": [
+200
+],
+"variableIds": []
+},
+"tipo": "effects"
+},
+"pt": "Envia sinal (EFEITO NEGATIVO)"
+},
+"wf_act_open_ui": {
+"campos": "Janela existente: Fechar a janela existente (caixa). Atraso (segundos): 0, com barra. Selecione uma interface Wired: mobis escolhidos [0/20] (as setas trocam a fonte, por exemplo para mobis do seletor). Selecionar usuários fonte: usuário acionador (as setas trocam a fonte).",
+"cat": "Interface",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [
+100
+],
+"items": [],
+"options": [
+1
+],
+"secondItems": [],
+"userSources": [
+0
+],
+"variableIds": []
+},
+"tipo": "effects"
+},
+"pt": "Abrir Interface"
+},
+"wf_act_pet_move": {
+"campos": "",
+"cat": "Efeito",
+"formato": "ok",
+"opcoes": [
+[
+"texto",
+"Nome do mascote"
+]
+],
+"pt": "Mascote anda até o Mobi"
+},
+"wf_act_place_furni": {
+"campos": "link 'Selecionar Mobi para aplicar uma Condição'; ajuda: posiciona um mobi ou grupo numa localização e altitude (os tipos de mobi devem já estar visíveis no quarto); Local de destino: Local de origem (a localização do mobi de origem) / Local personalizado; Altitude de destino: Acima do local de destino / Altitude de origem / Altitude personalizada; Deslocamentos: X, Y, Altitude (caixas + valor); Gerar com variável: caixa, Selecione uma variável, Gerar com valor; Atraso; avançado",
+"cat": "Efeito",
+"formato": "ok",
+"modelo": {
+"altura": 0.65,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [
+110,
+0,
+200
+],
+"items": [],
+"options": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+-20
+],
+"secondItems": [],
+"userSources": [
+0,
+200
+],
+"variableIds": [
+"0",
+"0"
+]
+},
+"tipo": "effects"
+},
+"opcoes": [
+[
+"op",
+1,
+"Local de destino",
+[
+[
+0,
+"Local de origem"
+],
+[
+1,
+"Local personalizado"
+]
+]
+],
+[
+"op",
+2,
+"Altitude de destino",
+[
+[
+0,
+"Acima do local de destino"
+],
+[
+1,
+"Altitude de origem"
+],
+[
+2,
+"Altitude personalizada"
+]
+]
+],
+[
+"num",
+3,
+"Deslocamento X"
+],
+[
+"num",
+4,
+"Deslocamento Y"
+],
+[
+"num",
+5,
+"Deslocamento altitude (× 0,01)"
+],
+[
+"op",
+6,
+"Gerar com variável",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"var",
+0,
+"Variável gerada"
+],
+[
+"num",
+8,
+"Valor"
+]
+],
+"pt": "Colocar Móbi Temporário"
+},
+"wf_act_rel_mov": {
+"campos": "eixo X: 2 sentidos; Mover N quadrados na direção (barra); eixo Y: 2 sentidos; Mover N quadrados (barra); Selecionar Mobi; Atraso; avançado",
+"cat": "Efeito",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [
+100
+],
+"items": [],
+"options": [
+0,
+0
+],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "effects"
+},
+"opcoes": [
+[
+"num",
+0,
+"Eixo X (negativo = 2ª direção)"
+],
+[
+"num",
+1,
+"Eixo Y (negativo = 2ª direção)"
+]
+],
+"pt": "Movimento Relativo do Mobi"
+},
+"wf_act_remove_furni": {
+"campos": "Atraso; Selecione a fonte do Mobi (padrão Usar mobis do seletor)",
+"cat": "Efeito",
+"formato": "ok",
+"modelo": {
+"altura": 0.65,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [
+200
+],
+"items": [],
+"options": [],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "effects"
+},
+"pt": "Remover Móbi Temporário"
+},
+"wf_act_remove_var": {
+"campos": "Selecione uma variável (busca) + alternador de tipo (mobi/usuário/contexto/sala); Atraso (s); Origem da variável: Use o usuário acionador",
+"cat": "Variável",
+"formato": "ok",
+"modelo": {
+"altura": 0.65,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [
+100
+],
+"items": [],
+"options": [
+1
+],
+"secondItems": [],
+"userSources": [
+0
+],
+"variableIds": [
+"0"
+]
+},
+"tipo": "effects"
+},
+"pt": "Remover Variável"
+},
+"wf_act_reset_timers": {
+"campos": "Atraso (s). Zera os temporizadores (No tempo escolhido, Menos/Mais de X segundos)",
+"cat": "Arquivo",
+"formato": "sem",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [],
+"items": [],
+"options": [],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "effects"
+},
+"pt": "Reiniciar tempo"
+},
+"wf_act_send_dataframe": {
+"campos": "Número de linhas (lista, padrão 0); Atraso; avançado",
+"cat": "Efeito",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [
+100,
+200,
+200,
+200,
+200,
+200,
+200,
+200,
+200,
+200,
+200,
+200,
+200
+],
+"items": [],
+"options": [
+0,
+0,
+0,
+-20,
+0,
+0,
+-20,
+0,
+0,
+-20,
+0,
+0,
+-20,
+0,
+0,
+-20,
+0,
+0,
+-20,
+0,
+0,
+-20,
+0,
+0,
+-20,
+0,
+0,
+-20,
+0,
+0,
+-20,
+0,
+0,
+-20,
+0,
+0,
+-20
+],
+"secondItems": [],
+"userSources": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+],
+"variableIds": [
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0"
+]
+},
+"tipo": "effects"
+},
+"opcoes": [
+[
+"num",
+0,
+"Linhas"
+],
+[
+"texto",
+"Linhas (JSON [[chave, mensagem], …])"
+],
+[
+"op",
+1,
+"Linha 1: tipo",
+[
+[
+0,
+"Número"
+],
+[
+2,
+"Texto da variável"
+],
+[
+3,
+"Mensagem personalizada"
+]
+]
+],
+[
+"num",
+2,
+"Linha 1: número"
+],
+[
+"op",
+3,
+"Linha 1: dono da variável",
+[
+[
+0,
+"mobi"
+],
+[
+1,
+"usuário"
+],
+[
+-10,
+"global"
+],
+[
+-20,
+"contexto"
+]
+]
+],
+[
+"var",
+0,
+"Linha 1: variável"
+],
+[
+"op",
+4,
+"Linha 2: tipo",
+[
+[
+0,
+"Número"
+],
+[
+2,
+"Texto da variável"
+],
+[
+3,
+"Mensagem personalizada"
+]
+]
+],
+[
+"num",
+5,
+"Linha 2: número"
+],
+[
+"op",
+6,
+"Linha 2: dono da variável",
+[
+[
+0,
+"mobi"
+],
+[
+1,
+"usuário"
+],
+[
+-10,
+"global"
+],
+[
+-20,
+"contexto"
+]
+]
+],
+[
+"var",
+1,
+"Linha 2: variável"
+],
+[
+"op",
+7,
+"Linha 3: tipo",
+[
+[
+0,
+"Número"
+],
+[
+2,
+"Texto da variável"
+],
+[
+3,
+"Mensagem personalizada"
+]
+]
+],
+[
+"num",
+8,
+"Linha 3: número"
+],
+[
+"op",
+9,
+"Linha 3: dono da variável",
+[
+[
+0,
+"mobi"
+],
+[
+1,
+"usuário"
+],
+[
+-10,
+"global"
+],
+[
+-20,
+"contexto"
+]
+]
+],
+[
+"var",
+2,
+"Linha 3: variável"
+],
+[
+"op",
+10,
+"Linha 4: tipo",
+[
+[
+0,
+"Número"
+],
+[
+2,
+"Texto da variável"
+],
+[
+3,
+"Mensagem personalizada"
+]
+]
+],
+[
+"num",
+11,
+"Linha 4: número"
+],
+[
+"op",
+12,
+"Linha 4: dono da variável",
+[
+[
+0,
+"mobi"
+],
+[
+1,
+"usuário"
+],
+[
+-10,
+"global"
+],
+[
+-20,
+"contexto"
+]
+]
+],
+[
+"var",
+3,
+"Linha 4: variável"
+]
+],
+"pt": "Enviar Dataframe na Rede"
+},
+"wf_act_send_message": {
+"campos": "Origem da mensagem: Do Ativador WIRED / Mensagem personalizada; Mensagem; Atraso; avançado",
+"cat": "Efeito",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [
+100
+],
+"items": [],
+"options": [
+0
+],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "effects"
+},
+"opcoes": [
+[
+"op",
+0,
+"Origem",
+[
+[
+0,
+"Do ativador"
+],
+[
+1,
+"Mensagem personalizada"
+]
+]
+],
+[
+"texto",
+"Mensagem"
+]
+],
+"pt": "Enviar Mensagem na Rede"
+},
+"wf_act_send_signal": {
+"campos": "Opções de sinal: Enviar sinal para cada mobi / Enviar sinal para cada usuário; Selecionar Mobi [0/20]; Atraso; avançado: Antenas (Use mobis escolhidos [0/20], com botão de escolha), Mobis para enviar (padrão Usar mobis do seletor), Habbos para enviar (padrão Usar usuários do seletor)",
+"cat": "Efeito",
+"formato": "ok",
+"modelo": {
+"altura": 0.65,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [
+100,
+200
+],
+"items": [],
+"options": [
+0,
+0
+],
+"secondItems": [],
+"userSources": [
+200
+],
+"variableIds": []
+},
+"tipo": "effects"
+},
+"pt": "Mandar Sinal"
+},
+"wf_act_set_altitude": {
+"campos": "Escolha o tipo: Aumentar / Diminuir / Configurar valor; Selecionar altura (número + barra); Selecionar Mobi; Atraso; avançado",
+"cat": "Efeito",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [
+100
+],
+"items": [],
+"options": [
+0,
+0
+],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "effects"
+},
+"opcoes": [
+[
+"op",
+1,
+"Tipo",
+[
+[
+0,
+"Aumentar"
+],
+[
+1,
+"Diminuir"
+],
+[
+2,
+"Configurar valor"
+]
+]
+],
+[
+"num",
+0,
+"Altura (× 0,01)"
+]
+],
+"pt": "Configurar a Altura do Mobi"
+},
+"wf_act_set_highlight": {
+"campos": "Quem deve ver o efeito?: Usuários selecionados / Todos, incluindo usuários que entrarem depois; Tipo de realce: Contorno / Brilho suave / Tonalidade de cor / Clarear / Aura neon; Intensidade: Desativado / Ativado; Cor do realce: paleta de 21 cores; Animação: Constante / Pulsante; Função de suavização: Instantâneo / Linear / Início suave / Fim suave / Início e fim suaves; Atraso; Selecionar alvo: Use mobis escolhidos (alternador mobi/usuário); Visível para: Use o usuário acionador",
+"cat": "Efeito",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [
+100
+],
+"items": [],
+"options": [
+0,
+0,
+100,
+16771584,
+0,
+4,
+0
+],
+"secondItems": [],
+"userSources": [
+0,
+0
+],
+"variableIds": []
+},
+"tipo": "effects"
+},
+"opcoes": [
+[
+"op",
+0,
+"Quem vê",
+[
+[
+0,
+"Usuários selecionados"
+],
+[
+1,
+"Todos"
+]
+]
+],
+[
+"op",
+1,
+"Tipo",
+[
+[
+0,
+"Contorno"
+],
+[
+1,
+"Brilho suave"
+],
+[
+3,
+"Tonalidade de cor"
+],
+[
+4,
+"Clarear"
+],
+[
+5,
+"Aura neon"
+]
+]
+],
+[
+"num",
+2,
+"Intensidade (0–100)"
+],
+[
+"num",
+3,
+"Cor (RGB)"
+],
+[
+"op",
+4,
+"Animação",
+[
+[
+0,
+"Constante"
+],
+[
+1,
+"Pulsante"
+]
+]
+],
+[
+"op",
+5,
+"Suavização",
+[
+[
+0,
+"Instantâneo"
+],
+[
+1,
+"Linear"
+],
+[
+2,
+"Início suave"
+],
+[
+3,
+"Fim suave"
+],
+[
+4,
+"Início e fim suaves"
+]
+]
+]
+],
+"pt": "Definir Realce"
+},
+"wf_act_set_visibility": {
+"campos": "Quem deve ver o efeito? (Usuários selecionados / Todos, incluindo usuários que entrarem depois); Visibilidade: Visível / Invisível; Comportamento de clique: Permitir que os cliques atravessem o alvo; Função de suavização (lista); Atraso; Selecionar alvo: Use mobis escolhidos [0/20] (alternador mobi/usuário); Visível para: Use o usuário acionador",
+"cat": "Efeito",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [
+100
+],
+"items": [],
+"options": [
+0,
+100,
+0,
+4,
+0
+],
+"secondItems": [],
+"userSources": [
+0,
+0
+],
+"variableIds": []
+},
+"tipo": "effects"
+},
+"opcoes": [
+[
+"op",
+0,
+"Quem vê",
+[
+[
+0,
+"Usuários selecionados"
+],
+[
+1,
+"Todos"
+]
+]
+],
+[
+"op",
+1,
+"Visibilidade",
+[
+[
+0,
+"Visível"
+],
+[
+100,
+"Invisível"
+]
+]
+],
+[
+"op",
+2,
+"Cliques atravessam",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"op",
+3,
+"Suavização",
+[
+[
+0,
+"Instantâneo"
+],
+[
+1,
+"Linear"
+],
+[
+2,
+"Início suave"
+],
+[
+3,
+"Fim suave"
+],
+[
+4,
+"Início e fim suaves"
+]
+]
+]
+],
+"pt": "Definir Visibilidade"
+},
+"wf_act_show_message": {
+"campos": "Informações de uso: tags [red]text[/red], [b]bold[/b], [blue]info[/blue]; Mensagem (texto, botão expandir); Visibilidade: Somente o usuário / Todos; Estilo de notificação (lista): Notificação padrão, Notificação vermelha, Notificação verde, Notificação azul (padrão), Alerta, Informação, Atenção, Errado, Errado (círculo), Correto, Correto (círculo), Ponto de interrogação, Ponto de interrogação (círculo), Seta para cima, Seta para cima (círculo), Seta para baixo, Seta para baixo (círculo), Caveira, Caveira 2, Lupa; Largura Balão de Fala: Preferência do usuário / Largo / Normal / Fino; Atraso; avançado: Selecionar usuários fonte: Use o usuário acionador / Usar usuários do seletor / Usar usuários do Sinal",
+"cat": "Efeito",
+"formato": "ok",
+"modelo": {
+"altura": 0.65,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [],
+"items": [],
+"options": [
+0,
+202,
+-1
+],
+"secondItems": [],
+"userSources": [
+0
+],
+"variableIds": []
+},
+"tipo": "effects"
+},
+"opcoes": [
+[
+"texto",
+"Mensagem"
+],
+[
+"op",
+0,
+"Quem vê",
+[
+[
+0,
+"Somente o usuário"
+],
+[
+1,
+"Todos"
+]
+]
+],
+[
+"op",
+1,
+"Estilo",
+[
+[
+34,
+"Notificação padrão"
+],
+[
+200,
+"Notificação vermelha"
+],
+[
+201,
+"Notificação verde"
+],
+[
+202,
+"Notificação azul (padrão)"
+],
+[
+210,
+"Alerta"
+],
+[
+211,
+"Informação"
+],
+[
+212,
+"Atenção"
+],
+[
+220,
+"Errado"
+],
+[
+221,
+"Errado (círculo)"
+],
+[
+222,
+"Correto"
+],
+[
+223,
+"Correto (círculo)"
+],
+[
+224,
+"Ponto de interrogação"
+],
+[
+225,
+"Ponto de interrogação (círculo)"
+],
+[
+226,
+"Seta para cima"
+],
+[
+227,
+"Seta para cima (círculo)"
+],
+[
+228,
+"Seta para baixo"
+],
+[
+229,
+"Seta para baixo (círculo)"
+],
+[
+250,
+"Caveira"
+],
+[
+251,
+"Caveira 2"
+],
+[
+252,
+"Lupa"
+]
+]
+],
+[
+"op",
+2,
+"Largura do balão",
+[
+[
+-1,
+"padrão"
+],
+[
+0,
+"Largo"
+],
+[
+1,
+"Normal"
+],
+[
+2,
+"Fino"
+]
+]
+]
+],
+"pt": "Mostrar mensagem"
+},
+"wf_act_teleport_to": {
+"campos": "Opções de Tele: Teletransporte rápido; Selecionar Mobi; Atraso; avançado",
+"cat": "Efeito",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [
+100
+],
+"items": [],
+"options": [
+0
+],
+"secondItems": [],
+"userSources": [
+0
+],
+"variableIds": []
+},
+"tipo": "effects"
+},
+"opcoes": [
+[
+"op",
+0,
+"Teletransporte rápido",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+]
+],
+"pt": "Teleportar para Mobi"
+},
+"wf_act_teleport_to_room": {
+"campos": "Selecionar Mobi; Atraso; avançado",
+"cat": "Efeito",
+"formato": "sem",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [
+100
+],
+"items": [],
+"options": [],
+"secondItems": [],
+"userSources": [
+0
+],
+"variableIds": []
+},
+"tipo": "effects"
+},
+"pt": "Teletransportar para o Quarto"
+},
+"wf_act_toggle_state": {
+"campos": "Escolha o tipo de alternância: Alternar para o próximo estado / Alternar para o estado anterior; Selecionar Mobi [0/20]; Atraso (segundos) + barra; avançado",
+"cat": "Efeito",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [
+100
+],
+"items": [],
+"options": [
+0
+],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "effects"
+},
+"opcoes": [
+[
+"op",
+0,
+"Alternar para",
+[
+[
+0,
+"o próximo estado"
+],
+[
+1,
+"o estado anterior"
+]
+]
+]
+],
+"pt": "Mudar estado do Mobi"
+},
+"wf_act_toggle_to_rnd": {
+"campos": "Selecionar Mobi; Atraso; avançado",
+"cat": "Efeito",
+"formato": "sem",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [
+100
+],
+"items": [],
+"options": [],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "effects"
+},
+"pt": "Alterar mobi para estado aleatório"
+},
+"wf_act_unfreeze": {
+"campos": "Atraso; avançado",
+"cat": "Efeito",
+"formato": "sem",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [],
+"items": [],
+"options": [],
+"secondItems": [],
+"userSources": [
+0
+],
+"variableIds": []
+},
+"tipo": "effects"
+},
+"pt": "Descongelar Habbo"
+},
+"wf_act_user_to_furni": {
+"campos": "Se o usuário estivesse andando: Continuar andando se for movido para junto do alvo / Continuar andando / Parar de andar; Selecionar Mobi; Atraso; Os mobis alvo: Use mobis escolhidos; O usuário em movimento: Use o usuário acionador",
+"cat": "Efeito",
+"formato": "ok",
+"modelo": {
+"altura": 0.65,
+"e": {
+"config": "",
+"delay": 0,
+"furniSources": [
+100
+],
+"items": [],
+"options": [
+0
+],
+"secondItems": [],
+"userSources": [
+0
+],
+"variableIds": []
+},
+"tipo": "effects"
+},
+"opcoes": [
+[
+"op",
+0,
+"Se o usuário estava andando",
+[
+[
+0,
+"Continuar se for movido junto do alvo"
+],
+[
+1,
+"Continuar andando"
+],
+[
+2,
+"Parar de andar"
+]
+]
+]
+],
+"pt": "Move Usuário ao Mobi"
+},
+"wf_antenna1": {
+"campos": "mobi antena (alvo das Antenas em Mandar Sinal)",
+"cat": "Extra",
+"formato": "fora",
+"pt": "Antena Wired"
+},
+"wf_antenna2": {
+"campos": "mobi antena pequena",
+"cat": "Extra",
+"formato": "fora",
+"pt": "Antena Wired Pequena"
+},
+"wf_cnd_actor_dir": {
+"campos": "Selecionar direção: 8 caixas (várias permitidas); avançado",
+"cat": "Condição",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [
+0
+],
+"quantifier": 0,
+"secondItems": [],
+"userSources": [
+0
+],
+"variableIds": []
+},
+"tipo": "conditions"
+},
+"opcoes": [
+[
+"bits",
+0,
+"Direções",
+[
+[
+0,
+"↗ Norte"
+],
+[
+1,
+"→ Nordeste"
+],
+[
+2,
+"↘ Leste"
+],
+[
+3,
+"↓ Sudeste"
+],
+[
+4,
+"↙ Sul"
+],
+[
+5,
+"← Sudoeste"
+],
+[
+6,
+"↖ Oeste"
+],
+[
+7,
+"↑ Noroeste"
+]
+]
+]
+],
+"pt": "Direção do Habbo"
+},
+"wf_cnd_actor_in_group": {
+"campos": "Escolha o grupo: Grupo atual / Selecionar da lista; avançado: Condição de correspondência se: Todos os usuários coincidem / Qualquer um dos usuários coincide; Selecionar usuários fonte: Use o usuário acionador",
+"cat": "Condição",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [],
+"quantifier": 0,
+"secondItems": [],
+"userSources": [
+0
+],
+"variableIds": []
+},
+"tipo": "conditions"
+},
+"opcoes": [
+[
+"texto",
+"Id do grupo"
+]
+],
+"pt": "Membro do Grupo"
+},
+"wf_cnd_actor_in_team": {
+"campos": "Escolha um time: Qualquer Equipe / Vermelho / Verde / Azul / Amarelo; avançado",
+"cat": "Condição",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [
+0
+],
+"quantifier": 0,
+"secondItems": [],
+"userSources": [
+0
+],
+"variableIds": []
+},
+"tipo": "conditions"
+},
+"opcoes": [
+[
+"op",
+0,
+"Time",
+[
+[
+0,
+"time do ativador"
+],
+[
+1,
+"Vermelho"
+],
+[
+2,
+"Verde"
+],
+[
+3,
+"Azul"
+],
+[
+4,
+"Amarelo"
+]
+]
+]
+],
+"pt": "Membro da Equipe"
+},
+"wf_cnd_chest_has_item_type": {
+"campos": "Tipo > ≥ = ≤ < ≠; Comparar valor; Todos / Qualquer um; Tipos de Mobis para checar: Use mobis escolhidos; Baús: Escolha de mobis secundários",
+"cat": "Baú",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [
+100,
+101,
+0
+],
+"items": [],
+"options": [
+0,
+0,
+-20,
+2
+],
+"quantifier": 0,
+"secondItems": [],
+"userSources": [
+0
+],
+"variableIds": [
+"0"
+]
+},
+"tipo": "conditions"
+},
+"opcoes": [
+[
+"op",
+3,
+"Comparação",
+[
+[
+0,
+"<"
+],
+[
+1,
+"="
+],
+[
+2,
+">"
+],
+[
+3,
+"≤"
+],
+[
+4,
+"≠"
+],
+[
+5,
+"≥"
+]
+]
+],
+[
+"num",
+0,
+"Valor"
+]
+],
+"pt": "Baú Contém Tipo de Mobi"
+},
+"wf_cnd_chest_has_items": {
+"campos": "Tipo > ≥ = ≤ < ≠; Comparar valor; Todos os mobis coincidem / Qualquer um; Baús: Use mobis escolhidos",
+"cat": "Baú",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [
+100,
+200
+],
+"items": [],
+"options": [
+0,
+0,
+-20,
+2
+],
+"quantifier": 0,
+"secondItems": [],
+"userSources": [
+200
+],
+"variableIds": [
+"0"
+]
+},
+"tipo": "conditions"
+},
+"opcoes": [
+[
+"op",
+3,
+"Comparação",
+[
+[
+0,
+"<"
+],
+[
+1,
+"="
+],
+[
+2,
+">"
+],
+[
+3,
+"≤"
+],
+[
+4,
+"≠"
+],
+[
+5,
+"≥"
+]
+]
+],
+[
+"num",
+0,
+"Valor"
+]
+],
+"pt": "Baú Possui X Itens"
+},
+"wf_cnd_counter_time_matches": {
+"campos": "Escolha o tipo: Menor que / Igual / Maior que; Passaram N minutos (barra); passaram N segundos (barra); Selecionar Mobi; avançado",
+"cat": "Condição",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [
+100
+],
+"items": [],
+"options": [
+0,
+0,
+0,
+0
+],
+"quantifier": 0,
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "conditions"
+},
+"opcoes": [
+[
+"op",
+3,
+"Comparação",
+[
+[
+0,
+"Menor que"
+],
+[
+1,
+"Igual"
+],
+[
+2,
+"Maior que"
+]
+]
+],
+[
+"num",
+1,
+"Minutos"
+],
+[
+"num",
+0,
+"Segundos"
+],
+[
+"op",
+2,
+"+ 0,5 s",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+]
+],
+"pt": "Contador coincide"
+},
+"wf_cnd_date_rng_active": {
+"campos": "Data de início / Data do final (AAAA/MM/DD HH:MM)",
+"cat": "Arquivo",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [
+0,
+0
+],
+"quantifier": 0,
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "conditions"
+},
+"opcoes": [
+[
+"num",
+0,
+"Início (epoch s)"
+],
+[
+"num",
+1,
+"Fim (epoch s)"
+]
+],
+"pt": "Data e Hora"
+},
+"wf_cnd_furnis_hv_avtrs": {
+"campos": "Permite ativação se: um dos mobis selecionados possui um avatar / todos os mobis selecionados possuem avatares (padrão); Selecionar Mobi; avançado",
+"cat": "Condição",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [
+100
+],
+"items": [],
+"options": [
+1
+],
+"quantifier": 0,
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "conditions"
+},
+"opcoes": [
+[
+"op",
+0,
+"Permite se",
+[
+[
+1,
+"todos têm avatares"
+],
+[
+0,
+"um dos mobis tem"
+]
+]
+]
+],
+"pt": "Mobis com Habbos"
+},
+"wf_cnd_has_altitude": {
+"campos": "Escolha o tipo: Menor que / Igual / Maior que; Selecionar altura (número + barra); Selecionar Mobi; avançado",
+"cat": "Condição",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [
+100
+],
+"items": [],
+"options": [
+0,
+0
+],
+"quantifier": 0,
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "conditions"
+},
+"opcoes": [
+[
+"op",
+1,
+"Comparação",
+[
+[
+0,
+"Menor que"
+],
+[
+1,
+"Igual"
+],
+[
+2,
+"Maior que"
+]
+]
+],
+[
+"num",
+0,
+"Altura (× 0,01)"
+]
+],
+"pt": "Altura do Mobi Coincide"
+},
+"wf_cnd_has_furni_on": {
+"campos": "Permite ativação se: um dos Mobis selecionados tem Mobi em cima (padrão) / Todos têm Mobi em cima; Selecionar Mobi; avançado",
+"cat": "Condição",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [
+100
+],
+"items": [],
+"options": [
+0
+],
+"quantifier": 0,
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "conditions"
+},
+"opcoes": [
+[
+"op",
+0,
+"Permite se",
+[
+[
+0,
+"um dos mobis"
+],
+[
+1,
+"todos os mobis"
+]
+]
+]
+],
+"pt": "Ter Mobi em cima"
+},
+"wf_cnd_has_handitem": {
+"campos": "Item de mão (lista, padrão Suco); botão Copiar meu item de mão; avançado",
+"cat": "Condição",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [
+2
+],
+"quantifier": 0,
+"secondItems": [],
+"userSources": [
+0
+],
+"variableIds": []
+},
+"tipo": "conditions"
+},
+"opcoes": [
+[
+"op",
+0,
+"Item de mão",
+[
+[
+0,
+"Nenhum"
+],
+[
+2,
+"Suco"
+],
+[
+5,
+"Leite"
+],
+[
+7,
+"Água"
+],
+[
+8,
+"Café"
+],
+[
+9,
+"Café Descafeinado"
+],
+[
+10,
+"Café com leite"
+],
+[
+27,
+"Chá Árabe"
+]
+]
+]
+],
+"pt": "Usuário tem item de mão"
+},
+"wf_cnd_has_var": {
+"campos": "Selecione uma variável (busca) + alternador de tipo (mobi/usuário/contexto/sala); Condição de correspondência: Todas as variáveis correspondem / Qualquer uma; Origem da variável",
+"cat": "Variável",
+"formato": "ok",
+"modelo": {
+"altura": 0.65,
+"e": {
+"config": "",
+"furniSources": [
+100
+],
+"items": [],
+"options": [
+1
+],
+"quantifier": 0,
+"secondItems": [],
+"userSources": [
+0
+],
+"variableIds": [
+"0"
+]
+},
+"tipo": "conditions"
+},
+"opcoes": [
+[
+"var",
+0,
+"Variável"
+],
+[
+"op",
+0,
+"Dono",
+[
+[
+0,
+"mobi"
+],
+[
+1,
+"usuário"
+],
+[
+-10,
+"global"
+],
+[
+-20,
+"contexto"
+]
+]
+]
+],
+"pt": "Tem Variável"
+},
+"wf_cnd_match_date": {
+"campos": "Dia da semana: 7 caixas (todas marcadas); Dia: Não filtrar / Exato / Período; Mês: 12 caixas (todas marcadas); Ano: Não filtrar / Exato / Período; Selecione o fuso horário (padrão Europe/Lisbon)",
+"cat": "Condição",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [
+0,
+0,
+127,
+1,
+1,
+4095,
+0,
+0
+],
+"quantifier": 0,
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "conditions"
+},
+"opcoes": [
+[
+"bits",
+2,
+"Dias da semana",
+[
+[
+0,
+"seg"
+],
+[
+1,
+"ter"
+],
+[
+2,
+"qua"
+],
+[
+3,
+"qui"
+],
+[
+4,
+"sex"
+],
+[
+5,
+"sáb"
+],
+[
+6,
+"dom"
+]
+]
+],
+[
+"op",
+0,
+"Filtrar o dia",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"num",
+3,
+"Dia de"
+],
+[
+"num",
+4,
+"Dia até"
+],
+[
+"bits",
+5,
+"Meses",
+[
+[
+0,
+"jan"
+],
+[
+1,
+"fev"
+],
+[
+2,
+"mar"
+],
+[
+3,
+"abr"
+],
+[
+4,
+"mai"
+],
+[
+5,
+"jun"
+],
+[
+6,
+"jul"
+],
+[
+7,
+"ago"
+],
+[
+8,
+"set"
+],
+[
+9,
+"out"
+],
+[
+10,
+"nov"
+],
+[
+11,
+"dez"
+]
+]
+],
+[
+"op",
+1,
+"Filtrar o ano",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"num",
+6,
+"Ano de"
+],
+[
+"num",
+7,
+"Ano até"
+],
+[
+"texto",
+"Fuso horário"
+]
+],
+"pt": "Data coincide"
+},
+"wf_cnd_match_snapshot": {
+"campos": "link 'Selecionar Mobi para aplicar uma Condição'; critérios: Atual estado do Mobi / Atual direção / Atual posição no Quarto / Altura atual; Selecionar Mobi; avançado",
+"cat": "Condição",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [
+100
+],
+"items": [],
+"options": [
+0,
+0,
+0,
+0
+],
+"quantifier": 0,
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "conditions"
+},
+"opcoes": [
+[
+"op",
+0,
+"Estado",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"op",
+1,
+"Direção",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"op",
+2,
+"Posição",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"op",
+3,
+"Altura",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+]
+],
+"pt": "Estado e Posição do Mobi combinam"
+},
+"wf_cnd_match_time": {
+"campos": "Horas / Minutos / Segundos: cada um Não filtrar / Exato N / Período A–B; Selecione o fuso horário (lista, padrão Europe/Lisbon)",
+"cat": "Condição",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+],
+"quantifier": 0,
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "conditions"
+},
+"opcoes": [
+[
+"op",
+2,
+"Filtrar horas",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"num",
+7,
+"Hora de"
+],
+[
+"num",
+8,
+"Hora até"
+],
+[
+"op",
+1,
+"Filtrar minutos",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"num",
+5,
+"Minuto de"
+],
+[
+"num",
+6,
+"Minuto até"
+],
+[
+"op",
+0,
+"Filtrar segundos",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"num",
+3,
+"Segundo de"
+],
+[
+"num",
+4,
+"Segundo até"
+],
+[
+"texto",
+"Fuso horário"
+]
+],
+"pt": "Tempo coincide"
+},
+"wf_cnd_neg_has_var": {
+"campos": "Selecione uma variável (busca) + alternador de tipo (mobi/usuário/contexto/sala); Qualquer uma das variáveis NÃO / Nenhuma das variáveis corresponde; Origem",
+"cat": "Variável",
+"formato": "ok",
+"modelo": {
+"altura": 0.65,
+"e": {
+"config": "",
+"furniSources": [
+100
+],
+"items": [],
+"options": [
+1
+],
+"quantifier": 0,
+"secondItems": [],
+"userSources": [
+0
+],
+"variableIds": [
+"0"
+]
+},
+"tipo": "conditions"
+},
+"pt": "NÃO tem Variável (NEGATIVA)"
+},
+"wf_cnd_not_furni_on": {
+"campos": "Permite ativação se: um ou mais mobis NÃO têm mobis em cima (padrão) / Todos NÃO têm outros mobis em cima; Selecionar Mobi; avançado",
+"cat": "Condição",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [
+100
+],
+"items": [],
+"options": [
+0
+],
+"quantifier": 0,
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "conditions"
+},
+"opcoes": [
+[
+"op",
+0,
+"Permite se",
+[
+[
+0,
+"um dos mobis"
+],
+[
+1,
+"todos os mobis"
+]
+]
+]
+],
+"pt": "NÃO há Mobis em cima (NEGATIVA)"
+},
+"wf_cnd_not_has_handitem": {
+"campos": "Item de mão (lista); Copiar meu item de mão; avançado",
+"cat": "Condição",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [
+2
+],
+"quantifier": 0,
+"secondItems": [],
+"userSources": [
+0
+],
+"variableIds": []
+},
+"tipo": "conditions"
+},
+"opcoes": [
+[
+"op",
+0,
+"Item de mão",
+[
+[
+0,
+"Nenhum"
+],
+[
+2,
+"Suco"
+],
+[
+5,
+"Leite"
+],
+[
+7,
+"Água"
+],
+[
+8,
+"Café"
+],
+[
+9,
+"Café Descafeinado"
+],
+[
+10,
+"Café com leite"
+],
+[
+27,
+"Chá Árabe"
+]
+]
+]
+],
+"pt": "Habbo NÃO tem item de mão (NEGATIVA)"
+},
+"wf_cnd_not_hv_avtrs": {
+"campos": "Permite ativação se: um dos mobis não possui nenhum avatar / todos os mobis não possuem avatares (padrão na tela); Selecionar Mobi; avançado",
+"cat": "Condição",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [
+100
+],
+"items": [],
+"options": [
+0
+],
+"quantifier": 0,
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "conditions"
+},
+"opcoes": [
+[
+"op",
+0,
+"Permite se",
+[
+[
+0,
+"todos não têm avatares"
+],
+[
+1,
+"um dos mobis não tem"
+]
+]
+]
+],
+"pt": "Mobis NÃO têm usuários em cima (NEGATIVA)"
+},
+"wf_cnd_not_in_group": {
+"campos": "Escolha o grupo: Grupo atual / Selecionar da lista; avançado",
+"cat": "Condição",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [],
+"quantifier": 0,
+"secondItems": [],
+"userSources": [
+0
+],
+"variableIds": []
+},
+"tipo": "conditions"
+},
+"opcoes": [
+[
+"texto",
+"Id do grupo"
+]
+],
+"pt": "NÃO é membro de grupo (NEGATIVA)"
+},
+"wf_cnd_not_in_team": {
+"campos": "Escolha um time: Qualquer Equipe / Vermelho / Verde / Azul / Amarelo; avançado",
+"cat": "Condição",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [
+0
+],
+"quantifier": 0,
+"secondItems": [],
+"userSources": [
+0
+],
+"variableIds": []
+},
+"tipo": "conditions"
+},
+"opcoes": [
+[
+"op",
+0,
+"Time",
+[
+[
+0,
+"time do ativador"
+],
+[
+1,
+"Vermelho"
+],
+[
+2,
+"Verde"
+],
+[
+3,
+"Azul"
+],
+[
+4,
+"Amarelo"
+]
+]
+]
+],
+"pt": "NÃO é membro da equipe (NEGATIVA)"
+},
+"wf_cnd_not_match_snap": {
+"campos": "negativo de Estado e Posição do Mobi combinam; mesmos critérios",
+"cat": "Condição",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [
+100
+],
+"items": [],
+"options": [
+0,
+0,
+0,
+0
+],
+"quantifier": 0,
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "conditions"
+},
+"opcoes": [
+[
+"op",
+0,
+"Estado",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"op",
+1,
+"Direção",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"op",
+2,
+"Posição",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"op",
+3,
+"Altura",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+]
+],
+"pt": "O estado do Mobi NÃO coincide (NEGATIVA)"
+},
+"wf_cnd_not_stuff_is": {
+"campos": "Selecionar Mobi; Condição de correspondência se: Algum dos mobis não coincide / Nenhum dos mobis coincide; Os mobis para combinar: Use o item de ativação; Mobis para comparar com: Use mobis escolhidos",
+"cat": "Condição",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [
+0,
+100
+],
+"items": [],
+"options": [],
+"quantifier": 0,
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "conditions"
+},
+"pt": "Mobi NÃO coincide (NEGATIVA)"
+},
+"wf_cnd_not_trggrer_on": {
+"campos": "Selecionar Mobi; avançado",
+"cat": "Condição",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [
+100
+],
+"items": [],
+"options": [],
+"quantifier": 0,
+"secondItems": [],
+"userSources": [
+0
+],
+"variableIds": []
+},
+"tipo": "conditions"
+},
+"pt": "Ativador NÃO está no Mobi (NEGATIVA)"
+},
+"wf_cnd_not_triggerer_match": {
+"campos": "Tipo de Usuário: Habbo / Mascote / Bot; Qualquer Habbo / Especificar Habbo; avançado",
+"cat": "Condição",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [
+1
+],
+"quantifier": 0,
+"secondItems": [],
+"userSources": [
+0,
+101
+],
+"variableIds": []
+},
+"tipo": "conditions"
+},
+"opcoes": [
+[
+"op",
+0,
+"Tipo",
+[
+[
+1,
+"Habbo"
+],
+[
+2,
+"Mascote"
+],
+[
+4,
+"Bot"
+]
+]
+],
+[
+"texto",
+"Nome (vazio = qualquer)"
+]
+],
+"pt": "Ativador NÃO coincide (NEGATIVA)"
+},
+"wf_cnd_not_user_count": {
+"campos": "Ao menos N / Não mais de N pessoas",
+"cat": "Arquivo",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [
+1,
+50
+],
+"quantifier": 0,
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "conditions"
+},
+"opcoes": [
+[
+"num",
+0,
+"Ao menos"
+],
+[
+"num",
+1,
+"Não mais de"
+]
+],
+"pt": "NÃO há usuários suficientes no quarto (NEGATIVA)"
+},
+"wf_cnd_not_user_performs_action": {
+"campos": "Ação (lista): Acenar, Mandar um beijo, Rir, Curti!, Acordar, Inativo, Sentar, Levantar, Deitar, Sinais, Dançar, 67 (temporary); avançado",
+"cat": "Condição",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [
+0
+],
+"quantifier": 0,
+"secondItems": [],
+"userSources": [
+0
+],
+"variableIds": []
+},
+"tipo": "conditions"
+},
+"opcoes": [
+[
+"op",
+0,
+"Ação",
+[
+[
+0,
+"Acenar"
+],
+[
+1,
+"Mandar um beijo"
+],
+[
+2,
+"Rir"
+],
+[
+3,
+"Curti!"
+],
+[
+4,
+"Acordar"
+],
+[
+5,
+"Inativo"
+],
+[
+6,
+"Sentar"
+],
+[
+7,
+"Levantar"
+],
+[
+8,
+"Deitar"
+],
+[
+10,
+"Sinais"
+],
+[
+11,
+"Dançar"
+]
+]
+],
+[
+"texto",
+"Filtro (dance N / número do sinal)"
+]
+],
+"pt": "Habbo não faz NENHUMA ação (NEGATIVA)"
+},
+"wf_cnd_slc_quantity": {
+"campos": "Escolha o tipo: Menor que / Igual / Maior que (só esses três); Comparar com: N (padrão 5, barra); Selecione a fonte: Usar mobis do seletor (alternador mobi/usuário)",
+"cat": "Condição",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [
+200
+],
+"items": [],
+"options": [
+0,
+5,
+0
+],
+"quantifier": 0,
+"secondItems": [],
+"userSources": [
+200
+],
+"variableIds": []
+},
+"tipo": "conditions"
+},
+"opcoes": [
+[
+"op",
+0,
+"Contar",
+[
+[
+0,
+"mobis"
+],
+[
+1,
+"usuários"
+]
+]
+],
+[
+"op",
+2,
+"Comparação",
+[
+[
+0,
+"menor que"
+],
+[
+1,
+"igual a"
+],
+[
+2,
+"maior que"
+]
+]
+],
+[
+"num",
+1,
+"Quantidade"
+]
+],
+"pt": "Selecionar Quantidade"
+},
+"wf_cnd_stuff_is": {
+"campos": "Selecionar Mobi; Condição de correspondência se: Todos os mobis coincidem / Qualquer um dos mobis coincide; Os mobis para combinar: Use o item de ativação; Mobis para comparar com: Use mobis escolhidos [0/20]",
+"cat": "Condição",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [
+0,
+100
+],
+"items": [],
+"options": [],
+"quantifier": 0,
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "conditions"
+},
+"pt": "Tipo de Mobis coincidem"
+},
+"wf_cnd_team_has_rank": {
+"campos": "Escolha um time: Ativador da equipe / Vermelho / Verde / Azul / Amarelo; Posicionamento: 1º / 2º / 3º / 4º; avançado",
+"cat": "Condição",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [
+0,
+0
+],
+"quantifier": 0,
+"secondItems": [],
+"userSources": [
+0
+],
+"variableIds": []
+},
+"tipo": "conditions"
+},
+"opcoes": [
+[
+"op",
+0,
+"Time",
+[
+[
+0,
+"time do ativador"
+],
+[
+1,
+"Vermelho"
+],
+[
+2,
+"Verde"
+],
+[
+3,
+"Azul"
+],
+[
+4,
+"Amarelo"
+]
+]
+],
+[
+"op",
+1,
+"Posição",
+[
+[
+0,
+"1º"
+],
+[
+1,
+"2º"
+],
+[
+2,
+"3º"
+],
+[
+3,
+"4º"
+]
+]
+]
+],
+"pt": "Equipe está vencendo"
+},
+"wf_cnd_team_has_score": {
+"campos": "Escolha um time: Ativador da equipe / Vermelho / Verde / Azul / Amarelo; Escolha o tipo: Menor que / Igual / Maior que; Equipe tem que marcar: N (barra); avançado",
+"cat": "Condição",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [
+0,
+0,
+0
+],
+"quantifier": 0,
+"secondItems": [],
+"userSources": [
+0
+],
+"variableIds": []
+},
+"tipo": "conditions"
+},
+"opcoes": [
+[
+"op",
+0,
+"Time",
+[
+[
+0,
+"time do ativador"
+],
+[
+1,
+"Vermelho"
+],
+[
+2,
+"Verde"
+],
+[
+3,
+"Azul"
+],
+[
+4,
+"Amarelo"
+]
+]
+],
+[
+"op",
+2,
+"Comparação",
+[
+[
+0,
+"Menor que"
+],
+[
+1,
+"Igual"
+],
+[
+2,
+"Maior que"
+]
+]
+],
+[
+"num",
+1,
+"Pontos"
+]
+],
+"pt": "Equipe marcou ponto"
+},
+"wf_cnd_time_less_than": {
+"campos": "Ativar antes de: N s (barra; options [20] aparece como 9.5 s)",
+"cat": "Arquivo",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [
+20
+],
+"quantifier": 0,
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "conditions"
+},
+"opcoes": [
+[
+"num",
+0,
+"N (tempo = (N−1)/2 s)"
+]
+],
+"pt": "Menos de X segundos passados desde o reinício do temporizador"
+},
+"wf_cnd_time_more_than": {
+"campos": "Ativar depois de: N s (options [20] aparece como 9.5 s)",
+"cat": "Arquivo",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [
+20
+],
+"quantifier": 0,
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "conditions"
+},
+"opcoes": [
+[
+"num",
+0,
+"N (tempo = (N−1)/2 s)"
+]
+],
+"pt": "Mais de X segundos passados"
+},
+"wf_cnd_trggrer_on_frn": {
+"campos": "Selecionar Mobi; avançado",
+"cat": "Condição",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [
+100
+],
+"items": [],
+"options": [],
+"quantifier": 0,
+"secondItems": [],
+"userSources": [
+0
+],
+"variableIds": []
+},
+"tipo": "conditions"
+},
+"pt": "Habbo Ativador está no Mobi"
+},
+"wf_cnd_triggerer_match": {
+"campos": "Tipo de Usuário: Habbo / Mascote / Bot; Selecione o nome do ativador: Qualquer Habbo / Especificar Habbo (texto); avançado",
+"cat": "Condição",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [
+1
+],
+"quantifier": 0,
+"secondItems": [],
+"userSources": [
+0,
+101
+],
+"variableIds": []
+},
+"tipo": "conditions"
+},
+"opcoes": [
+[
+"op",
+0,
+"Tipo",
+[
+[
+1,
+"Habbo"
+],
+[
+2,
+"Mascote"
+],
+[
+4,
+"Bot"
+]
+]
+],
+[
+"texto",
+"Nome (vazio = qualquer)"
+]
+],
+"pt": "Ativador coincide"
+},
+"wf_cnd_ui_is_open": {
+"campos": "Grupo de Janelas: Corresponder janelas do mesmo Grupo de Janelas (caixa). Condição de correspondência se: Todos os mobis coincidem / Qualquer um dos mobis coincide. Selecione uma interface Wired: mobis escolhidos [0/20] (as setas trocam a fonte, por exemplo para mobis do seletor). Selecionar usuários fonte: usuário acionador (as setas trocam a fonte).",
+"cat": "Interface",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [
+100
+],
+"items": [],
+"options": [
+0
+],
+"quantifier": 0,
+"secondItems": [],
+"userSources": [
+0
+],
+"variableIds": []
+},
+"tipo": "conditions"
+},
+"pt": "A Interface está aberta"
+},
+"wf_cnd_ui_not_open": {
+"campos": "Grupo de Janelas: Corresponder janelas do mesmo Grupo de Janelas (caixa). Condição de correspondência se: Algum dos mobis não coincide / Nenhum dos mobis coincide. Selecione uma interface Wired: mobis escolhidos [0/20] (as setas trocam a fonte, por exemplo para mobis do seletor). Selecionar usuários fonte: usuário acionador (as setas trocam a fonte).",
+"cat": "Interface",
+"formato": "ok",
+"opcoes": [
+[
+"op",
+0,
+"Corresponder janelas do mesmo grupo",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+]
+],
+"pt": "Interface NÃO está Aberta"
+},
+"wf_cnd_user_count_in": {
+"campos": "Ao menos N pessoas (padrão 1); Não mais de N pessoas (padrão 50)",
+"cat": "Arquivo",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [
+1,
+50
+],
+"quantifier": 0,
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "conditions"
+},
+"opcoes": [
+[
+"num",
+0,
+"Ao menos"
+],
+[
+"num",
+1,
+"Não mais de"
+]
+],
+"pt": "Número de usuários no quarto"
+},
+"wf_cnd_user_performs_action": {
+"campos": "Ação (lista): Acenar, Mandar um beijo, Rir, Curti!, Acordar, Inativo, Sentar, Levantar, Deitar, Sinais, Dançar, 67 (temporary); avançado",
+"cat": "Condição",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [
+0
+],
+"quantifier": 0,
+"secondItems": [],
+"userSources": [
+0
+],
+"variableIds": []
+},
+"tipo": "conditions"
+},
+"opcoes": [
+[
+"op",
+0,
+"Ação",
+[
+[
+0,
+"Acenar"
+],
+[
+1,
+"Mandar um beijo"
+],
+[
+2,
+"Rir"
+],
+[
+3,
+"Curti!"
+],
+[
+4,
+"Acordar"
+],
+[
+5,
+"Inativo"
+],
+[
+6,
+"Sentar"
+],
+[
+7,
+"Levantar"
+],
+[
+8,
+"Deitar"
+],
+[
+10,
+"Sinais"
+],
+[
+11,
+"Dançar"
+]
+]
+],
+[
+"texto",
+"Filtro (dance N / número do sinal)"
+]
+],
+"pt": "Habbo faz ação"
+},
+"wf_cnd_valid_moves": {
+"campos": "sem campos (usar com Mover Móbis em Grupo)",
+"cat": "Condição",
+"formato": "sem",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [],
+"quantifier": 0,
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "conditions"
+},
+"pt": "pode realizar movimentos"
+},
+"wf_cnd_var_age_match": {
+"campos": "Selecione uma variável (busca) + alternador de tipo (mobi/usuário/contexto/sala); Comparar valor: Data de criação / Data da última modificação; Menor que / Maior que; Selecionar tempo N + unidade (Segundos…); Todas / Qualquer uma; Origem",
+"cat": "Variável",
+"formato": "ok",
+"modelo": {
+"altura": 0.65,
+"e": {
+"config": "",
+"furniSources": [
+0,
+200
+],
+"items": [],
+"options": [
+1,
+0,
+0,
+0,
+0,
+1,
+0,
+-10
+],
+"quantifier": 0,
+"secondItems": [],
+"userSources": [
+0,
+200
+],
+"variableIds": [
+"0",
+"0"
+]
+},
+"tipo": "conditions"
+},
+"opcoes": [
+[
+"var",
+0,
+"Variável"
+],
+[
+"op",
+0,
+"Dono",
+[
+[
+0,
+"mobi"
+],
+[
+1,
+"usuário"
+],
+[
+-10,
+"global"
+],
+[
+-20,
+"contexto"
+]
+]
+],
+[
+"op",
+2,
+"Data",
+[
+[
+0,
+"Data de criação"
+],
+[
+1,
+"Data da última modificação"
+]
+]
+],
+[
+"op",
+1,
+"Comparação",
+[
+[
+0,
+"Menor que"
+],
+[
+2,
+"Maior que"
+]
+]
+],
+[
+"num",
+4,
+"Valor"
+],
+[
+"op",
+5,
+"Unidade",
+[
+[
+0,
+"Milissegundos"
+],
+[
+1,
+"Segundos"
+],
+[
+2,
+"Minutos"
+],
+[
+3,
+"Horas"
+],
+[
+4,
+"Dias"
+],
+[
+5,
+"Semanas"
+],
+[
+6,
+"Meses"
+],
+[
+7,
+"Anos"
+]
+]
+]
+],
+"pt": "Idade Variável"
+},
+"wf_cnd_var_val_match": {
+"campos": "Selecione uma variável (busca) + alternador de tipo (mobi/usuário/contexto/sala); Escolha o tipo: > / ≥ / = / ≤ / < / ≠; Valor referência; Todas correspondem / Qualquer uma; Origem da variável",
+"cat": "Variável",
+"formato": "ok",
+"modelo": {
+"altura": 0.65,
+"e": {
+"config": "",
+"furniSources": [
+0,
+200
+],
+"items": [],
+"options": [
+1,
+2,
+0,
+0,
+0,
+-10,
+0
+],
+"quantifier": 0,
+"secondItems": [],
+"userSources": [
+0,
+200
+],
+"variableIds": [
+"0",
+"0"
+]
+},
+"tipo": "conditions"
+},
+"pt": "Valor Variável"
+},
+"wf_contract_payment": {
+"campos": "mobi contrato (sem diálogo), alvo de Iniciar Transação",
+"cat": "Baú",
+"formato": "fora",
+"pt": "Contrato WIRED: Contrato de Pagamento"
+},
+"wf_contract_reward": {
+"campos": "mobi contrato (sem diálogo)",
+"cat": "Baú",
+"formato": "fora",
+"pt": "Contrato WIRED: Contrato de Prêmio"
+},
+"wf_contract_trade": {
+"campos": "mobi contrato (sem diálogo)",
+"cat": "Baú",
+"formato": "fora",
+"pt": "Contrato WIRED: Contrato de Negociação"
+},
+"wf_game_upcounter1": {
+"campos": "contador/cronômetro (controlado por Controlar Cronômetro)",
+"cat": "Extra",
+"formato": "fora",
+"pt": "Wired Cronômetro de Jogos"
+},
+"wf_game_upcounter2": {
+"campos": "contador",
+"cat": "Extra",
+"formato": "fora",
+"pt": "Wired Cronômetro de Jogos (variante 2)"
+},
+"wf_label": {
+"campos": "Mobi de nota (não é caixa). Botão Configurações: Cor da anotação (Azul…); Quem pode ver: Todos / Usuários com permissão para inspecionar Wired; Manter esta anotação sempre aberta",
+"cat": "Extra",
+"formato": "fora",
+"pt": "Anotação Wired"
+},
+"wf_link": {
+"campos": "mobi de rede (sem diálogo de caixa)",
+"cat": "Extra",
+"formato": "fora",
+"pt": "Torre da Rede Wired"
+},
+"wf_slc_furni_altitude": {
+"campos": "Escolha o tipo: Menor que / Igual / Maior que; Selecionar altura (número + barra); Opções do seletor: Filtrar seleção existente (export 'filter') / Inverter (export 'inverse')",
+"cat": "Seletor",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"filter": false,
+"furniSources": [],
+"inverse": false,
+"items": [],
+"options": [
+0,
+0
+],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "selectors"
+},
+"opcoes": [
+[
+"op",
+1,
+"Comparação",
+[
+[
+0,
+"Menor que"
+],
+[
+1,
+"Igual"
+],
+[
+2,
+"Maior que"
+]
+]
+],
+[
+"num",
+0,
+"Altura (× 0,01)"
+]
+],
+"pt": "Mobi com Altitude"
+},
+"wf_slc_furni_area": {
+"campos": "Seleção de Área: botões Selecione a área / Limpar (arrastar no quarto); Opções do seletor: Filtrar seleção existente (export 'filter') / Inverter (export 'inverse')",
+"cat": "Seletor",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"filter": false,
+"furniSources": [],
+"inverse": false,
+"items": [],
+"options": [
+0,
+0,
+0,
+0
+],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "selectors"
+},
+"opcoes": [
+[
+"num",
+0,
+"X do canto"
+],
+[
+"num",
+1,
+"Y do canto"
+],
+[
+"num",
+2,
+"Largura"
+],
+[
+"num",
+3,
+"Altura"
+]
+],
+"pt": "Mobi na Área"
+},
+"wf_slc_furni_bytype": {
+"campos": "Selecione mobis apenas se o estado corresponder (caixa); Opções do seletor: Filtrar seleção existente (export 'filter') / Inverter (export 'inverse'); Selecionar Mobi [0/20]; avançado",
+"cat": "Seletor",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"filter": false,
+"furniSources": [
+100
+],
+"inverse": false,
+"items": [],
+"options": [
+0
+],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "selectors"
+},
+"opcoes": [
+[
+"op",
+0,
+"Só se o estado corresponder",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+]
+],
+"pt": "Mobi por Tipo"
+},
+"wf_slc_furni_neighborhood": {
+"campos": "Selecionar Pisos Vizinhos: grade 5x5 editável (+ / x / centro), x/y de deslocamento; Opções do seletor: Filtrar seleção existente (export 'filter') / Inverter (export 'inverse'); Perto de: alternador mobi/usuário + Use o usuário acionador",
+"cat": "Seletor",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"filter": false,
+"furniSources": [
+100
+],
+"inverse": false,
+"items": [],
+"options": [
+1,
+0,
+0,
+33554431,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+],
+"secondItems": [],
+"userSources": [
+0
+],
+"variableIds": []
+},
+"tipo": "selectors"
+},
+"opcoes": [
+[
+"num",
+1,
+"Deslocamento X"
+],
+[
+"num",
+2,
+"Deslocamento Y"
+],
+[
+"grade",
+3,
+"Pisos da vizinhança",
+10
+]
+],
+"pt": "Mobis na Vizinhança"
+},
+"wf_slc_furni_onfurni": {
+"campos": "Opções: Mobis acima de Mobis / Mobis sob Mobis / Mobis na mesma altura / Todos os mobis no piso; Opções do seletor: Filtrar seleção existente (export 'filter') / Inverter (export 'inverse'); Selecionar Mobi; avançado",
+"cat": "Seletor",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"filter": false,
+"furniSources": [
+100
+],
+"inverse": false,
+"items": [],
+"options": [
+0
+],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "selectors"
+},
+"opcoes": [
+[
+"op",
+0,
+"Selecionar",
+[
+[
+0,
+"Mobis acima de mobis"
+],
+[
+1,
+"Mobis sob mobis"
+],
+[
+2,
+"Mobis na mesma altura"
+],
+[
+3,
+"Todos os mobis no piso"
+]
+]
+]
+],
+"pt": "Mobi em Mobi"
+},
+"wf_slc_furni_picks": {
+"campos": "Opções do seletor: Filtrar seleção existente (export 'filter') / Inverter (export 'inverse'); Selecionar Mobi [0/20]",
+"cat": "Seletor",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"filter": false,
+"furniSources": [],
+"inverse": false,
+"items": [],
+"options": [],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "selectors"
+},
+"pt": "Escolha de Mobis"
+},
+"wf_slc_furni_signal": {
+"campos": "Opções do seletor: Filtrar seleção existente (export 'filter') / Inverter (export 'inverse')",
+"cat": "Seletor",
+"formato": "sem",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"filter": false,
+"furniSources": [],
+"inverse": false,
+"items": [],
+"options": [],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "selectors"
+},
+"pt": "Mobi do Sinal"
+},
+"wf_slc_furni_with_var": {
+"campos": "igual ao Usuários com Variável, para mobis",
+"cat": "Variável",
+"formato": "ok",
+"modelo": {
+"altura": 1.0,
+"e": {
+"config": "",
+"filter": false,
+"furniSources": [
+100
+],
+"inverse": false,
+"items": [],
+"options": [
+2,
+0,
+0,
+0,
+-10,
+0
+],
+"secondItems": [],
+"userSources": [
+0
+],
+"variableIds": [
+"0",
+"0"
+]
+},
+"tipo": "selectors"
+},
+"opcoes": [
+[
+"var",
+0,
+"Variável"
+],
+[
+"op",
+0,
+"Selecionar",
+[
+[
+1,
+"por valor"
+],
+[
+2,
+"quem tem a variável"
+]
+]
+],
+[
+"num",
+3,
+"Valor"
+],
+[
+"var",
+1,
+"Variável de referência"
+]
+],
+"pt": "Mobi com Variável"
+},
+"wf_slc_remote": {
+"campos": "Tipo de seleção: União / Intersecção; Filtrar as pilhas de Wired: Usar todas as pilhas / Escolher um valor aleatório N; Opções do seletor: Filtrar seleção existente (export 'filter') / Inverter (export 'inverse'); Selecionar Mobi (pilhas remotas); avançado",
+"cat": "Seletor",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"filter": false,
+"furniSources": [
+100
+],
+"inverse": false,
+"items": [],
+"options": [
+0,
+0
+],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "selectors"
+},
+"opcoes": [
+[
+"op",
+0,
+"Modo",
+[
+[
+0,
+"União"
+],
+[
+1,
+"Intersecção"
+]
+]
+],
+[
+"num",
+1,
+"Escolher N aleatórias (0 = todas)"
+]
+],
+"pt": "Seleção Remota"
+},
+"wf_slc_users_area": {
+"campos": "Seleção de Área: Selecione a área / Limpar; Opções do seletor: Filtrar seleção existente (export 'filter') / Inverter (export 'inverse')",
+"cat": "Seletor",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"filter": false,
+"furniSources": [],
+"inverse": false,
+"items": [],
+"options": [
+0,
+0,
+0,
+0
+],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "selectors"
+},
+"opcoes": [
+[
+"num",
+0,
+"X do canto"
+],
+[
+"num",
+1,
+"Y do canto"
+],
+[
+"num",
+2,
+"Largura"
+],
+[
+"num",
+3,
+"Altura"
+]
+],
+"pt": "Habbos na Área"
+},
+"wf_slc_users_byaction": {
+"campos": "Ação (mesma lista da condição Habbo faz ação); Opções do seletor: Filtrar seleção existente (export 'filter') / Inverter (export 'inverse')",
+"cat": "Seletor",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"filter": false,
+"furniSources": [],
+"inverse": false,
+"items": [],
+"options": [
+0
+],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "selectors"
+},
+"opcoes": [
+[
+"op",
+0,
+"Ação",
+[
+[
+0,
+"Acenar"
+],
+[
+1,
+"Mandar um beijo"
+],
+[
+2,
+"Rir"
+],
+[
+3,
+"Curti!"
+],
+[
+4,
+"Acordar"
+],
+[
+5,
+"Inativo"
+],
+[
+6,
+"Sentar"
+],
+[
+7,
+"Levantar"
+],
+[
+8,
+"Deitar"
+],
+[
+10,
+"Sinais"
+],
+[
+11,
+"Dançar"
+]
+]
+]
+],
+"pt": "Habbos por Ação"
+},
+"wf_slc_users_byname": {
+"campos": "Digite os nomes (caixa de texto, vários); Opções do seletor: Filtrar seleção existente (export 'filter') / Inverter (export 'inverse')",
+"cat": "Seletor",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"filter": false,
+"furniSources": [],
+"inverse": false,
+"items": [],
+"options": [],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "selectors"
+},
+"opcoes": [
+[
+"texto",
+"Nomes"
+]
+],
+"pt": "Habbos por Nome"
+},
+"wf_slc_users_bytype": {
+"campos": "Tipo de Usuário: Habbo / Mascote / Bot; Opções do seletor: Filtrar seleção existente (export 'filter') / Inverter (export 'inverse')",
+"cat": "Seletor",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"filter": false,
+"furniSources": [],
+"inverse": false,
+"items": [],
+"options": [
+1
+],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "selectors"
+},
+"opcoes": [
+[
+"op",
+0,
+"Tipo",
+[
+[
+1,
+"Habbo"
+],
+[
+2,
+"Mascote"
+],
+[
+4,
+"Bot"
+]
+]
+]
+],
+"pt": "Habbos por Tipo"
+},
+"wf_slc_users_group": {
+"campos": "Escolha o grupo: Grupo atual / Selecionar da lista; Opções do seletor: Filtrar seleção existente (export 'filter') / Inverter (export 'inverse')",
+"cat": "Seletor",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"filter": false,
+"furniSources": [],
+"inverse": false,
+"items": [],
+"options": [],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "selectors"
+},
+"opcoes": [
+[
+"texto",
+"Id do grupo"
+]
+],
+"pt": "Habbos no Grupo"
+},
+"wf_slc_users_handitem": {
+"campos": "Item de mão (lista, padrão Suco); Copiar meu item de mão; Opções do seletor: Filtrar seleção existente (export 'filter') / Inverter (export 'inverse')",
+"cat": "Seletor",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"filter": false,
+"furniSources": [],
+"inverse": false,
+"items": [],
+"options": [
+2
+],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "selectors"
+},
+"opcoes": [
+[
+"op",
+0,
+"Item de mão",
+[
+[
+0,
+"Nenhum"
+],
+[
+2,
+"Suco"
+],
+[
+5,
+"Leite"
+],
+[
+7,
+"Água"
+],
+[
+8,
+"Café"
+],
+[
+9,
+"Café Descafeinado"
+],
+[
+10,
+"Café com leite"
+],
+[
+27,
+"Chá Árabe"
+]
+]
+]
+],
+"pt": "Habbos com Item de Mão"
+},
+"wf_slc_users_neighborhood": {
+"campos": "grade 5x5 de pisos vizinhos, x/y; Opções do seletor: Filtrar seleção existente (export 'filter') / Inverter (export 'inverse'); Perto de: alternador mobi/usuário + Use o usuário acionador",
+"cat": "Seletor",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"filter": false,
+"furniSources": [
+100
+],
+"inverse": false,
+"items": [],
+"options": [
+1,
+0,
+0,
+33554431,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+],
+"secondItems": [],
+"userSources": [
+0
+],
+"variableIds": []
+},
+"tipo": "selectors"
+},
+"opcoes": [
+[
+"num",
+1,
+"Deslocamento X"
+],
+[
+"num",
+2,
+"Deslocamento Y"
+],
+[
+"grade",
+3,
+"Pisos da vizinhança",
+10
+]
+],
+"pt": "Habbos na Vizinhança"
+},
+"wf_slc_users_onfurni": {
+"campos": "Opções do seletor: Filtrar seleção existente (export 'filter') / Inverter (export 'inverse'); Selecionar Mobi [0/20]; avançado",
+"cat": "Seletor",
+"formato": "sem",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"filter": false,
+"furniSources": [
+100
+],
+"inverse": false,
+"items": [],
+"options": [],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "selectors"
+},
+"pt": "Habbos no Mobi"
+},
+"wf_slc_users_signal": {
+"campos": "Opções do seletor: Filtrar seleção existente (export 'filter') / Inverter (export 'inverse')",
+"cat": "Seletor",
+"formato": "sem",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"filter": false,
+"furniSources": [],
+"inverse": false,
+"items": [],
+"options": [],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "selectors"
+},
+"pt": "Habbos do Sinal"
+},
+"wf_slc_users_team": {
+"campos": "Escolha um time: Qualquer Equipe / Vermelho / Verde / Azul / Amarelo; Opções do seletor: Filtrar seleção existente (export 'filter') / Inverter (export 'inverse')",
+"cat": "Seletor",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"filter": false,
+"furniSources": [],
+"inverse": false,
+"items": [],
+"options": [
+0
+],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "selectors"
+},
+"opcoes": [
+[
+"op",
+0,
+"Time",
+[
+[
+0,
+"time do ativador"
+],
+[
+1,
+"Vermelho"
+],
+[
+2,
+"Verde"
+],
+[
+3,
+"Azul"
+],
+[
+4,
+"Amarelo"
+]
+]
+]
+],
+"pt": "Habbos na Equipe"
+},
+"wf_slc_users_with_var": {
+"campos": "Selecione uma variável; Selecionar por valor (caixa) → tipo > ≥ = ≤ < ≠ e Valor referência; Filtrar seleção existente / Inverter",
+"cat": "Variável",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"filter": false,
+"furniSources": [
+100
+],
+"inverse": false,
+"items": [],
+"options": [
+2,
+0,
+0,
+0,
+-10,
+0
+],
+"secondItems": [],
+"userSources": [
+0
+],
+"variableIds": [
+"0",
+"0"
+]
+},
+"tipo": "selectors"
+},
+"opcoes": [
+[
+"var",
+0,
+"Variável"
+],
+[
+"op",
+0,
+"Selecionar",
+[
+[
+1,
+"por valor"
+],
+[
+2,
+"quem tem a variável"
+]
+]
+],
+[
+"num",
+3,
+"Valor"
+],
+[
+"var",
+1,
+"Variável de referência"
+]
+],
+"pt": "Usuários com Variável"
+},
+"wf_trg_at_given_time": {
+"campos": "Configurar tempo: N s (padrão 0.5, barra). Dispara uma vez N s após o reinício do temporizador (Reiniciar tempo / carregar quarto)",
+"cat": "Arquivo",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [
+1
+],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "triggers"
+},
+"opcoes": [
+[
+"num",
+0,
+"Tempo (× 0,5 s)"
+]
+],
+"pt": "No tempo escolhido"
+},
+"wf_trg_bot_reached_avtr": {
+"campos": "Nome do Bot (texto); avançado",
+"cat": "Arquivo",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [],
+"secondItems": [],
+"userSources": [
+100
+],
+"variableIds": []
+},
+"tipo": "triggers"
+},
+"opcoes": [
+[
+"texto",
+"Nome do bot"
+]
+],
+"pt": "Bot alcança usuário"
+},
+"wf_trg_bot_reached_stf": {
+"campos": "Nome do Bot; Selecionar Mobi [0/20]; avançado",
+"cat": "Arquivo",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [
+100
+],
+"items": [],
+"options": [],
+"secondItems": [],
+"userSources": [
+100
+],
+"variableIds": []
+},
+"tipo": "triggers"
+},
+"opcoes": [
+[
+"texto",
+"Nome do bot"
+]
+],
+"pt": "Bot alcança Mobi"
+},
+"wf_trg_click_furni": {
+"campos": "Selecionar Mobi [0/20]; avançado: fonte do Mobi",
+"cat": "Ativador",
+"formato": "ok",
+"modelo": {
+"altura": 0.65,
+"e": {
+"config": "",
+"furniSources": [
+100
+],
+"items": [],
+"options": [],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "triggers"
+},
+"pt": "Habbo Clica no Mobi"
+},
+"wf_trg_click_tile": {
+"campos": "Selecionar Mobi [0/20] (os pisos clicáveis); avançado: fonte do Mobi",
+"cat": "Ativador",
+"formato": "sem",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [
+100
+],
+"items": [],
+"options": [],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "triggers"
+},
+"pt": "Habbo clica no piso"
+},
+"wf_trg_click_user": {
+"campos": "Quando um usuário é clicado: Não abrir o menu de avatar (marcado por padrão), Não gire",
+"cat": "Ativador",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [
+1,
+0
+],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "triggers"
+},
+"opcoes": [
+[
+"op",
+0,
+"Não abrir o menu",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"op",
+1,
+"Não girar",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+]
+],
+"pt": "Usuário clica em Usuário"
+},
+"wf_trg_clock_counter": {
+"campos": "Passaram N minutos (barra); passaram N segundos (barra); Selecionar Mobi [0/20] (o cronômetro); avançado: fonte do Mobi",
+"cat": "Ativador",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [
+100
+],
+"items": [],
+"options": [
+0,
+0,
+0
+],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "triggers"
+},
+"opcoes": [
+[
+"num",
+1,
+"Minutos"
+],
+[
+"num",
+0,
+"Segundos"
+],
+[
+"op",
+2,
+"+ 0,5 s",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+]
+],
+"pt": "Tempo Escolhido Cronômetro"
+},
+"wf_trg_collision": {
+"campos": "sem campos",
+"cat": "Ativador",
+"formato": "sem",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "triggers"
+},
+"pt": "Batida"
+},
+"wf_trg_enter_room": {
+"campos": "sem campos",
+"cat": "Ativador",
+"formato": "ok",
+"modelo": {
+"altura": 0.65,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "triggers"
+},
+"pt": "Habbo entra no Quarto"
+},
+"wf_trg_game_ends": {
+"campos": "sem campos",
+"cat": "Ativador",
+"formato": "sem",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "triggers"
+},
+"pt": "Final de Jogo"
+},
+"wf_trg_game_starts": {
+"campos": "sem campos",
+"cat": "Ativador",
+"formato": "sem",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "triggers"
+},
+"pt": "Começo de Jogo"
+},
+"wf_trg_leave_room": {
+"campos": "sem campos",
+"cat": "Ativador",
+"formato": "ok",
+"modelo": {
+"altura": 0.65,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "triggers"
+},
+"pt": "Usuários deixam o Quarto"
+},
+"wf_trg_period_long": {
+"campos": "Definir tempo (segundos), barra; padrão 50 s = opção 10, unidade 5 s",
+"cat": "Ativador",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [
+10
+],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "triggers"
+},
+"opcoes": [
+[
+"num",
+0,
+"Intervalo (× 5 s)"
+]
+],
+"pt": "Duração periódica"
+},
+"wf_trg_period_short": {
+"campos": "Configurar intervalo (milissegundos), barra; padrão 200 ms = opção 4, unidade 50 ms",
+"cat": "Ativador",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [
+4
+],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "triggers"
+},
+"opcoes": [
+[
+"num",
+0,
+"Intervalo (× 50 ms)"
+]
+],
+"pt": "Repetir Efeito (curto)"
+},
+"wf_trg_periodically": {
+"campos": "Definir tempo (segundos), barra; padrão 0.5 = opção 1, então a unidade é 0,5 s",
+"cat": "Ativador",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [
+1
+],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "triggers"
+},
+"opcoes": [
+[
+"num",
+0,
+"Intervalo (× 0,5 s)"
+]
+],
+"pt": "Repetir Efeito"
+},
+"wf_trg_receive_dataframe": {
+"campos": "Número de linhas: lista suspensa (padrão 0); avançado: Torre da Rede Wired (Use mobis escolhidos [0/20])",
+"cat": "Ativador",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [
+100
+],
+"items": [],
+"options": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+],
+"secondItems": [],
+"userSources": [],
+"variableIds": [
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0"
+]
+},
+"tipo": "triggers"
+},
+"opcoes": [
+[
+"num",
+0,
+"Linhas"
+],
+[
+"texto",
+"Linhas (JSON [[chave, espaço], …])"
+]
+],
+"pt": "Receber Dataframe da Rede"
+},
+"wf_trg_receive_message": {
+"campos": "ajuda: a mensagem recebida fica em $(trigger_text); Torre da Rede Wired: Use mobis escolhidos [0/20] (seletor de fonte com setas)",
+"cat": "Ativador",
+"formato": "sem",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [
+100
+],
+"items": [],
+"options": [],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "triggers"
+},
+"pt": "Receber Mensagem da Rede"
+},
+"wf_trg_recv_signal": {
+"campos": "Selecionar Mobi [0/20] (antenas); avançado: fonte do Mobi",
+"cat": "Ativador",
+"formato": "ok",
+"modelo": {
+"altura": 0.65,
+"e": {
+"config": "",
+"furniSources": [
+100
+],
+"items": [],
+"options": [],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "triggers"
+},
+"pt": "Recebe Sinal"
+},
+"wf_trg_room_initializes": {
+"campos": "sem campos; texto de ajuda: dispara quando o quarto é carregado (alguém entra depois de 30 s vazio, ou :reload)",
+"cat": "Ativador",
+"formato": "ok",
+"modelo": {
+"altura": 0.65,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "triggers"
+},
+"pt": "Quarto Inicializado"
+},
+"wf_trg_says_something": {
+"campos": "O que é dito (texto); Escolha o tipo: Contém palavra-chave / Combinação exata / Concordar com todo o texto; opções: Ocultar a mensagem do gatilho (marcado por padrão), Somente o proprietário da sala pode acionar",
+"cat": "Ativador",
+"formato": "ok",
+"modelo": {
+"altura": 0.65,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [
+0,
+0,
+1
+],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "triggers"
+},
+"opcoes": [
+[
+"texto",
+"O que é dito"
+],
+[
+"op",
+1,
+"Tipo",
+[
+[
+0,
+"Contém palavra-chave"
+],
+[
+1,
+"Combinação exata"
+],
+[
+2,
+"Concordar com todo o texto"
+]
+]
+],
+[
+"op",
+2,
+"Ocultar a mensagem",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"op",
+0,
+"Somente o dono do quarto",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+]
+],
+"pt": "Habbo diz algo"
+},
+"wf_trg_score_achieved": {
+"campos": "Escolha um time: Qualquer Equipe / Vermelho / Verde / Azul / Amarelo; Equipe tem que marcar: N (barra, padrão 100)",
+"cat": "Ativador",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [
+100,
+0
+],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "triggers"
+},
+"opcoes": [
+[
+"num",
+0,
+"Pontos"
+],
+[
+"op",
+1,
+"Time",
+[
+[
+0,
+"time do ativador"
+],
+[
+1,
+"Vermelho"
+],
+[
+2,
+"Verde"
+],
+[
+3,
+"Azul"
+],
+[
+4,
+"Amarelo"
+]
+]
+]
+],
+"pt": "Pontuação obtida"
+},
+"wf_trg_state_changed": {
+"campos": "Selecionar Mobi [0/20]; avançado: fonte do Mobi",
+"cat": "Ativador",
+"formato": "sem",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [
+100
+],
+"items": [],
+"options": [],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "triggers"
+},
+"pt": "Mobi é usado"
+},
+"wf_trg_stuff_state": {
+"campos": "link 'Selecionar Mobi para aplicar uma Condição'; opções (em inglês no cliente): Trigger for the current state / Trigger for all states; Selecionar Mobi [0/20]; avançado: fonte do Mobi",
+"cat": "Ativador",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [
+100
+],
+"items": [],
+"options": [
+1
+],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "triggers"
+},
+"opcoes": [
+[
+"op",
+0,
+"Disparar",
+[
+[
+1,
+"no estado atual"
+],
+[
+0,
+"em todos os estados"
+]
+]
+]
+],
+"pt": "Estado do Mobi é modificado"
+},
+"wf_trg_transaction_complete": {
+"campos": "Dispara quando um usuário conclui uma transação (selecione o contrato); Selecionar Mobi; avançado",
+"cat": "Baú",
+"formato": "sem",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [
+100
+],
+"items": [],
+"options": [],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "triggers"
+},
+"pt": "Transação Completa"
+},
+"wf_trg_transaction_fail": {
+"campos": "Dispara quando a transação falha; o motivo vem numa variável interna (link Ver no menu Wired); Selecionar Mobi; avançado",
+"cat": "Baú",
+"formato": "sem",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [
+100
+],
+"items": [],
+"options": [],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "triggers"
+},
+"pt": "Transação Falhou"
+},
+"wf_trg_ui_closed": {
+"campos": "Selecione uma interface Wired: mobis escolhidos [0/20] (as setas trocam a fonte, por exemplo para mobis do seletor).",
+"cat": "Interface",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [
+100
+],
+"items": [],
+"options": [],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "triggers"
+},
+"pt": "Interface Fechada"
+},
+"wf_trg_ui_input": {
+"campos": "Entradas: escolha na lista e use Adicionar entrada (o X remove). Tipos e entradas: confirmation (close, primary, secondary), keyboard (key_left, key_right, key_up, key_down, key_space), notification (close, primary), warning (close, primary). Selecione uma interface Wired: mobis escolhidos [0/20] (as setas trocam a fonte, por exemplo para mobis do seletor).",
+"cat": "Interface",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [
+100
+],
+"items": [],
+"options": [],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "triggers"
+},
+"pt": "Entrada de Interface Recebida"
+},
+"wf_trg_user_performs_action": {
+"campos": "Ação: lista suspensa (padrão Acenar)",
+"cat": "Ativador",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [
+0
+],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "triggers"
+},
+"opcoes": [
+[
+"op",
+0,
+"Ação",
+[
+[
+0,
+"Acenar"
+],
+[
+1,
+"Mandar um beijo"
+],
+[
+2,
+"Rir"
+],
+[
+3,
+"Curti!"
+],
+[
+4,
+"Acordar"
+],
+[
+5,
+"Inativo"
+],
+[
+6,
+"Sentar"
+],
+[
+7,
+"Levantar"
+],
+[
+8,
+"Deitar"
+],
+[
+10,
+"Sinais"
+],
+[
+11,
+"Dançar"
+]
+]
+],
+[
+"texto",
+"Filtro (dance N / número do sinal)"
+]
+],
+"pt": "Habbo faz ação"
+},
+"wf_trg_var_changed": {
+"campos": "Escolher variável por: Uma variável selecionada / Caixas de variável escolhidas; Selecione uma variável; Ativar quando a variável for: Criada / Mudança de valor (Aumentou / Diminuiu / Inalterado) / Apagada; Permitir acionamento a partir de: Esse quarto / De outro quarto / Inspeção / Externo (API); Selecionar Mobi",
+"cat": "Variável",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [
+1,
+1,
+0,
+7,
+-1,
+0
+],
+"secondItems": [],
+"userSources": [],
+"variableIds": [
+"0"
+]
+},
+"tipo": "triggers"
+},
+"opcoes": [
+[
+"op",
+5,
+"Escolher variável por",
+[
+[
+0,
+"uma variável selecionada"
+],
+[
+1,
+"caixas de variável escolhidas"
+]
+]
+],
+[
+"var",
+0,
+"Variável"
+],
+[
+"op",
+0,
+"Quando criada",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"op",
+1,
+"Quando o valor mudar",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"bits",
+3,
+"Mudança",
+[
+[
+0,
+"aumentou"
+],
+[
+1,
+"diminuiu"
+],
+[
+2,
+"inalterado"
+]
+]
+],
+[
+"op",
+2,
+"Quando apagada",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"bits",
+4,
+"Permitir a partir de",
+[
+[
+0,
+"esse quarto"
+],
+[
+1,
+"de outro quarto"
+],
+[
+2,
+"inspeção"
+],
+[
+3,
+"externo (API)"
+]
+]
+]
+],
+"pt": "Variável Mudou"
+},
+"wf_trg_walks_off_furni": {
+"campos": "Selecionar Mobi [0/20]; avançado: fonte do Mobi",
+"cat": "Ativador",
+"formato": "sem",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [
+100
+],
+"items": [],
+"options": [],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "triggers"
+},
+"pt": "Habbo sai do Mobi"
+},
+"wf_trg_walks_on_furni": {
+"campos": "Selecionar Mobi [0/20]; avançado: fonte do Mobi (Use mobis escolhidos / Usar mobis do seletor)",
+"cat": "Ativador",
+"formato": "ok",
+"modelo": {
+"altura": 0.65,
+"e": {
+"config": "",
+"furniSources": [
+100
+],
+"items": [],
+"options": [
+0
+],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "triggers"
+},
+"pt": "Habbo anda no Mobi"
+},
+"wf_ui_confirmation": {
+"campos": "Editor de Janelas: clique duas vezes no título, na mensagem ou no texto de um botão para editá-lo. Grupo de Janelas (opcional): nome do grupo; só pode haver uma janela aberta por Grupo de Janelas.",
+"cat": "Interface",
+"formato": "fora",
+"pt": "Confirmação"
+},
+"wf_ui_keyboard": {
+"campos": "Editor de Janelas: Título; clique nas teclas para escolher quais aparecem na janela (números, letras, Enter, Space e setas). Padrão: W, A, S, D, Space e as quatro setas; o T aparece desativado. Associar as teclas WASD às teclas de seta (ligado): as entradas são registradas como toques nas setas, e os usuários podem remapear WASD no próprio teclado em Mais configurações. Repetir a ativação enquanto pressionada (ligado): segurar a tecla ativa várias vezes; desligado, ativa uma vez por toque. Grupo de Janelas (opcional): nome do grupo; só pode haver uma janela aberta por Grupo de Janelas.",
+"cat": "Interface",
+"formato": "fora",
+"pt": "Teclado"
+},
+"wf_ui_notification": {
+"campos": "Editor de Janelas: clique duas vezes no título, na mensagem ou no texto de um botão para editá-lo. Grupo de Janelas (opcional): nome do grupo; só pode haver uma janela aberta por Grupo de Janelas.",
+"cat": "Interface",
+"formato": "fora",
+"pt": "Notificação"
+},
+"wf_ui_warning": {
+"campos": "Editor de Janelas: clique duas vezes no título, na mensagem ou no texto de um botão para editá-lo. O botão + adiciona um segundo botão (Cancelar). Grupo de Janelas (opcional): nome do grupo; só pode haver uma janela aberta por Grupo de Janelas.",
+"cat": "Interface",
+"formato": "fora",
+"pt": "Aviso"
+},
+"wf_upcounter1": {
+"campos": "contador",
+"cat": "Extra",
+"formato": "fora",
+"pt": "Wired Cronômetro Pequeno"
+},
+"wf_upcounter2": {
+"campos": "contador",
+"cat": "Extra",
+"formato": "fora",
+"pt": "Cronômetro Ampulheta"
+},
+"wf_var_context": {
+"campos": "Nome da variável; Tem valor. Existe só durante a execução da pilha",
+"cat": "Variável",
+"formato": "ok",
+"modelo": {
+"altura": 1.2,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [
+0
+],
+"secondItems": [],
+"userSources": [],
+"variableId": "",
+"variableIds": []
+},
+"tipo": "variables"
+},
+"pt": "Contexto Variável"
+},
+"wf_var_echo": {
+"campos": "Nome da variável; Selecione uma variável (apelido de outra variável)",
+"cat": "Variável",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [],
+"secondItems": [],
+"userSources": [],
+"variableId": "",
+"variableIds": [
+"0"
+]
+},
+"tipo": "variables"
+},
+"opcoes": [
+[
+"nome"
+],
+[
+"var",
+0,
+"Origem"
+]
+],
+"pt": "Eco"
+},
+"wf_var_furni": {
+"campos": "Nome da variável; Tem valor; Disponibilidade: Enquanto o quarto está ativo / Permanente",
+"cat": "Variável",
+"formato": "ok",
+"modelo": {
+"altura": 1.2,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [
+0,
+1
+],
+"secondItems": [],
+"userSources": [],
+"variableId": "",
+"variableIds": []
+},
+"tipo": "variables"
+},
+"pt": "Mobi Variável"
+},
+"wf_var_pointer": {
+"campos": "Informação: variável disfarçada, apontada por uma variável de contexto que guarda o ID do mobi da caixa; Nome da variável; Variável de contexto identificadora. Avançada",
+"cat": "Variável",
+"formato": "ok",
+"modelo": {
+"altura": 1.2,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [
+1
+],
+"secondItems": [],
+"userSources": [],
+"variableId": "",
+"variableIds": [
+"0"
+]
+},
+"tipo": "variables"
+},
+"pt": "Ponteiro de Variável"
+},
+"wf_var_reference": {
+"campos": "Nome da variável; Selecione um quarto; Variável de referência; Somente leitura (marcado)",
+"cat": "Variável",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [
+1
+],
+"secondItems": [],
+"userSources": [],
+"variableId": "",
+"variableIds": [
+"0"
+]
+},
+"tipo": "variables"
+},
+"opcoes": [
+[
+"op",
+0,
+"Somente leitura",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+]
+],
+"pt": "De outro quarto"
+},
+"wf_var_room": {
+"campos": "Nome da variável; Checar variável: Valor atual; Disponibilidade: Enquanto o quarto está ativo / Permanente / Permanente, compartilhado entre quartos",
+"cat": "Variável",
+"formato": "ok",
+"modelo": {
+"altura": 1.2,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [
+1
+],
+"secondItems": [],
+"userSources": [],
+"variableId": "",
+"variableIds": []
+},
+"tipo": "variables"
+},
+"opcoes": [
+[
+"nome"
+],
+[
+"op",
+0,
+"Guarda",
+[
+[
+1,
+"enquanto o quarto está ativo"
+],
+[
+10,
+"permanente"
+],
+[
+11,
+"permanente, compartilhado entre quartos"
+]
+]
+]
+],
+"pt": "Variável Global"
+},
+"wf_var_user": {
+"campos": "Nome da variável; Tem valor (caixa); Disponibilidade: Enquanto o usuário está no quarto / Permanente / Permanente, compartilhado entre quartos",
+"cat": "Variável",
+"formato": "ok",
+"modelo": {
+"altura": 1.2,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [
+0,
+0
+],
+"secondItems": [],
+"userSources": [],
+"variableId": "",
+"variableIds": []
+},
+"tipo": "variables"
+},
+"opcoes": [
+[
+"nome"
+],
+[
+"op",
+0,
+"Guarda",
+[
+[
+0,
+"enquanto está no quarto"
+],
+[
+10,
+"permanente"
+],
+[
+11,
+"permanente, compartilhado entre quartos"
+]
+]
+],
+[
+"op",
+1,
+"Tem valor",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+]
+],
+"pt": "Usuário Variável"
+},
+"wf_xtra_anim_time": {
+"campos": "Tempo de animação (ms): N (padrão 500, barra)",
+"cat": "Extra",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [
+500
+],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "addons"
+},
+"opcoes": [
+[
+"num",
+0,
+"Tempo da animação (ms)"
+]
+],
+"pt": "Tempo de Animação"
+},
+"wf_xtra_custom_contract": {
+"campos": "Caixa avançada: contrato de Pagamento, Troca ou Recompensa. Pagamento: Ativar pagamento, Tipo Créditos / Mobi, Quantidade; Recompensa: Ativar recompensa, Créditos / Mobi, Quantidade; avançado. Aparece 2x (Baú Wired e Contratos)",
+"cat": "Baú",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [
+0,
+0,
+200,
+200
+],
+"items": [],
+"options": [
+0,
+0,
+0,
+1,
+-20,
+0,
+0,
+0,
+1,
+-20
+],
+"secondItems": [],
+"userSources": [
+200,
+200
+],
+"variableIds": [
+"0",
+"0"
+]
+},
+"tipo": "addons"
+},
+"opcoes": [
+[
+"op",
+0,
+"Ativar pagamento",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"op",
+1,
+"Pagamento",
+[
+[
+0,
+"Créditos"
+],
+[
+1,
+"Mobi"
+]
+]
+],
+[
+"num",
+3,
+"Quantidade do pagamento"
+],
+[
+"op",
+5,
+"Ativar recompensa",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"op",
+6,
+"Recompensa",
+[
+[
+0,
+"Créditos"
+],
+[
+1,
+"Mobi"
+]
+]
+],
+[
+"num",
+8,
+"Quantidade da recompensa"
+]
+],
+"pt": "Contrato Customizável"
+},
+"wf_xtra_exec_in_order": {
+"campos": "sem campos (efeitos rodam de baixo para cima na pilha, em ordem)",
+"cat": "Extra",
+"formato": "ok",
+"modelo": {
+"altura": 0.37,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "addons"
+},
+"pt": "Executa na Ordem"
+},
+"wf_xtra_execution_limit": {
+"campos": "Quantidade de execuções: N (padrão 100, barra); Janela de tempo: 0.5 s por passo (padrão 0.5 s)",
+"cat": "Extra",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [
+100,
+1
+],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "addons"
+},
+"opcoes": [
+[
+"num",
+0,
+"Execuções"
+],
+[
+"num",
+1,
+"Janela (× 0,5 s)"
+]
+],
+"pt": "Limite de Execução"
+},
+"wf_xtra_filter_furni": {
+"campos": "Filtrar quantidade: N (padrão 10)",
+"cat": "Seletor",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [
+100
+],
+"items": [],
+"options": [
+10,
+0,
+1
+],
+"secondItems": [],
+"userSources": [
+0
+],
+"variableIds": [
+"0"
+]
+},
+"tipo": "addons"
+},
+"opcoes": [
+[
+"num",
+0,
+"Quantidade"
+],
+[
+"op",
+1,
+"Usar variável",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"var",
+0,
+"Variável"
+]
+],
+"pt": "Quantidade de Mobis (WIRED FILTRO)"
+},
+"wf_xtra_filter_furni_by_var": {
+"campos": "igual, para mobis",
+"cat": "Variável",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [
+100
+],
+"items": [],
+"options": [
+10,
+0,
+0,
+1
+],
+"secondItems": [],
+"userSources": [
+0
+],
+"variableIds": [
+"0",
+"0"
+]
+},
+"tipo": "addons"
+},
+"opcoes": [
+[
+"var",
+0,
+"Variável"
+],
+[
+"op",
+1,
+"Ordenar por",
+[
+[
+0,
+"Maior valor"
+],
+[
+1,
+"Menor valor"
+],
+[
+2,
+"Data de criação mais antiga"
+],
+[
+3,
+"Data de criação mais recente"
+],
+[
+4,
+"Data de modificação mais antiga"
+],
+[
+5,
+"Data de modificação mais recente"
+]
+]
+],
+[
+"num",
+0,
+"Quantidade"
+]
+],
+"pt": "Mobis com Maior/Menor Variável (FILTRO)"
+},
+"wf_xtra_filter_users": {
+"campos": "Filtrar quantidade: N (padrão 10). Fica na página Seletores, mas a classe é wf_xtra_*",
+"cat": "Seletor",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [
+100
+],
+"items": [],
+"options": [
+10,
+0,
+1
+],
+"secondItems": [],
+"userSources": [
+0
+],
+"variableIds": [
+"0"
+]
+},
+"tipo": "addons"
+},
+"opcoes": [
+[
+"num",
+0,
+"Quantidade"
+],
+[
+"op",
+1,
+"Usar variável",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"var",
+0,
+"Variável"
+]
+],
+"pt": "Quantidade de Usuários (WIRED FILTRO)"
+},
+"wf_xtra_filter_users_by_var": {
+"campos": "Selecione uma variável; Ordenar por: Maior valor / Menor valor; Filtrar quantidade: N (padrão 10)",
+"cat": "Variável",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [
+100
+],
+"items": [],
+"options": [
+10,
+0,
+0,
+1
+],
+"secondItems": [],
+"userSources": [
+0
+],
+"variableIds": [
+"0",
+"0"
+]
+},
+"tipo": "addons"
+},
+"opcoes": [
+[
+"var",
+0,
+"Variável"
+],
+[
+"op",
+1,
+"Ordenar por",
+[
+[
+0,
+"Maior valor"
+],
+[
+1,
+"Menor valor"
+],
+[
+2,
+"Data de criação mais antiga"
+],
+[
+3,
+"Data de criação mais recente"
+],
+[
+4,
+"Data de modificação mais antiga"
+],
+[
+5,
+"Data de modificação mais recente"
+]
+]
+],
+[
+"num",
+0,
+"Quantidade"
+]
+],
+"pt": "Usuários com Maior/Menor Variável (FILTRO)"
+},
+"wf_xtra_link_speaker": {
+"campos": "Falar para: Mensagem / Dataframe (ambos marcados); Selecionar Mobi [0/20]. Par da Torre da Rede para mensagens entre quartos",
+"cat": "Extra",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [
+1,
+1
+],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "addons"
+},
+"opcoes": [
+[
+"op",
+0,
+"Mensagem",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"op",
+1,
+"Dataframe",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+]
+],
+"pt": "Rádio da Rede Wired"
+},
+"wf_xtra_mov_carry_users": {
+"campos": "Usuários são carregados quando: estão de pé diretamente sobre o mobi em movimento (padrão) / estão de pé no mesmo piso que o mobi; Permitir transporte para: Todos os usuários no quarto (cycler)",
+"cat": "Extra",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [
+0
+],
+"secondItems": [],
+"userSources": [
+900
+],
+"variableIds": []
+},
+"tipo": "addons"
+},
+"opcoes": [
+[
+"op",
+0,
+"Carregar quem está",
+[
+[
+0,
+"diretamente sobre o mobi"
+],
+[
+1,
+"no mesmo piso"
+]
+]
+]
+],
+"pt": "Carrega Habbos"
+},
+"wf_xtra_mov_curve": {
+"campos": "Movimento curvado: N (padrão 160)",
+"cat": "Extra",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [
+100
+],
+"items": [],
+"options": [
+0,
+160,
+-20
+],
+"secondItems": [],
+"userSources": [
+0
+],
+"variableIds": [
+"0"
+]
+},
+"tipo": "addons"
+},
+"opcoes": [
+[
+"num",
+1,
+"Curva"
+]
+],
+"pt": "Movimento Curva (ADD-ON)"
+},
+"wf_xtra_mov_no_animation": {
+"campos": "sem campos",
+"cat": "Extra",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "addons"
+},
+"pt": "Cancelar Animação de Movimento"
+},
+"wf_xtra_mov_physics": {
+"campos": "Manter a altura do mobi (marcado) / Mover através dos mobis / Mover através dos Habbos / Está bloqueado por mobis; avançado",
+"cat": "Extra",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [
+900,
+900
+],
+"items": [],
+"options": [
+1,
+0,
+0,
+0
+],
+"secondItems": [],
+"userSources": [
+900
+],
+"variableIds": []
+},
+"tipo": "addons"
+},
+"opcoes": [
+[
+"op",
+0,
+"Manter a altura do mobi",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"op",
+1,
+"Mover através dos mobis",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"op",
+2,
+"Mover através dos Habbos",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"op",
+3,
+"Bloqueado por mobis",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+]
+],
+"pt": "Física do Movimento"
+},
+"wf_xtra_or_eval": {
+"campos": "Condições que precisam coincidir: Todas / Pelo menos uma (padrão) / Não todas / Nenhuma / Menos de N / Exatamente N / Mais de N. Pode selecionar quais condições; senão, todas da pilha",
+"cat": "Extra",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [
+1,
+0,
+0
+],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "addons"
+},
+"opcoes": [
+[
+"op",
+0,
+"Condições que precisam coincidir",
+[
+[
+0,
+"Todas"
+],
+[
+1,
+"Pelo menos uma"
+],
+[
+2,
+"Não todas"
+],
+[
+3,
+"Nenhuma"
+],
+[
+-1,
+"Um número N (abaixo)"
+]
+]
+],
+[
+"op",
+1,
+"Comparação com N",
+[
+[
+0,
+"Menos de"
+],
+[
+1,
+"Exatamente"
+],
+[
+2,
+"Mais de"
+]
+]
+],
+[
+"num",
+2,
+"N"
+]
+],
+"pt": "Pelo menos uma condição é verdadeira"
+},
+"wf_xtra_random": {
+"campos": "Selecione N efeitos (barra, padrão 1); Evitar os efeitos das últimas N execuções (barra, padrão 0)",
+"cat": "Extra",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [
+0,
+1
+],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "addons"
+},
+"opcoes": [
+[
+"num",
+1,
+"Selecionar N efeitos"
+],
+[
+"num",
+0,
+"Evitar os das últimas N execuções"
+]
+],
+"pt": "Efeito Aleatório"
+},
+"wf_xtra_rotate_to_dir": {
+"campos": "Direção do projétil: Girar o projétil na direção do movimento; Sistema (8 direções, difuso); grade de direções; Alterar cosmeticamente a direção do atirador; Aplicar um salto curto ao jogador ao disparar de lado. Trajetória: Reto / Curvado (Reto: 50); Distância: Normal / Ultrapassar em X blocos / Sempre disparar X blocos; Quantidade de blocos. Tempo de animação: ajustar conforme distância, tempo por bloco (100 ms), X/Y/altura, aumento de velocidade (4 ms). Deslocar a rotação em N. Variáveis internas (podem ser lidas por outros wireds): Blocos percorridos, Colisões do usuário, Colisões de mobi, X/Y/Altitude (animação), Está viajando",
+"cat": "Extra",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [
+901,
+0,
+0
+],
+"items": [],
+"options": [
+1,
+1,
+0,
+0,
+100,
+-20,
+1,
+1,
+0,
+4,
+0,
+0,
+1,
+1,
+0,
+0,
+1,
+-20,
+50
+],
+"secondItems": [],
+"userSources": [
+0,
+0,
+0
+],
+"variableIds": [
+"0",
+"0"
+]
+},
+"tipo": "addons"
+},
+"opcoes": [
+[
+"op",
+0,
+"Girar o projétil na direção do movimento",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"op",
+1,
+"Sistema",
+[
+[
+0,
+"8 direções, reto"
+],
+[
+1,
+"8 direções, difuso"
+],
+[
+2,
+"4 direções, opção 1"
+],
+[
+3,
+"4 direções, opção 2"
+]
+]
+],
+[
+"op",
+12,
+"Alterar cosmeticamente a direção do atirador",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"op",
+13,
+"Salto curto ao disparar de lado",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"num",
+18,
+"Trajetória: curvatura (0 = Reto)"
+],
+[
+"op",
+14,
+"Distância",
+[
+[
+0,
+"Normal"
+],
+[
+1,
+"Ultrapassar X blocos"
+],
+[
+2,
+"Sempre disparar X blocos"
+]
+]
+],
+[
+"num",
+16,
+"Blocos"
+],
+[
+"op",
+2,
+"Ajustar o tempo conforme a distância",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"num",
+4,
+"Tempo por bloco (ms)"
+],
+[
+"op",
+6,
+"Distância conta X",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"op",
+7,
+"Distância conta Y",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"op",
+8,
+"Distância conta a altura",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"num",
+9,
+"Aumento de velocidade (ms)"
+],
+[
+"num",
+10,
+"Deslocar a rotação"
+],
+[
+"bits",
+11,
+"Variáveis internas",
+[
+[
+0,
+"Blocos percorridos"
+],
+[
+1,
+"Colisões do usuário"
+],
+[
+2,
+"Colisões de mobi"
+],
+[
+7,
+"Posição"
+],
+[
+3,
+"X"
+],
+[
+4,
+"Y"
+],
+[
+5,
+"Altitude"
+],
+[
+6,
+"Está viajando"
+]
+]
+]
+],
+"pt": "Projétil (ADD-ON)"
+},
+"wf_xtra_scan_chest_furni_by_type": {
+"campos": "Escaneia baús e grava a quantidade de um tipo de mobi numa variável de contexto; Selecione uma variável; Opções de Escaneamento; Tipos de Mobis para checar: Use o item de ativação; Baús",
+"cat": "Baú",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [
+0,
+100
+],
+"items": [],
+"options": [
+0
+],
+"secondItems": [],
+"userSources": [],
+"variableIds": [
+"0"
+]
+},
+"tipo": "addons"
+},
+"opcoes": [
+[
+"var",
+0,
+"Variável"
+],
+[
+"op",
+0,
+"Escanear",
+[
+[
+0,
+"todos os itens no baú"
+],
+[
+1,
+"só os pré-visualizados"
+]
+]
+]
+],
+"pt": "Baú de Tipo (SCANNER EXTRA)"
+},
+"wf_xtra_text_input_variable": {
+"campos": "Nome gravado (usar #(nome) no texto do gatilho Diz algo); Selecione uma variável; Tipo de entrada: Numérica / Textual. Captura um número dito no chat para a variável",
+"cat": "Variável",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [
+0
+],
+"secondItems": [],
+"userSources": [],
+"variableIds": [
+"0"
+]
+},
+"tipo": "addons"
+},
+"opcoes": [
+[
+"texto",
+"Nome"
+],
+[
+"var",
+0,
+"Variável"
+]
+],
+"pt": "Captura Variável (TEXTO EXTRA)"
+},
+"wf_xtra_text_output_furni_name": {
+"campos": "Nome do Espaço; Tipo: Mobi único / Vários mobis + delimitador; Selecione a fonte do Mobi: Use o item de ativação. Aparece 2x no catálogo (mesma classe)",
+"cat": "Extra",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [
+0
+],
+"items": [],
+"options": [
+0
+],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "addons"
+},
+"opcoes": [
+[
+"texto",
+"nome<TAB>delimitador"
+],
+[
+"op",
+0,
+"Tipo",
+[
+[
+0,
+"Mobi único"
+],
+[
+1,
+"Vários mobis"
+]
+]
+]
+],
+"pt": "Campo Nome de Mobi (TEXTO EXTRA)"
+},
+"wf_xtra_text_output_username": {
+"campos": "Nome do Espaço (usar como $(nome) no texto); Tipo de Espaço: Usuário único / Múltiplos usuários + delimitador; avançado",
+"cat": "Extra",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [
+0
+],
+"secondItems": [],
+"userSources": [
+0
+],
+"variableIds": []
+},
+"tipo": "addons"
+},
+"opcoes": [
+[
+"texto",
+"nome<TAB>delimitador"
+],
+[
+"op",
+0,
+"Tipo",
+[
+[
+0,
+"Usuário único"
+],
+[
+1,
+"Múltiplos usuários"
+]
+]
+]
+],
+"pt": "Campo Nome de Usuário (TEXTO EXTRA)"
+},
+"wf_xtra_text_output_variable": {
+"campos": "Nome do Espaço (usar $(nome) no texto); Selecione uma variável; Tipo de exibição: Numérica / Textual (com Extra Variável Conector de Texto); Tipo de Espaço: Único / Múltiple + delimitador; Origem da variável.",
+"cat": "Variável",
+"formato": "ok",
+"modelo": {
+"altura": 0.37,
+"e": {
+"config": "",
+"furniSources": [
+100
+],
+"items": [],
+"options": [
+0,
+1,
+0
+],
+"secondItems": [],
+"userSources": [
+0
+],
+"variableIds": [
+"0"
+]
+},
+"tipo": "addons"
+},
+"opcoes": [
+[
+"texto",
+"nome<TAB>delimitador"
+],
+[
+"var",
+0,
+"Variável"
+],
+[
+"op",
+1,
+"Dono",
+[
+[
+0,
+"mobi"
+],
+[
+1,
+"usuário"
+],
+[
+-10,
+"global"
+],
+[
+-20,
+"contexto"
+]
+]
+],
+[
+"op",
+0,
+"Tipo de espaço",
+[
+[
+0,
+"Único"
+],
+[
+1,
+"Múltiplo"
+]
+]
+]
+],
+"pt": "Campo Variável (TEXTO EXTRA)"
+},
+"wf_xtra_unseen": {
+"campos": "sem campos (roda um efeito ainda não usado, em sequência)",
+"cat": "Extra",
+"formato": "sem",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "addons"
+},
+"pt": "Efeito Inédito"
+},
+"wf_xtra_var_import": {
+"campos": "Categorias importadas de outros quartos: Conectores de texto / Criadores de subvariáveis / FX de Variável",
+"cat": "Variável",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [
+1,
+1,
+1
+],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "addons"
+},
+"opcoes": [
+[
+"op",
+0,
+"Conectores de texto",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"op",
+1,
+"Criadores de subvariáveis",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"op",
+2,
+"FX de variável",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+]
+],
+"pt": "Importar"
+},
+"wf_xtra_var_leaderboard": {
+"campos": "Geral: Título, Descrição, Ordenação (Maior valor), Tamanho da página (10); Colunas: número de colunas, nome/valor, tamanhos; Modo de múltiplas variáveis; Filtro; Localização do placar: Piso x-y, Deslocamento. Exige variável de usuário PERSISTENTE na pilha. Cria um placar de demonstração arrastável no quarto",
+"cat": "Variável",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [
+0,
+2,
+0,
+1,
+-1,
+-1,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+3,
+0,
+0,
+0,
+0
+],
+"secondItems": [],
+"userSources": [],
+"variableIds": [
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0"
+]
+},
+"tipo": "addons"
+},
+"opcoes": [
+[
+"op",
+0,
+"Ordenação",
+[
+[
+0,
+"Maior valor"
+],
+[
+1,
+"Menor valor"
+],
+[
+2,
+"Data de criação mais antiga"
+],
+[
+3,
+"Data de criação mais recente"
+],
+[
+4,
+"Data de modificação mais antiga"
+],
+[
+5,
+"Data de modificação mais recente"
+]
+]
+],
+[
+"num",
+1,
+"Colunas"
+],
+[
+"op",
+3,
+"Coluna 2",
+[
+[
+-1,
+"Nenhuma"
+],
+[
+1,
+"Valor"
+],
+[
+5,
+"Texto"
+],
+[
+2,
+"Última atualização"
+],
+[
+3,
+"Data de criação"
+],
+[
+4,
+"Nível"
+]
+]
+],
+[
+"op",
+4,
+"Coluna 3",
+[
+[
+-1,
+"Nenhuma"
+],
+[
+1,
+"Valor"
+],
+[
+5,
+"Texto"
+],
+[
+2,
+"Última atualização"
+],
+[
+3,
+"Data de criação"
+],
+[
+4,
+"Nível"
+]
+]
+],
+[
+"op",
+5,
+"Coluna 4",
+[
+[
+-1,
+"Nenhuma"
+],
+[
+1,
+"Valor"
+],
+[
+5,
+"Texto"
+],
+[
+2,
+"Última atualização"
+],
+[
+3,
+"Data de criação"
+],
+[
+4,
+"Nível"
+]
+]
+],
+[
+"op",
+14,
+"Tamanho da coluna 1",
+[
+[
+0,
+"Pequeno"
+],
+[
+1,
+"Médio"
+],
+[
+2,
+"Grande"
+],
+[
+3,
+"Extra grande"
+]
+]
+],
+[
+"op",
+15,
+"Tamanho da coluna 2",
+[
+[
+0,
+"Pequeno"
+],
+[
+1,
+"Médio"
+],
+[
+2,
+"Grande"
+],
+[
+3,
+"Extra grande"
+]
+]
+],
+[
+"op",
+16,
+"Tamanho da coluna 3",
+[
+[
+0,
+"Pequeno"
+],
+[
+1,
+"Médio"
+],
+[
+2,
+"Grande"
+],
+[
+3,
+"Extra grande"
+]
+]
+],
+[
+"op",
+17,
+"Tamanho da coluna 4",
+[
+[
+0,
+"Pequeno"
+],
+[
+1,
+"Médio"
+],
+[
+2,
+"Grande"
+],
+[
+3,
+"Extra grande"
+]
+]
+],
+[
+"op",
+18,
+"Por página",
+[
+[
+0,
+"10"
+],
+[
+1,
+"15"
+],
+[
+2,
+"20"
+]
+]
+],
+[
+"op",
+6,
+"Ativar filtro",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"var",
+0,
+"Variável do filtro"
+],
+[
+"op",
+7,
+"Comparar o valor",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"num",
+9,
+"Variáveis no modo múltiplo"
+],
+[
+"num",
+10,
+"Piso x"
+],
+[
+"num",
+11,
+"Piso y"
+],
+[
+"num",
+12,
+"Deslocamento x"
+],
+[
+"num",
+13,
+"Deslocamento y"
+]
+],
+"pt": "Placar"
+},
+"wf_xtra_var_lvlup_system": {
+"campos": "Modo: Linear (Tamanho da etapa 100, Nível máximo 50) / Exponencial (XP base, Fator %, Nível máx.) / Entrada manual; Visualização de nível/exp; Criar subvariáveis: Nível Atual, XP Atual, Progresso, Progresso %, Total de XP necessário, XP restante, Está no máximo, Nível máximo",
+"cat": "Variável",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [
+0,
+1,
+100,
+50,
+50
+],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "addons"
+},
+"opcoes": [
+[
+"op",
+1,
+"Modo",
+[
+[
+1,
+"Linear"
+],
+[
+2,
+"Exponencial"
+]
+]
+],
+[
+"num",
+2,
+"Etapa / XP base"
+],
+[
+"bits",
+0,
+"Subvariáveis",
+[
+[
+0,
+"current_level"
+],
+[
+1,
+"current_xp"
+],
+[
+2,
+"progress"
+],
+[
+3,
+"progress_percent"
+],
+[
+4,
+"xp_required"
+],
+[
+5,
+"xp_remaining"
+],
+[
+6,
+"is_maxed"
+],
+[
+7,
+"max_level"
+]
+]
+]
+],
+"pt": "Sistema de Aumento de Nível"
+},
+"wf_xtra_var_share": {
+"campos": "Categorias compartilhadas com outros quartos: Conectores de texto / Criadores de subvariáveis / FX de Variável; botão Sincronizar",
+"cat": "Variável",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [
+1,
+1,
+1
+],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "addons"
+},
+"opcoes": [
+[
+"op",
+0,
+"Conectores de texto",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"op",
+1,
+"Criadores de subvariáveis",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"op",
+2,
+"FX de variável",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+]
+],
+"pt": "Compartilhar"
+},
+"wf_xtra_var_text_connector": {
+"campos": "Conectar texto a variável: linhas 'valor=texto' (0=text0, 1=text1…). Faz Campo Variável mostrar texto em vez de número",
+"cat": "Variável",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "addons"
+},
+"opcoes": [
+[
+"texto",
+"Linhas valor=texto"
+]
+],
+"pt": "Conector de Texto"
+},
+"wf_xtra_var_time_util": {
+"campos": "Escolha o tipo: Data de criação…; Criar subvariáveis: Milissegundos, Segundo, Minuto, Hora, Dia da semana, Dia do mês, Dia do ano, Semana do ano, Mês do ano, Ano; Subvariáveis avançadas",
+"cat": "Variável",
+"formato": "ok",
+"modelo": {
+"altura": 0.75,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [
+0,
+1
+],
+"secondItems": [],
+"userSources": [],
+"variableIds": []
+},
+"tipo": "addons"
+},
+"opcoes": [
+[
+"op",
+1,
+"Tipo",
+[
+[
+0,
+"Valor"
+],
+[
+1,
+"Data de criação"
+],
+[
+2,
+"Data da última modificação"
+]
+]
+]
+],
+"pt": "Utilitários de Tempo"
+},
+"wf_xtra_var_web_api": {
+"campos": "",
+"cat": "Extra",
+"formato": "fora",
+"pt": "Complemento Global de Variável: Web API"
+},
+"wf_xtra_varfx_boss": {
+"campos": "Estilo: Vida do chefe e caveira; Cor: Vermelho; Tamanho: Extra grande; Intervalo Min/Max; visibilidade; ordem",
+"cat": "Variável",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [
+1,
+2,
+0,
+7,
+0,
+3000,
+0,
+-1,
+-1,
+-1,
+0,
+0,
+0,
+100,
+0,
+0,
+1,
+1,
+0,
+0,
+0,
+0,
+0
+],
+"secondItems": [],
+"userSources": [],
+"variableIds": [
+"0",
+"0",
+"0"
+]
+},
+"tipo": "addons"
+},
+"opcoes": [
+[
+"op",
+6,
+"Estilo",
+[
+[
+0,
+"Vida do chefe e caveira"
+],
+[
+1,
+"Vida do chefe"
+],
+[
+2,
+"Natal: Boneco de neve"
+]
+]
+],
+[
+"op",
+7,
+"Cor",
+[
+[
+-1,
+"não aplicável"
+],
+[
+1,
+"Verde"
+],
+[
+2,
+"Verde limão"
+],
+[
+3,
+"Amarelo"
+],
+[
+4,
+"Laranja"
+],
+[
+5,
+"Vermelho"
+],
+[
+6,
+"Ciano"
+],
+[
+7,
+"Azul"
+],
+[
+8,
+"Roxo"
+],
+[
+9,
+"Rosa"
+],
+[
+10,
+"Marrom"
+],
+[
+11,
+"Bege"
+],
+[
+12,
+"Verde-petróleo"
+],
+[
+13,
+"Índigo"
+],
+[
+14,
+"Magenta"
+],
+[
+15,
+"Azul claro"
+],
+[
+16,
+"Laranja fogo"
+],
+[
+17,
+"Verde escuro"
+],
+[
+18,
+"Azul escuro"
+],
+[
+19,
+"Branco"
+],
+[
+100,
+"[Metálico] Bronze"
+],
+[
+101,
+"[Metálico] Prata"
+],
+[
+102,
+"[Metálico] Ouro"
+],
+[
+103,
+"[Metálico] Diamante"
+],
+[
+104,
+"[Metálico] Esmeralda"
+],
+[
+1000,
+"[Dinâmico] Vermelho para Verde"
+],
+[
+1001,
+"[Dinâmico] Progressão de nível"
+],
+[
+1002,
+"[Dinâmico] Cor do Time"
+]
+]
+],
+[
+"op",
+8,
+"Tamanho",
+[
+[
+-1,
+"não aplicável"
+],
+[
+0,
+"Extra pequeno"
+],
+[
+1,
+"Pequeno"
+],
+[
+2,
+"Médio"
+],
+[
+3,
+"Grande"
+],
+[
+4,
+"Extra grande"
+],
+[
+100,
+"Enorme"
+]
+]
+],
+[
+"num",
+20,
+"Segmentos (0 = não especificado)"
+],
+[
+"num",
+11,
+"Mínimo"
+],
+[
+"num",
+13,
+"Máximo"
+],
+[
+"op",
+2,
+"Visibilidade",
+[
+[
+0,
+"Sempre visível"
+],
+[
+1,
+"Quando a variável atualiza"
+],
+[
+2,
+"Ao passar o mouse"
+]
+]
+],
+[
+"bits",
+3,
+"Quando atualiza, mostrar se a variável for",
+[
+[
+0,
+"criada"
+],
+[
+1,
+"aumentada"
+],
+[
+2,
+"reduzida"
+],
+[
+3,
+"não alterada"
+]
+]
+],
+[
+"op",
+4,
+"E ao passar o mouse",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"num",
+5,
+"Duração (ms)"
+],
+[
+"op",
+1,
+"Audiência",
+[
+[
+0,
+"Somente o usuário"
+],
+[
+1,
+"Usuários do mesmo time"
+],
+[
+2,
+"Todos"
+],
+[
+4,
+"Usuários que têm a variável"
+]
+]
+],
+[
+"var",
+2,
+"Variável da audiência"
+],
+[
+"num",
+19,
+"Valor da audiência"
+],
+[
+"op",
+14,
+"Substituir mínimo",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"var",
+0,
+"Variável do mínimo"
+],
+[
+"op",
+16,
+"Dono do mínimo",
+[
+[
+0,
+"mobi"
+],
+[
+1,
+"usuário"
+],
+[
+-10,
+"global"
+],
+[
+-20,
+"contexto"
+]
+]
+],
+[
+"op",
+15,
+"Substituir máximo",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"var",
+1,
+"Variável do máximo"
+],
+[
+"op",
+17,
+"Dono do máximo",
+[
+[
+0,
+"mobi"
+],
+[
+1,
+"usuário"
+],
+[
+-10,
+"global"
+],
+[
+-20,
+"contexto"
+]
+]
+],
+[
+"num",
+22,
+"Ordem na pilha de FX"
+]
+],
+"pt": "Barra de saúde do chefe (VARIÁVEL FX)"
+},
+"wf_xtra_varfx_hp": {
+"campos": "Estilo: Barra de saúde; Visualização; Cor ([Dinâmico] Vermelho para Verde), Tamanho, Segmentos; Intervalo de valores Min/Max (0–100); Configurações de visibilidade: Sempre visível / Visível quando a variável atualiza (criada/aumentada/reduzida/não alterada, duração ms, mostrar ao passar o mouse) / Visível ao passar o mouse; Audiência: Todos; Avançadas de intervalo: Substituir mínimo/máximo por variável; Ordem na pilha de FX. Mostra uma barra sobre o usuário/mobi",
+"cat": "Variável",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [
+1,
+2,
+0,
+7,
+0,
+3000,
+0,
+-1,
+-1,
+-1,
+0,
+0,
+0,
+100,
+0,
+0,
+1,
+1,
+0,
+0,
+0,
+0,
+0
+],
+"secondItems": [],
+"userSources": [],
+"variableIds": [
+"0",
+"0",
+"0"
+]
+},
+"tipo": "addons"
+},
+"opcoes": [
+[
+"op",
+6,
+"Estilo",
+[
+[
+0,
+"Barra de saúde"
+],
+[
+1,
+"Corações empilhados"
+],
+[
+2,
+"Termômetro"
+],
+[
+3,
+"Coração único"
+]
+]
+],
+[
+"op",
+7,
+"Cor",
+[
+[
+-1,
+"não aplicável"
+],
+[
+1,
+"Verde"
+],
+[
+2,
+"Verde limão"
+],
+[
+3,
+"Amarelo"
+],
+[
+4,
+"Laranja"
+],
+[
+5,
+"Vermelho"
+],
+[
+6,
+"Ciano"
+],
+[
+7,
+"Azul"
+],
+[
+8,
+"Roxo"
+],
+[
+9,
+"Rosa"
+],
+[
+10,
+"Marrom"
+],
+[
+11,
+"Bege"
+],
+[
+12,
+"Verde-petróleo"
+],
+[
+13,
+"Índigo"
+],
+[
+14,
+"Magenta"
+],
+[
+15,
+"Azul claro"
+],
+[
+16,
+"Laranja fogo"
+],
+[
+17,
+"Verde escuro"
+],
+[
+18,
+"Azul escuro"
+],
+[
+19,
+"Branco"
+],
+[
+100,
+"[Metálico] Bronze"
+],
+[
+101,
+"[Metálico] Prata"
+],
+[
+102,
+"[Metálico] Ouro"
+],
+[
+103,
+"[Metálico] Diamante"
+],
+[
+104,
+"[Metálico] Esmeralda"
+],
+[
+1000,
+"[Dinâmico] Vermelho para Verde"
+],
+[
+1001,
+"[Dinâmico] Progressão de nível"
+],
+[
+1002,
+"[Dinâmico] Cor do Time"
+]
+]
+],
+[
+"op",
+8,
+"Tamanho",
+[
+[
+-1,
+"não aplicável"
+],
+[
+0,
+"Extra pequeno"
+],
+[
+1,
+"Pequeno"
+],
+[
+2,
+"Médio"
+],
+[
+3,
+"Grande"
+],
+[
+4,
+"Extra grande"
+],
+[
+100,
+"Enorme"
+]
+]
+],
+[
+"num",
+20,
+"Segmentos (0 = não especificado)"
+],
+[
+"num",
+11,
+"Mínimo"
+],
+[
+"num",
+13,
+"Máximo"
+],
+[
+"op",
+2,
+"Visibilidade",
+[
+[
+0,
+"Sempre visível"
+],
+[
+1,
+"Quando a variável atualiza"
+],
+[
+2,
+"Ao passar o mouse"
+]
+]
+],
+[
+"bits",
+3,
+"Quando atualiza, mostrar se a variável for",
+[
+[
+0,
+"criada"
+],
+[
+1,
+"aumentada"
+],
+[
+2,
+"reduzida"
+],
+[
+3,
+"não alterada"
+]
+]
+],
+[
+"op",
+4,
+"E ao passar o mouse",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"num",
+5,
+"Duração (ms)"
+],
+[
+"op",
+1,
+"Audiência",
+[
+[
+0,
+"Somente o usuário"
+],
+[
+1,
+"Usuários do mesmo time"
+],
+[
+2,
+"Todos"
+],
+[
+4,
+"Usuários que têm a variável"
+]
+]
+],
+[
+"var",
+2,
+"Variável da audiência"
+],
+[
+"num",
+19,
+"Valor da audiência"
+],
+[
+"op",
+14,
+"Substituir mínimo",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"var",
+0,
+"Variável do mínimo"
+],
+[
+"op",
+16,
+"Dono do mínimo",
+[
+[
+0,
+"mobi"
+],
+[
+1,
+"usuário"
+],
+[
+-10,
+"global"
+],
+[
+-20,
+"contexto"
+]
+]
+],
+[
+"op",
+15,
+"Substituir máximo",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"var",
+1,
+"Variável do máximo"
+],
+[
+"op",
+17,
+"Dono do máximo",
+[
+[
+0,
+"mobi"
+],
+[
+1,
+"usuário"
+],
+[
+-10,
+"global"
+],
+[
+-20,
+"contexto"
+]
+]
+],
+[
+"num",
+22,
+"Ordem na pilha de FX"
+],
+[
+"op",
+9,
+"Visual (o mesmo estilo)",
+[
+[
+10,
+"Barra de saúde"
+],
+[
+11,
+"Coração único"
+],
+[
+12,
+"Corações empilhados"
+],
+[
+13,
+"Termômetro"
+]
+]
+]
+],
+"pt": "Pontos de Saúde (VARIÁVEL FX)"
+},
+"wf_xtra_varfx_levelling": {
+"campos": "Usar com Sistema de Aumento de Nível. Estilo: Nível e barra; Cor dinâmica; Tamanho; Estilo visual: Blocos; Segmentos; visibilidade; ordem",
+"cat": "Variável",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [
+1,
+2,
+0,
+7,
+0,
+3000,
+0,
+-1,
+-1,
+-1,
+0,
+0,
+0,
+100,
+0,
+0,
+1,
+1,
+0,
+0,
+0,
+2,
+0
+],
+"secondItems": [],
+"userSources": [],
+"variableIds": [
+"0",
+"0",
+"0"
+]
+},
+"tipo": "addons"
+},
+"opcoes": [
+[
+"op",
+6,
+"Estilo",
+[
+[
+0,
+"Nível e barra"
+],
+[
+1,
+"Detalhes de nível"
+]
+]
+],
+[
+"op",
+7,
+"Cor",
+[
+[
+-1,
+"não aplicável"
+],
+[
+1,
+"Verde"
+],
+[
+2,
+"Verde limão"
+],
+[
+3,
+"Amarelo"
+],
+[
+4,
+"Laranja"
+],
+[
+5,
+"Vermelho"
+],
+[
+6,
+"Ciano"
+],
+[
+7,
+"Azul"
+],
+[
+8,
+"Roxo"
+],
+[
+9,
+"Rosa"
+],
+[
+10,
+"Marrom"
+],
+[
+11,
+"Bege"
+],
+[
+12,
+"Verde-petróleo"
+],
+[
+13,
+"Índigo"
+],
+[
+14,
+"Magenta"
+],
+[
+15,
+"Azul claro"
+],
+[
+16,
+"Laranja fogo"
+],
+[
+17,
+"Verde escuro"
+],
+[
+18,
+"Azul escuro"
+],
+[
+19,
+"Branco"
+],
+[
+100,
+"[Metálico] Bronze"
+],
+[
+101,
+"[Metálico] Prata"
+],
+[
+102,
+"[Metálico] Ouro"
+],
+[
+103,
+"[Metálico] Diamante"
+],
+[
+104,
+"[Metálico] Esmeralda"
+],
+[
+1000,
+"[Dinâmico] Vermelho para Verde"
+],
+[
+1001,
+"[Dinâmico] Progressão de nível"
+],
+[
+1002,
+"[Dinâmico] Cor do Time"
+]
+]
+],
+[
+"op",
+8,
+"Tamanho",
+[
+[
+-1,
+"não aplicável"
+],
+[
+0,
+"Extra pequeno"
+],
+[
+1,
+"Pequeno"
+],
+[
+2,
+"Médio"
+],
+[
+3,
+"Grande"
+],
+[
+4,
+"Extra grande"
+],
+[
+100,
+"Enorme"
+]
+]
+],
+[
+"num",
+20,
+"Segmentos (0 = não especificado)"
+],
+[
+"num",
+11,
+"Mínimo"
+],
+[
+"num",
+13,
+"Máximo"
+],
+[
+"op",
+2,
+"Visibilidade",
+[
+[
+0,
+"Sempre visível"
+],
+[
+1,
+"Quando a variável atualiza"
+],
+[
+2,
+"Ao passar o mouse"
+]
+]
+],
+[
+"bits",
+3,
+"Quando atualiza, mostrar se a variável for",
+[
+[
+0,
+"criada"
+],
+[
+1,
+"aumentada"
+],
+[
+2,
+"reduzida"
+],
+[
+3,
+"não alterada"
+]
+]
+],
+[
+"op",
+4,
+"E ao passar o mouse",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"num",
+5,
+"Duração (ms)"
+],
+[
+"op",
+1,
+"Audiência",
+[
+[
+0,
+"Somente o usuário"
+],
+[
+1,
+"Usuários do mesmo time"
+],
+[
+2,
+"Todos"
+],
+[
+4,
+"Usuários que têm a variável"
+]
+]
+],
+[
+"var",
+2,
+"Variável da audiência"
+],
+[
+"num",
+19,
+"Valor da audiência"
+],
+[
+"op",
+14,
+"Substituir mínimo",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"var",
+0,
+"Variável do mínimo"
+],
+[
+"op",
+16,
+"Dono do mínimo",
+[
+[
+0,
+"mobi"
+],
+[
+1,
+"usuário"
+],
+[
+-10,
+"global"
+],
+[
+-20,
+"contexto"
+]
+]
+],
+[
+"op",
+15,
+"Substituir máximo",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"var",
+1,
+"Variável do máximo"
+],
+[
+"op",
+17,
+"Dono do máximo",
+[
+[
+0,
+"mobi"
+],
+[
+1,
+"usuário"
+],
+[
+-10,
+"global"
+],
+[
+-20,
+"contexto"
+]
+]
+],
+[
+"num",
+22,
+"Ordem na pilha de FX"
+],
+[
+"op",
+21,
+"Estilo visual",
+[
+[
+1,
+"Mini barra clássica"
+],
+[
+2,
+"Blocos"
+],
+[
+3,
+"Listrada"
+],
+[
+4,
+"Seta"
+]
+]
+]
+],
+"pt": "Progresso de Nível (VARIÁVEL FX)"
+},
+"wf_xtra_varfx_number": {
+"campos": "Estilo: Freeze (número grande); Cor: Verde; Ícone: Nenhum; Alinhamento do Ícone; visibilidade; ordem. Mostra o valor da variável como número sobre o alvo",
+"cat": "Variável",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [
+1,
+2,
+0,
+7,
+0,
+3000,
+0,
+-1,
+-1,
+-1,
+0,
+0,
+0,
+100,
+0,
+0,
+1,
+1,
+0,
+0,
+0,
+0,
+0
+],
+"secondItems": [],
+"userSources": [],
+"variableIds": [
+"0",
+"0",
+"0"
+]
+},
+"tipo": "addons"
+},
+"opcoes": [
+[
+"op",
+6,
+"Estilo",
+[
+[
+0,
+"Freeze"
+],
+[
+1,
+"Shalimar"
+],
+[
+2,
+"Quadradão"
+]
+]
+],
+[
+"op",
+7,
+"Cor",
+[
+[
+-1,
+"não aplicável"
+],
+[
+1,
+"Verde"
+],
+[
+2,
+"Verde limão"
+],
+[
+3,
+"Amarelo"
+],
+[
+4,
+"Laranja"
+],
+[
+5,
+"Vermelho"
+],
+[
+6,
+"Ciano"
+],
+[
+7,
+"Azul"
+],
+[
+8,
+"Roxo"
+],
+[
+9,
+"Rosa"
+],
+[
+10,
+"Marrom"
+],
+[
+11,
+"Bege"
+],
+[
+12,
+"Verde-petróleo"
+],
+[
+13,
+"Índigo"
+],
+[
+14,
+"Magenta"
+],
+[
+15,
+"Azul claro"
+],
+[
+16,
+"Laranja fogo"
+],
+[
+17,
+"Verde escuro"
+],
+[
+18,
+"Azul escuro"
+],
+[
+19,
+"Branco"
+],
+[
+100,
+"[Metálico] Bronze"
+],
+[
+101,
+"[Metálico] Prata"
+],
+[
+102,
+"[Metálico] Ouro"
+],
+[
+103,
+"[Metálico] Diamante"
+],
+[
+104,
+"[Metálico] Esmeralda"
+],
+[
+1000,
+"[Dinâmico] Vermelho para Verde"
+],
+[
+1001,
+"[Dinâmico] Progressão de nível"
+],
+[
+1002,
+"[Dinâmico] Cor do Time"
+]
+]
+],
+[
+"op",
+8,
+"Tamanho",
+[
+[
+-1,
+"não aplicável"
+],
+[
+0,
+"Extra pequeno"
+],
+[
+1,
+"Pequeno"
+],
+[
+2,
+"Médio"
+],
+[
+3,
+"Grande"
+],
+[
+4,
+"Extra grande"
+],
+[
+100,
+"Enorme"
+]
+]
+],
+[
+"num",
+20,
+"Segmentos (0 = não especificado)"
+],
+[
+"num",
+11,
+"Mínimo"
+],
+[
+"num",
+13,
+"Máximo"
+],
+[
+"op",
+2,
+"Visibilidade",
+[
+[
+0,
+"Sempre visível"
+],
+[
+1,
+"Quando a variável atualiza"
+],
+[
+2,
+"Ao passar o mouse"
+]
+]
+],
+[
+"bits",
+3,
+"Quando atualiza, mostrar se a variável for",
+[
+[
+0,
+"criada"
+],
+[
+1,
+"aumentada"
+],
+[
+2,
+"reduzida"
+],
+[
+3,
+"não alterada"
+]
+]
+],
+[
+"op",
+4,
+"E ao passar o mouse",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"num",
+5,
+"Duração (ms)"
+],
+[
+"op",
+1,
+"Audiência",
+[
+[
+0,
+"Somente o usuário"
+],
+[
+1,
+"Usuários do mesmo time"
+],
+[
+2,
+"Todos"
+],
+[
+4,
+"Usuários que têm a variável"
+]
+]
+],
+[
+"var",
+2,
+"Variável da audiência"
+],
+[
+"num",
+19,
+"Valor da audiência"
+],
+[
+"op",
+14,
+"Substituir mínimo",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"var",
+0,
+"Variável do mínimo"
+],
+[
+"op",
+16,
+"Dono do mínimo",
+[
+[
+0,
+"mobi"
+],
+[
+1,
+"usuário"
+],
+[
+-10,
+"global"
+],
+[
+-20,
+"contexto"
+]
+]
+],
+[
+"op",
+15,
+"Substituir máximo",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"var",
+1,
+"Variável do máximo"
+],
+[
+"op",
+17,
+"Dono do máximo",
+[
+[
+0,
+"mobi"
+],
+[
+1,
+"usuário"
+],
+[
+-10,
+"global"
+],
+[
+-20,
+"contexto"
+]
+]
+],
+[
+"num",
+22,
+"Ordem na pilha de FX"
+],
+[
+"texto",
+"Ícone (ex.: ranch.carrot)"
+],
+[
+"op",
+21,
+"Alinhamento",
+[
+[
+0,
+"Esquerda"
+],
+[
+1,
+"Direita"
+],
+[
+2,
+"Ambos os lados"
+]
+]
+]
+],
+"pt": "Exibição de Números (VARIÁVEL FX)"
+},
+"wf_xtra_varfx_prog": {
+"campos": "Estilo: Barra clássica; Cor: Verde; Tamanho; Intervalo Min/Max; visibilidade; ordem",
+"cat": "Variável",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [
+1,
+2,
+0,
+7,
+0,
+3000,
+0,
+-1,
+-1,
+-1,
+0,
+0,
+0,
+100,
+0,
+0,
+1,
+1,
+0,
+0,
+0,
+0,
+0
+],
+"secondItems": [],
+"userSources": [],
+"variableIds": [
+"0",
+"0",
+"0"
+]
+},
+"tipo": "addons"
+},
+"opcoes": [
+[
+"op",
+6,
+"Estilo",
+[
+[
+0,
+"Barra clássica"
+],
+[
+1,
+"Barra em blocos"
+],
+[
+2,
+"Barra listrada"
+],
+[
+3,
+"Barra de seta"
+],
+[
+4,
+"Mini barra clássica"
+]
+]
+],
+[
+"op",
+7,
+"Cor",
+[
+[
+-1,
+"não aplicável"
+],
+[
+1,
+"Verde"
+],
+[
+2,
+"Verde limão"
+],
+[
+3,
+"Amarelo"
+],
+[
+4,
+"Laranja"
+],
+[
+5,
+"Vermelho"
+],
+[
+6,
+"Ciano"
+],
+[
+7,
+"Azul"
+],
+[
+8,
+"Roxo"
+],
+[
+9,
+"Rosa"
+],
+[
+10,
+"Marrom"
+],
+[
+11,
+"Bege"
+],
+[
+12,
+"Verde-petróleo"
+],
+[
+13,
+"Índigo"
+],
+[
+14,
+"Magenta"
+],
+[
+15,
+"Azul claro"
+],
+[
+16,
+"Laranja fogo"
+],
+[
+17,
+"Verde escuro"
+],
+[
+18,
+"Azul escuro"
+],
+[
+19,
+"Branco"
+],
+[
+100,
+"[Metálico] Bronze"
+],
+[
+101,
+"[Metálico] Prata"
+],
+[
+102,
+"[Metálico] Ouro"
+],
+[
+103,
+"[Metálico] Diamante"
+],
+[
+104,
+"[Metálico] Esmeralda"
+],
+[
+1000,
+"[Dinâmico] Vermelho para Verde"
+],
+[
+1001,
+"[Dinâmico] Progressão de nível"
+],
+[
+1002,
+"[Dinâmico] Cor do Time"
+]
+]
+],
+[
+"op",
+8,
+"Tamanho",
+[
+[
+-1,
+"não aplicável"
+],
+[
+0,
+"Extra pequeno"
+],
+[
+1,
+"Pequeno"
+],
+[
+2,
+"Médio"
+],
+[
+3,
+"Grande"
+],
+[
+4,
+"Extra grande"
+],
+[
+100,
+"Enorme"
+]
+]
+],
+[
+"num",
+20,
+"Segmentos (0 = não especificado)"
+],
+[
+"num",
+11,
+"Mínimo"
+],
+[
+"num",
+13,
+"Máximo"
+],
+[
+"op",
+2,
+"Visibilidade",
+[
+[
+0,
+"Sempre visível"
+],
+[
+1,
+"Quando a variável atualiza"
+],
+[
+2,
+"Ao passar o mouse"
+]
+]
+],
+[
+"bits",
+3,
+"Quando atualiza, mostrar se a variável for",
+[
+[
+0,
+"criada"
+],
+[
+1,
+"aumentada"
+],
+[
+2,
+"reduzida"
+],
+[
+3,
+"não alterada"
+]
+]
+],
+[
+"op",
+4,
+"E ao passar o mouse",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"num",
+5,
+"Duração (ms)"
+],
+[
+"op",
+1,
+"Audiência",
+[
+[
+0,
+"Somente o usuário"
+],
+[
+1,
+"Usuários do mesmo time"
+],
+[
+2,
+"Todos"
+],
+[
+4,
+"Usuários que têm a variável"
+]
+]
+],
+[
+"var",
+2,
+"Variável da audiência"
+],
+[
+"num",
+19,
+"Valor da audiência"
+],
+[
+"op",
+14,
+"Substituir mínimo",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"var",
+0,
+"Variável do mínimo"
+],
+[
+"op",
+16,
+"Dono do mínimo",
+[
+[
+0,
+"mobi"
+],
+[
+1,
+"usuário"
+],
+[
+-10,
+"global"
+],
+[
+-20,
+"contexto"
+]
+]
+],
+[
+"op",
+15,
+"Substituir máximo",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"var",
+1,
+"Variável do máximo"
+],
+[
+"op",
+17,
+"Dono do máximo",
+[
+[
+0,
+"mobi"
+],
+[
+1,
+"usuário"
+],
+[
+-10,
+"global"
+],
+[
+-20,
+"contexto"
+]
+]
+],
+[
+"num",
+22,
+"Ordem na pilha de FX"
+]
+],
+"pt": "Barra de Progresso (VARIÁVEL FX)"
+},
+"wf_xtra_varfx_status": {
+"campos": "Estilo: Energia; Tamanho; Estilo visual: Blocos; Segmentos; Intervalo Min/Max; visibilidade; ordem",
+"cat": "Variável",
+"formato": "ok",
+"modelo": {
+"altura": 0.5,
+"e": {
+"config": "",
+"furniSources": [],
+"items": [],
+"options": [
+1,
+2,
+0,
+7,
+0,
+3000,
+0,
+-1,
+-1,
+-1,
+0,
+0,
+0,
+100,
+0,
+0,
+1,
+1,
+0,
+0,
+0,
+0,
+0
+],
+"secondItems": [],
+"userSources": [],
+"variableIds": [
+"0",
+"0",
+"0"
+]
+},
+"tipo": "addons"
+},
+"opcoes": [
+[
+"op",
+6,
+"Estilo",
+[
+[
+0,
+"Energia"
+],
+[
+1,
+"Escudo"
+],
+[
+2,
+"Magia"
+],
+[
+3,
+"Comida"
+],
+[
+4,
+"Resistência"
+],
+[
+5,
+"Veneno"
+],
+[
+6,
+"Mana"
+],
+[
+7,
+"Saúde"
+],
+[
+8,
+"Ouro"
+],
+[
+9,
+"Pedras preciosas"
+],
+[
+10,
+"Honra"
+],
+[
+11,
+"Reputação"
+],
+[
+12,
+"Tempo de recarga"
+],
+[
+13,
+"Tempo restante"
+],
+[
+14,
+"Queimando"
+],
+[
+15,
+"Congelando"
+],
+[
+16,
+"Bateria"
+],
+[
+17,
+"Reparação"
+],
+[
+18,
+"Furtividade"
+],
+[
+19,
+"Aprimoramento"
+],
+[
+20,
+"Poder estrela"
+],
+[
+21,
+"Água"
+]
+]
+],
+[
+"op",
+7,
+"Cor",
+[
+[
+-1,
+"não aplicável"
+],
+[
+1,
+"Verde"
+],
+[
+2,
+"Verde limão"
+],
+[
+3,
+"Amarelo"
+],
+[
+4,
+"Laranja"
+],
+[
+5,
+"Vermelho"
+],
+[
+6,
+"Ciano"
+],
+[
+7,
+"Azul"
+],
+[
+8,
+"Roxo"
+],
+[
+9,
+"Rosa"
+],
+[
+10,
+"Marrom"
+],
+[
+11,
+"Bege"
+],
+[
+12,
+"Verde-petróleo"
+],
+[
+13,
+"Índigo"
+],
+[
+14,
+"Magenta"
+],
+[
+15,
+"Azul claro"
+],
+[
+16,
+"Laranja fogo"
+],
+[
+17,
+"Verde escuro"
+],
+[
+18,
+"Azul escuro"
+],
+[
+19,
+"Branco"
+],
+[
+100,
+"[Metálico] Bronze"
+],
+[
+101,
+"[Metálico] Prata"
+],
+[
+102,
+"[Metálico] Ouro"
+],
+[
+103,
+"[Metálico] Diamante"
+],
+[
+104,
+"[Metálico] Esmeralda"
+],
+[
+1000,
+"[Dinâmico] Vermelho para Verde"
+],
+[
+1001,
+"[Dinâmico] Progressão de nível"
+],
+[
+1002,
+"[Dinâmico] Cor do Time"
+]
+]
+],
+[
+"op",
+8,
+"Tamanho",
+[
+[
+-1,
+"não aplicável"
+],
+[
+0,
+"Extra pequeno"
+],
+[
+1,
+"Pequeno"
+],
+[
+2,
+"Médio"
+],
+[
+3,
+"Grande"
+],
+[
+4,
+"Extra grande"
+],
+[
+100,
+"Enorme"
+]
+]
+],
+[
+"num",
+20,
+"Segmentos (0 = não especificado)"
+],
+[
+"num",
+11,
+"Mínimo"
+],
+[
+"num",
+13,
+"Máximo"
+],
+[
+"op",
+2,
+"Visibilidade",
+[
+[
+0,
+"Sempre visível"
+],
+[
+1,
+"Quando a variável atualiza"
+],
+[
+2,
+"Ao passar o mouse"
+]
+]
+],
+[
+"bits",
+3,
+"Quando atualiza, mostrar se a variável for",
+[
+[
+0,
+"criada"
+],
+[
+1,
+"aumentada"
+],
+[
+2,
+"reduzida"
+],
+[
+3,
+"não alterada"
+]
+]
+],
+[
+"op",
+4,
+"E ao passar o mouse",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"num",
+5,
+"Duração (ms)"
+],
+[
+"op",
+1,
+"Audiência",
+[
+[
+0,
+"Somente o usuário"
+],
+[
+1,
+"Usuários do mesmo time"
+],
+[
+2,
+"Todos"
+],
+[
+4,
+"Usuários que têm a variável"
+]
+]
+],
+[
+"var",
+2,
+"Variável da audiência"
+],
+[
+"num",
+19,
+"Valor da audiência"
+],
+[
+"op",
+14,
+"Substituir mínimo",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"var",
+0,
+"Variável do mínimo"
+],
+[
+"op",
+16,
+"Dono do mínimo",
+[
+[
+0,
+"mobi"
+],
+[
+1,
+"usuário"
+],
+[
+-10,
+"global"
+],
+[
+-20,
+"contexto"
+]
+]
+],
+[
+"op",
+15,
+"Substituir máximo",
+[
+[
+1,
+"sim"
+],
+[
+0,
+"não"
+]
+]
+],
+[
+"var",
+1,
+"Variável do máximo"
+],
+[
+"op",
+17,
+"Dono do máximo",
+[
+[
+0,
+"mobi"
+],
+[
+1,
+"usuário"
+],
+[
+-10,
+"global"
+],
+[
+-20,
+"contexto"
+]
+]
+],
+[
+"num",
+22,
+"Ordem na pilha de FX"
+],
+[
+"op",
+9,
+"Estilo visual",
+[
+[
+2,
+"Blocos"
+],
+[
+3,
+"Listrada"
+],
+[
+4,
+"Seta"
+]
+]
+]
+],
+"pt": "Barra de Status (VARIÁVEL FX)"
+}
+}

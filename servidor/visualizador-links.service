@@ -1,0 +1,35 @@
+# Short links of the Visualizador de Wired (servidor/links.py), behind nginx.
+# The service runs as a user of its own, sees the system read-only, keeps its files only in
+# /var/lib/visualizador-links and can talk to nothing but this machine.
+[Unit]
+Description=Links curtos do Visualizador de Wired
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/python3 -I /opt/visualizador-links/links.py --pasta /var/lib/visualizador-links --porta 8771 --prefixo /visualizador/api
+DynamicUser=yes
+StateDirectory=visualizador-links
+Restart=on-failure
+RestartSec=5
+
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictAddressFamilies=AF_INET AF_INET6
+IPAddressDeny=any
+IPAddressAllow=localhost
+RestrictNamespaces=yes
+RestrictRealtime=yes
+LockPersonality=yes
+SystemCallArchitectures=native
+CapabilityBoundingSet=
+MemoryMax=400M
+TasksMax=64
+
+[Install]
+WantedBy=multi-user.target

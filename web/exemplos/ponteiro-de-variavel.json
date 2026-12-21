@@ -1,0 +1,1119 @@
+{
+ "formato": "visualizador-wired/1",
+ "titulo": "Exemplo: Ponteiro de Variável",
+ "descricao": "Dois stacks ligados por um sinal: o primeiro prepara a variável de contexto, e o segundo usa o Ponteiro de Variável para somar 1 na variável que o contexto indica. As duas marcas mostram o que precisa ser configurado à mão depois de imprimir.",
+ "preset": {
+  "recolorables": [],
+  "wired": {
+   "triggers": [
+    {
+     "options": [
+      0,
+      1,
+      1
+     ],
+     "config": "p zerar",
+     "items": [],
+     "secondItems": [],
+     "furniSources": [],
+     "userSources": [],
+     "variableIds": [],
+     "wiredId": 6
+    },
+    {
+     "options": [
+      0,
+      1,
+      1
+     ],
+     "config": "p a",
+     "items": [],
+     "secondItems": [],
+     "furniSources": [],
+     "userSources": [],
+     "variableIds": [],
+     "wiredId": 13
+    },
+    {
+     "options": [
+      0,
+      1,
+      1
+     ],
+     "config": "p b",
+     "items": [],
+     "secondItems": [],
+     "furniSources": [],
+     "userSources": [],
+     "variableIds": [],
+     "wiredId": 21
+    },
+    {
+     "options": [],
+     "config": "",
+     "items": [
+      1
+     ],
+     "secondItems": [],
+     "furniSources": [
+      100
+     ],
+     "userSources": [],
+     "variableIds": [],
+     "wiredId": 29
+    },
+    {
+     "options": [
+      0,
+      1,
+      1
+     ],
+     "config": "p ver",
+     "items": [],
+     "secondItems": [],
+     "furniSources": [],
+     "userSources": [],
+     "variableIds": [],
+     "wiredId": 33
+    }
+   ],
+   "conditions": [],
+   "effects": [
+    {
+     "options": [
+      1
+     ],
+     "config": "",
+     "items": [],
+     "secondItems": [],
+     "furniSources": [
+      100
+     ],
+     "userSources": [
+      0
+     ],
+     "variableIds": [
+      "900001"
+     ],
+     "delay": 0,
+     "wiredId": 8
+    },
+    {
+     "options": [
+      1
+     ],
+     "config": "",
+     "items": [],
+     "secondItems": [],
+     "furniSources": [
+      100
+     ],
+     "userSources": [
+      0
+     ],
+     "variableIds": [
+      "900002"
+     ],
+     "delay": 0,
+     "wiredId": 9
+    },
+    {
+     "options": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      -10,
+      0
+     ],
+     "config": "",
+     "items": [],
+     "secondItems": [],
+     "furniSources": [
+      0,
+      200
+     ],
+     "userSources": [
+      0,
+      200
+     ],
+     "variableIds": [
+      "900001",
+      "0"
+     ],
+     "delay": 0,
+     "wiredId": 10
+    },
+    {
+     "options": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      -10,
+      0
+     ],
+     "config": "",
+     "items": [],
+     "secondItems": [],
+     "furniSources": [
+      0,
+      200
+     ],
+     "userSources": [
+      0,
+      200
+     ],
+     "variableIds": [
+      "900002",
+      "0"
+     ],
+     "delay": 0,
+     "wiredId": 11
+    },
+    {
+     "options": [
+      0,
+      202,
+      -1
+     ],
+     "config": "P: a e b zerados.",
+     "items": [],
+     "secondItems": [],
+     "furniSources": [],
+     "userSources": [
+      0
+     ],
+     "variableIds": [],
+     "delay": 0,
+     "wiredId": 12
+    },
+    {
+     "options": [
+      -20,
+      0,
+      0,
+      0,
+      0,
+      -10,
+      0
+     ],
+     "config": "",
+     "items": [],
+     "secondItems": [],
+     "furniSources": [
+      0,
+      200
+     ],
+     "userSources": [
+      0,
+      200
+     ],
+     "variableIds": [
+      "900003",
+      "0"
+     ],
+     "delay": 0,
+     "wiredId": 15
+    },
+    {
+     "options": [
+      -20,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "config": "",
+     "items": [
+      2
+     ],
+     "secondItems": [],
+     "furniSources": [
+      0,
+      100
+     ],
+     "userSources": [
+      0,
+      200
+     ],
+     "variableIds": [
+      "900003",
+      "-100"
+     ],
+     "delay": 0,
+     "wiredId": 16
+    },
+    {
+     "options": [
+      0,
+      1
+     ],
+     "config": "",
+     "items": [
+      1
+     ],
+     "secondItems": [],
+     "furniSources": [
+      100,
+      200
+     ],
+     "userSources": [
+      0
+     ],
+     "variableIds": [],
+     "delay": 0,
+     "wiredId": 19
+    },
+    {
+     "options": [
+      0,
+      202,
+      -1
+     ],
+     "config": "P: caixa a = $(pia), contexto = $(pca).",
+     "items": [],
+     "secondItems": [],
+     "furniSources": [],
+     "userSources": [
+      0
+     ],
+     "variableIds": [],
+     "delay": 0,
+     "wiredId": 20
+    },
+    {
+     "options": [
+      -20,
+      0,
+      0,
+      0,
+      0,
+      -10,
+      0
+     ],
+     "config": "",
+     "items": [],
+     "secondItems": [],
+     "furniSources": [
+      0,
+      200
+     ],
+     "userSources": [
+      0,
+      200
+     ],
+     "variableIds": [
+      "900003",
+      "0"
+     ],
+     "delay": 0,
+     "wiredId": 23
+    },
+    {
+     "options": [
+      -20,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "config": "",
+     "items": [
+      3
+     ],
+     "secondItems": [],
+     "furniSources": [
+      0,
+      100
+     ],
+     "userSources": [
+      0,
+      200
+     ],
+     "variableIds": [
+      "900003",
+      "-100"
+     ],
+     "delay": 0,
+     "wiredId": 24
+    },
+    {
+     "options": [
+      0,
+      1
+     ],
+     "config": "",
+     "items": [
+      1
+     ],
+     "secondItems": [],
+     "furniSources": [
+      100,
+      200
+     ],
+     "userSources": [
+      0
+     ],
+     "variableIds": [],
+     "delay": 0,
+     "wiredId": 27
+    },
+    {
+     "options": [
+      0,
+      202,
+      -1
+     ],
+     "config": "P: caixa b = $(pib), contexto = $(pcb).",
+     "items": [],
+     "secondItems": [],
+     "furniSources": [],
+     "userSources": [
+      0
+     ],
+     "variableIds": [],
+     "delay": 0,
+     "wiredId": 28
+    },
+    {
+     "options": [
+      1,
+      1,
+      0,
+      0,
+      1,
+      -10,
+      0
+     ],
+     "config": "",
+     "items": [],
+     "secondItems": [],
+     "furniSources": [
+      0,
+      200
+     ],
+     "userSources": [
+      0,
+      200
+     ],
+     "variableIds": [
+      "900004",
+      "0"
+     ],
+     "delay": 0,
+     "wiredId": 30
+    },
+    {
+     "options": [
+      0,
+      202,
+      -1
+     ],
+     "config": "P: sinal chegou, contexto = $(pcs). Ponteiro somou 1.",
+     "items": [],
+     "secondItems": [],
+     "furniSources": [],
+     "userSources": [
+      0
+     ],
+     "variableIds": [],
+     "delay": 0,
+     "wiredId": 32
+    },
+    {
+     "options": [
+      0,
+      202,
+      -1
+     ],
+     "config": "P: a = $(pa), b = $(pb)",
+     "items": [],
+     "secondItems": [],
+     "furniSources": [],
+     "userSources": [
+      0
+     ],
+     "variableIds": [],
+     "delay": 0,
+     "wiredId": 36
+    }
+   ],
+   "addons": [
+    {
+     "options": [],
+     "config": "",
+     "items": [],
+     "secondItems": [],
+     "furniSources": [],
+     "userSources": [],
+     "variableIds": [],
+     "wiredId": 7
+    },
+    {
+     "options": [],
+     "config": "",
+     "items": [],
+     "secondItems": [],
+     "furniSources": [],
+     "userSources": [],
+     "variableIds": [],
+     "wiredId": 14
+    },
+    {
+     "options": [
+      0,
+      0,
+      0
+     ],
+     "config": "pia",
+     "items": [
+      2
+     ],
+     "secondItems": [],
+     "furniSources": [
+      100
+     ],
+     "userSources": [
+      0
+     ],
+     "variableIds": [
+      "-100"
+     ],
+     "wiredId": 17
+    },
+    {
+     "options": [
+      0,
+      -20,
+      0
+     ],
+     "config": "pca",
+     "items": [],
+     "secondItems": [],
+     "furniSources": [
+      100
+     ],
+     "userSources": [
+      0
+     ],
+     "variableIds": [
+      "900003"
+     ],
+     "wiredId": 18
+    },
+    {
+     "options": [],
+     "config": "",
+     "items": [],
+     "secondItems": [],
+     "furniSources": [],
+     "userSources": [],
+     "variableIds": [],
+     "wiredId": 22
+    },
+    {
+     "options": [
+      0,
+      0,
+      0
+     ],
+     "config": "pib",
+     "items": [
+      3
+     ],
+     "secondItems": [],
+     "furniSources": [
+      100
+     ],
+     "userSources": [
+      0
+     ],
+     "variableIds": [
+      "-100"
+     ],
+     "wiredId": 25
+    },
+    {
+     "options": [
+      0,
+      -20,
+      0
+     ],
+     "config": "pcb",
+     "items": [],
+     "secondItems": [],
+     "furniSources": [
+      100
+     ],
+     "userSources": [
+      0
+     ],
+     "variableIds": [
+      "900003"
+     ],
+     "wiredId": 26
+    },
+    {
+     "options": [
+      0,
+      -20,
+      0
+     ],
+     "config": "pcs",
+     "items": [],
+     "secondItems": [],
+     "furniSources": [
+      100
+     ],
+     "userSources": [
+      0
+     ],
+     "variableIds": [
+      "900003"
+     ],
+     "wiredId": 31
+    },
+    {
+     "options": [
+      0,
+      1,
+      0
+     ],
+     "config": "pa",
+     "items": [],
+     "secondItems": [],
+     "furniSources": [
+      100
+     ],
+     "userSources": [
+      0
+     ],
+     "variableIds": [
+      "900001"
+     ],
+     "wiredId": 34
+    },
+    {
+     "options": [
+      0,
+      1,
+      0
+     ],
+     "config": "pb",
+     "items": [],
+     "secondItems": [],
+     "furniSources": [
+      100
+     ],
+     "userSources": [
+      0
+     ],
+     "variableIds": [
+      "900002"
+     ],
+     "wiredId": 35
+    }
+   ],
+   "selectors": [],
+   "variables": [
+    {
+     "options": [
+      10,
+      1
+     ],
+     "config": "p_a",
+     "items": [],
+     "secondItems": [],
+     "furniSources": [],
+     "userSources": [],
+     "variableIds": [],
+     "variableId": "900001",
+     "wiredId": 2
+    },
+    {
+     "options": [
+      10,
+      1
+     ],
+     "config": "p_b",
+     "items": [],
+     "secondItems": [],
+     "furniSources": [],
+     "userSources": [],
+     "variableIds": [],
+     "variableId": "900002",
+     "wiredId": 3
+    },
+    {
+     "options": [
+      1
+     ],
+     "config": "p_ctx",
+     "items": [],
+     "secondItems": [],
+     "furniSources": [],
+     "userSources": [],
+     "variableIds": [],
+     "variableId": "",
+     "wiredId": 4
+    },
+    {
+     "options": [
+      1
+     ],
+     "config": "p_ptr",
+     "items": [],
+     "secondItems": [],
+     "furniSources": [],
+     "userSources": [],
+     "variableIds": [
+      "900003"
+     ],
+     "variableId": "",
+     "wiredId": 5
+    }
+   ],
+   "variables_map": {
+    "p_a": "900001",
+    "p_b": "900002",
+    "p_ctx": "900003",
+    "p_ptr": "900004"
+   }
+  },
+  "bindings": [],
+  "furni": [
+   {
+    "rotation": 0,
+    "name": "wf_antenna2[0]",
+    "className": "wf_antenna2",
+    "location": {
+     "x": 5,
+     "y": 1,
+     "z": 0
+    },
+    "id": 1
+   },
+   {
+    "rotation": 0,
+    "name": "wf_var_user[0]",
+    "className": "wf_var_user",
+    "location": {
+     "x": 0,
+     "y": 1,
+     "z": 0.0
+    },
+    "id": 2
+   },
+   {
+    "rotation": 0,
+    "name": "wf_var_user[1]",
+    "className": "wf_var_user",
+    "location": {
+     "x": 1,
+     "y": 1,
+     "z": 0.0
+    },
+    "id": 3
+   },
+   {
+    "rotation": 0,
+    "name": "wf_var_context[0]",
+    "className": "wf_var_context",
+    "location": {
+     "x": 2,
+     "y": 1,
+     "z": 0.0
+    },
+    "id": 4
+   },
+   {
+    "rotation": 0,
+    "name": "wf_var_pointer[0]",
+    "className": "wf_var_pointer",
+    "location": {
+     "x": 3,
+     "y": 1,
+     "z": 0.0
+    },
+    "id": 5
+   },
+   {
+    "rotation": 0,
+    "name": "wf_trg_says_something[0]",
+    "className": "wf_trg_says_something",
+    "location": {
+     "x": 0,
+     "y": 0,
+     "z": 0.0
+    },
+    "id": 6
+   },
+   {
+    "rotation": 0,
+    "name": "wf_xtra_exec_in_order[0]",
+    "className": "wf_xtra_exec_in_order",
+    "location": {
+     "x": 0,
+     "y": 0,
+     "z": 0.65
+    },
+    "id": 7
+   },
+   {
+    "rotation": 0,
+    "name": "wf_act_remove_var[0]",
+    "className": "wf_act_remove_var",
+    "location": {
+     "x": 0,
+     "y": 0,
+     "z": 1.02
+    },
+    "id": 8
+   },
+   {
+    "rotation": 0,
+    "name": "wf_act_remove_var[1]",
+    "className": "wf_act_remove_var",
+    "location": {
+     "x": 0,
+     "y": 0,
+     "z": 1.67
+    },
+    "id": 9
+   },
+   {
+    "rotation": 0,
+    "name": "wf_act_give_var[0]",
+    "className": "wf_act_give_var",
+    "location": {
+     "x": 0,
+     "y": 0,
+     "z": 2.32
+    },
+    "id": 10
+   },
+   {
+    "rotation": 0,
+    "name": "wf_act_give_var[1]",
+    "className": "wf_act_give_var",
+    "location": {
+     "x": 0,
+     "y": 0,
+     "z": 2.97
+    },
+    "id": 11
+   },
+   {
+    "rotation": 0,
+    "name": "wf_act_show_message[0]",
+    "className": "wf_act_show_message",
+    "location": {
+     "x": 0,
+     "y": 0,
+     "z": 3.62
+    },
+    "id": 12
+   },
+   {
+    "rotation": 0,
+    "name": "wf_trg_says_something[1]",
+    "className": "wf_trg_says_something",
+    "location": {
+     "x": 1,
+     "y": 0,
+     "z": 0.0
+    },
+    "id": 13
+   },
+   {
+    "rotation": 0,
+    "name": "wf_xtra_exec_in_order[1]",
+    "className": "wf_xtra_exec_in_order",
+    "location": {
+     "x": 1,
+     "y": 0,
+     "z": 0.65
+    },
+    "id": 14
+   },
+   {
+    "rotation": 0,
+    "name": "wf_act_give_var[2]",
+    "className": "wf_act_give_var",
+    "location": {
+     "x": 1,
+     "y": 0,
+     "z": 1.02
+    },
+    "id": 15
+   },
+   {
+    "rotation": 0,
+    "name": "wf_act_change_var_val[0]",
+    "className": "wf_act_change_var_val",
+    "location": {
+     "x": 1,
+     "y": 0,
+     "z": 1.67
+    },
+    "id": 16
+   },
+   {
+    "rotation": 0,
+    "name": "wf_xtra_text_output_variable[0]",
+    "className": "wf_xtra_text_output_variable",
+    "location": {
+     "x": 1,
+     "y": 0,
+     "z": 2.32
+    },
+    "id": 17
+   },
+   {
+    "rotation": 0,
+    "name": "wf_xtra_text_output_variable[1]",
+    "className": "wf_xtra_text_output_variable",
+    "location": {
+     "x": 1,
+     "y": 0,
+     "z": 2.69
+    },
+    "id": 18
+   },
+   {
+    "rotation": 0,
+    "name": "wf_act_send_signal[0]",
+    "className": "wf_act_send_signal",
+    "location": {
+     "x": 1,
+     "y": 0,
+     "z": 3.06
+    },
+    "id": 19
+   },
+   {
+    "rotation": 0,
+    "name": "wf_act_show_message[1]",
+    "className": "wf_act_show_message",
+    "location": {
+     "x": 1,
+     "y": 0,
+     "z": 3.71
+    },
+    "id": 20
+   },
+   {
+    "rotation": 0,
+    "name": "wf_trg_says_something[2]",
+    "className": "wf_trg_says_something",
+    "location": {
+     "x": 2,
+     "y": 0,
+     "z": 0.0
+    },
+    "id": 21
+   },
+   {
+    "rotation": 0,
+    "name": "wf_xtra_exec_in_order[2]",
+    "className": "wf_xtra_exec_in_order",
+    "location": {
+     "x": 2,
+     "y": 0,
+     "z": 0.65
+    },
+    "id": 22
+   },
+   {
+    "rotation": 0,
+    "name": "wf_act_give_var[3]",
+    "className": "wf_act_give_var",
+    "location": {
+     "x": 2,
+     "y": 0,
+     "z": 1.02
+    },
+    "id": 23
+   },
+   {
+    "rotation": 0,
+    "name": "wf_act_change_var_val[1]",
+    "className": "wf_act_change_var_val",
+    "location": {
+     "x": 2,
+     "y": 0,
+     "z": 1.67
+    },
+    "id": 24
+   },
+   {
+    "rotation": 0,
+    "name": "wf_xtra_text_output_variable[2]",
+    "className": "wf_xtra_text_output_variable",
+    "location": {
+     "x": 2,
+     "y": 0,
+     "z": 2.32
+    },
+    "id": 25
+   },
+   {
+    "rotation": 0,
+    "name": "wf_xtra_text_output_variable[3]",
+    "className": "wf_xtra_text_output_variable",
+    "location": {
+     "x": 2,
+     "y": 0,
+     "z": 2.69
+    },
+    "id": 26
+   },
+   {
+    "rotation": 0,
+    "name": "wf_act_send_signal[1]",
+    "className": "wf_act_send_signal",
+    "location": {
+     "x": 2,
+     "y": 0,
+     "z": 3.06
+    },
+    "id": 27
+   },
+   {
+    "rotation": 0,
+    "name": "wf_act_show_message[2]",
+    "className": "wf_act_show_message",
+    "location": {
+     "x": 2,
+     "y": 0,
+     "z": 3.71
+    },
+    "id": 28
+   },
+   {
+    "rotation": 0,
+    "name": "wf_trg_recv_signal[0]",
+    "className": "wf_trg_recv_signal",
+    "location": {
+     "x": 3,
+     "y": 0,
+     "z": 0.0
+    },
+    "id": 29
+   },
+   {
+    "rotation": 0,
+    "name": "wf_act_change_var_val[2]",
+    "className": "wf_act_change_var_val",
+    "location": {
+     "x": 3,
+     "y": 0,
+     "z": 0.65
+    },
+    "id": 30
+   },
+   {
+    "rotation": 0,
+    "name": "wf_xtra_text_output_variable[4]",
+    "className": "wf_xtra_text_output_variable",
+    "location": {
+     "x": 3,
+     "y": 0,
+     "z": 1.3
+    },
+    "id": 31
+   },
+   {
+    "rotation": 0,
+    "name": "wf_act_show_message[3]",
+    "className": "wf_act_show_message",
+    "location": {
+     "x": 3,
+     "y": 0,
+     "z": 1.67
+    },
+    "id": 32
+   },
+   {
+    "rotation": 0,
+    "name": "wf_trg_says_something[3]",
+    "className": "wf_trg_says_something",
+    "location": {
+     "x": 4,
+     "y": 0,
+     "z": 0.0
+    },
+    "id": 33
+   },
+   {
+    "rotation": 0,
+    "name": "wf_xtra_text_output_variable[5]",
+    "className": "wf_xtra_text_output_variable",
+    "location": {
+     "x": 4,
+     "y": 0,
+     "z": 0.65
+    },
+    "id": 34
+   },
+   {
+    "rotation": 0,
+    "name": "wf_xtra_text_output_variable[6]",
+    "className": "wf_xtra_text_output_variable",
+    "location": {
+     "x": 4,
+     "y": 0,
+     "z": 1.02
+    },
+    "id": 35
+   },
+   {
+    "rotation": 0,
+    "name": "wf_act_show_message[4]",
+    "className": "wf_act_show_message",
+    "location": {
+     "x": 4,
+     "y": 0,
+     "z": 1.39
+    },
+    "id": 36
+   }
+  ]
+ },
+ "nomes": {
+  "0,1": "p_a",
+  "1,1": "p_b",
+  "2,1": "p_ctx",
+  "3,1": "p_ptr",
+  "0,0": "P_ZERAR",
+  "1,0": "P_A",
+  "2,0": "P_B",
+  "3,0": "P_SOMA",
+  "4,0": "P_VER"
+ },
+ "marcas": [
+  {
+   "id": 5,
+   "tipo": "mao",
+   "texto": "O servidor recusa o Ponteiro na impressão (aviso missing_variable). Abra a caixa e configure à mão: alvo Usuário, nome p_ptr, Variável de contexto identificadora p_ctx. Pronto.",
+   "n": 1
+  },
+  {
+   "id": 30,
+   "tipo": "mao",
+   "texto": "Esta caixa usa o Ponteiro p_ptr e fica sem variável depois da impressão. Configure o Ponteiro primeiro, depois escolha p_ptr aqui e clique em Pronto.",
+   "n": 2
+  }
+ ],
+ "deslocamento": {
+  "x": 1,
+  "y": 1
+ }
+}

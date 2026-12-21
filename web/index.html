@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Veja stacks de wired do Habbo em 3D: abra um preset do G-Presets, leia a configuração de cada caixa, monte à mão e compartilhe por link.">
+<!-- where this copy of the site has its short-link service (servidor/links.py); take the line out if it has none -->
+<meta name="vw-links" content="api/links">
+<title>Visualizador de Wired</title>
+<link rel="icon" href="data:image/png;base64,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">
+<link rel="stylesheet" href="estilo.css?v=ea4d918634">
+</head>
+<body>
+<header id="topo">
+  <div class="marca">
+    <a id="bt-inicio" class="casa" href="./" title="Voltar à tela inicial"><img class="logo" src="data:image/png;base64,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" alt="" width="30" height="30"><span class="site">Visualizador de Wired</span></a>
+    <strong id="titulo"></strong>
+  </div>
+  <div class="busca"><input id="busca" type="search" placeholder="Buscar caixa, mobi ou variável…" autocomplete="off" spellcheck="false"><span id="busca-n"></span></div>
+  <div class="acoes">
+    <button id="bt-novo" title="Começar um stack do zero"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg><span>Novo</span></button>
+    <button id="bt-abrir" title="Abrir um preset do G-Presets ou um pacote (.json)"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1.5 12.5v-9h4l1.5 2h7.5v7z"/></svg><span>Abrir</span></button>
+    <button id="bt-editar" title="Montar e configurar caixas à mão"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 13.5l.6-3 7.6-7.6 2.4 2.4-7.6 7.6zM9.4 4.2l2.4 2.4"/></svg><span>Editar</span></button>
+    <button id="bt-desfazer" title="Desfazer (Ctrl+Z)" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 3L2.5 6l3 3M2.5 6h7a4 4 0 0 1 0 8H6"/></svg><span>Desfazer</span></button>
+    <div class="compartilhar">
+      <button id="bt-compartilhar" class="primario" title="Gerar um link que já leva o preset dentro"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6.8 9.2a3 3 0 0 0 4.2 0l2.3-2.3a3 3 0 0 0-4.2-4.2L8 3.8M9.2 6.8a3 3 0 0 0-4.2 0L2.7 9.1a3 3 0 0 0 4.2 4.2L8 12.2"/></svg><span>Compartilhar</span></button>
+      <div id="menu-link" class="menu" hidden>
+        <strong>Link para compartilhar</strong>
+        <p class="sub">O preset vai dentro do link: quem abrir vê tudo (caixas, nomes, marcas e anotações) e pode baixar o preset em Exportar.</p>
+        <div class="linha"><input id="link-url" readonly><button id="bt-copiar" class="primario">Copiar link</button></div>
+        <p id="link-info" class="sub"></p>
+        <div id="curto" class="curto" hidden>
+          <button id="bt-encurtar">Encurtar link</button>
+          <p class="sub">O link curto cabe em qualquer mensagem. Para ele existir, o preset fica guardado neste site, e sai do ar se ninguém abrir o link por um ano.</p>
+        </div>
+      </div>
+    </div>
+    <div class="exportar">
+      <button id="bt-exportar" title="Baixar o que está na tela"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8M4.5 6.5L8 10l3.5-3.5M2.5 13.5h11"/></svg><span>Exportar</span></button>
+      <div id="menu-exportar" class="menu" hidden>
+        <button id="bt-preset"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5l6 3v7l-6 3-6-3v-7zM2 4.5l6 3 6-3M8 7.5v7"/></svg><span><b>Preset do G-Presets</b> (.json)<small>vai para a pasta <code>presets</code> do G-Presets e é impresso com <code>:ip</code>; o canto fica no piso do <code>:ip</code></small></span></button>
+        <button id="bt-pacote"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 1.5h6l3 3v10h-9zM9.5 1.5v3h3M5.5 8.5h5M5.5 11h5"/></svg><span><b>Pacote do visualizador</b> (.json)<small>guarda também nomes, marcas, anotações e passos; abre de novo aqui</small></span></button>
+        <button id="bt-png"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1.5 3.5h13v9h-13zM1.5 10.5l3.5-3 3 2.5 2.5-2 4 3"/><circle cx="10.6" cy="6" r=".9"/></svg><span><b>Imagem</b> (.png)<small>o que está na tela agora</small></span></button>
+      </div>
+    </div>
+    <input id="arquivo" type="file" accept=".json,application/json" hidden>
+  </div>
+</header>
+<main>
+  <section id="palco">
+    <canvas id="tela"></canvas>
+    <div id="paleta" hidden>
+      <strong class="paleta-titulo">Caixas e mobis</strong>
+      <input id="paleta-busca" type="search" placeholder="Procurar caixa ou mobi…" autocomplete="off" spellcheck="false">
+      <div id="paleta-cats"></div>
+      <div id="paleta-lista"></div>
+      <p class="sub">Escolha uma caixa e clique no chão ou num stack para colocar em cima. <kbd>Esc</kbd> solta a ferramenta.<br>Como no jogo: <kbd>Alt</kbd> + clique move a caixa, <kbd>Ctrl</kbd> + clique remove.</p>
+    </div>
+    <div id="aviso-edicao" hidden></div>
+    <div id="dica" hidden></div>
+    <div id="toast" role="alert" hidden><span id="toast-txt"></span><button id="toast-x" title="Fechar" aria-label="Fechar">×</button></div>
+    <div id="zoom">
+      <button data-z="+" title="Aproximar" aria-label="Aproximar">+</button>
+      <button data-z="-" title="Afastar" aria-label="Afastar">−</button>
+      <button data-z="0" title="Ver tudo" aria-label="Ver tudo">⤢</button>
+    </div>
+    <div id="vazio">
+      <div class="inicio">
+        <img class="inicio-logo" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAAAzCAYAAAAn3w6xAAAISklEQVR4nN2af0xVZRjHvwcPpKigovcS3JQQKCo1yBxI4Za6yBUup20015r9WqYtV+uv5pj/5Nq0ZklzJXPFYk77sdySMl3oEGYkqSkG/gZMKKW0QLzKbc/7nvfc95x7zv15uFDf7fLecy73nPP5vs/zvM85AAyvfNpr2KQM03kZ9Acr5rONVdV7h+16lOEEJ3X3XmOje+J4YURcr0kZQeDDcm3KSAD/sPVYwBdfzp8Rl2tURgL4Kwf367/3fE4+GwtcU+JihDJSwM0GCA21EcpIAbczYKiNUEcKuJ3aOzvYWN3TaTjWy/kzfE4YocYDvKXnd3x8qjUq8LI8ADeB+v2n2fZqACtcHseMUIcaPFIZwAFcusrHMbP42H/kNODy6MeO1Qh1pID7TrWzsWxJgQE8PYWP/fv4OOYev0lOpIYa6rriBZ5YCEvwujY+3pan4Fa/D/0nAHj8EVK/7zQSsqdj9S8tdkYENUO1u65Ii5tV9ZZnikCVnNxAcCrqicCtyxq4h1+VAM/13MGOM9Dm01OhLM3/OW1TWpAJ799XYFgppHsN26hQYwUPJ49JDUmA93C7/8R3J0BJHMQtbcZHZ6ayse6MH1w+lr8GAHUevzHwAq/NLUXuZFcAOKmn9xrWPjkHLn79AUaoQwkuwplEMyzC3HsYuHlyEAnTgCT3BCSoWmgTeJERvCybX2X9Pn8qoI+/L5jqwWp3FpbkzbMEJxG4EBnRePI89rR260aoBB/rckbh3D56XAC4yGNaxkal+MOcjEgcn8pmc+Avfi0Uwlbg5hpAZhF47uQpbMY3hgFO+wicVHz3NCwuvo+9X1W918cioKRoDtvxxe69ERU3uYCVZQWCGyLgKjeBwL3XAO8VY1gPnuHr/IKS6VBH+QypQKYQeNXMUqQmqWHPuBlcfJaTxaOMxAzYUL0d3X/9g3fWrEDBi28HhLq5wJkrN83spUmB4OnJ/iQbnZXKoAk+UbtG2ibJRnx/3meoASSa8TXpHpTnzncE/NuDh62L4Ibq7WycP+F2Nm6eW2qIAJoJgpfBSaPSOLwBXCpoDK7TDyrArYwQFZ7O9VQhP1G0oW4F/nf/AMaNuS3QgPbua3CnjmXvi443srHp3mL+2R89bKQcp2ougxsiwAQuz+KBJIV3cQhuxKVEYE0xrYVAebZ1VY8F/KP6X9m+NWUz/Qa0dl3Bs6++iV1b39MPerXlCIoA9HWcw+nHy9m+77qBLfkevNS6SwdnRqRweCtwIZHj1Mn1nwQwEGjEzgd5xJVnOxPqn+9t1GdbgBfeMQGHO/7Uj6HSj/zMSdi26R08lJeOn6QP/9y+A2PmAAtbgd4+oPkBbsQWPMFGYQQta3U+a3B9Hb+HNzyU56Lqi4j4alkpcAuO5TiBC71bd1QHJ6WN84e/IQVy3f4TmDW+9RzuSiMjvjYYsaqXG7GpsAu5Lh62QnbruFjuSJvLlzoe6kJixgX8vHunov74hRjuBr3ciPMJv2NhMkARfbSsgn1EXZgolnbruAxu17I6EepixknNzc1snD17Npt58+xH9zzgBnDy0x+RkJdnWSypgLVe7jT08qQDPZ2Og8szbgn+zHNo/mSrvp+OIY7nyBOhqy08oQ3FchD4oQt4qtBlaKAIPm4z/sxz+r6zbVrRAQLgnXgkphfLxY9OYTVCTg2xfG582PkGRgbf8dlW3Jk3SwcvemM9ms9cwM0vqtj+YFJD0t0I0yYv8EfdOeTk5GJmXS3bRRGROWWao+u4uaqLJY3gR5c8gfuLS/h29lQ0SRFgFf62jZBBSbSII2z1nGrHY1qnOLPxawPIwZYTMTcwAlyu6sue1kK+hK9KJIoAWVbwQRshXTeAs11Ahv40OriKCxNx8bKXvXfPAKhXqvlmP7vXeL3iMd2IaBoYGVxEws6dO9m4aNEiJCcno9m9hYN1d9BNqPHa7Ipgvk0jRJW+/+c2jOWP5HGWvptpPOhgm1buNV267EWG1iI3SXeDpA21u1mUCTNOnesIWdzCASetX79eB7/esIvB73jrVcP5tWcBgQZYNUIpBbNYlScTXGmT0XDM/zRHhqdOsf+Qfx/BX9Ra5IkZwG9SiolzXPl7gEXF8kWltsUtUnAhghfgIjUW5rt18Bfm3RVwM6TUNJ1h96DLi7L5Ly/guTTpe97q4kIXXNrzvBONwR98EnyGdlu8W2vGRIpRlMl1hiJCpEUs4Onp6Vi5ciVbDazA6SXAqaZIK4iiSs/IfDVN/G6GjCDVaEZAMyLjQheLiIBVQhILfy/QcAxIfiQL16UUC9ZuC3gB/sv5blbhQ4HLsgIXd30mcMEMwwJXUcHX75raWt0Iytc9khEpUzP1BkjUCIM0eIqYi9LuUPBCBC5aVnqGt3TpUvT19QUFFzLPuJAAr6ysNIxmA5Ta2lpfOEaI1BA1gtRwrBexSoCLak0vgqLqLlRVVWX7fTO4WEEswAOeChs+CGYE27YwQtQIq2IZrmRwGYrSgFJg27Ztlt+j/BehHmLGQ/5dICwjaFaomMlGXNRqhDAiGsngZMa6Lw/p8CIFRPgTtDkaIgEXUkNck6URtTZGyMUy1igIBU8zLptA8JGAR3ozpAQzwqpYRivRrASDl/OctqMBj/ZuUImmRpgboVAS1X/t2rWWMx9NqNtJjfQL0dQIu0YoVBFct26dbgLBxxLqdlKj/WIkNYIUTiMk9+qiqpMJQk6CO/pABGHUiHDCP4IGxrH/FFPhrEKmhp1oxs0PPYYSfKgMCCsiHtBueMwKp3P7r8pHr4qKCvYS2wvz3fSneX27srKSveL5b/QK4ivLiPg/znjYERHvGR9p8g03+L9NaupPyBXZQAAAAABJRU5ErkJggg==" alt="" width="68" height="68">
+        <h1>Veja seus stacks de wired em 3D</h1>
+        <p class="lead">Abra um preset do G-Presets e confira cada caixa no lugar, com a configuração e os mobis que ela escolhe.</p>
+        <div class="solte">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M7.5 8.5L12 4l4.5 4.5M4 15v4.5h16V15"/></svg>
+          <strong>Solte um arquivo .json aqui</strong>
+          <span>preset do G-Presets (o arquivo que o <code>:ep</code> salva) ou pacote do visualizador</span>
+          <div class="inicio-botoes">
+            <button id="bt-escolher" class="primario">Escolher arquivo</button>
+            <button id="bt-comecar">Montar do zero</button>
+            <button id="bt-rascunho" hidden>Continuar o rascunho</button>
+          </div>
+        </div>
+        <ul class="inicio-pontos">
+          <li><b>Entenda</b>Clique numa caixa para ler a configuração dela, com os mesmos campos da janela do jogo.</li>
+          <li><b>Monte</b>Ponha as caixas à mão, configure e baixe o preset para imprimir com <code>:ip</code>.</li>
+          <li><b>Compartilhe</b>Um link leva o preset inteiro: ninguém precisa trocar arquivo.</li>
+        </ul>
+        <p class="inicio-pe">Nada sai do seu computador: o arquivo é lido só no navegador.<br>Projeto de fã, sem ligação com o Habbo ou a Sulake.</p>
+      </div>
+    </div>
+  </section>
+  <aside id="painel">
+    <div id="resumo"></div>
+    <details id="sec-passos" open hidden><summary>Passo a passo</summary><div id="passos"></div></details>
+    <details id="sec-marcas" open hidden><summary>Para mexer <span id="marcas-n"></span></summary><div id="marcas"></div></details>
+    <details id="sec-sel" open><summary>Selecionado</summary><div id="selecionado"><p class="sub">Clique numa caixa ou mobi.</p></div></details>
+    <details id="sec-ver"><summary>Exibição</summary>
+      <div class="opcoes">
+        <label class="linha">Afastar os stacks <input id="op-espaco" type="range" min="1" max="3" step="0.25" value="1"></label>
+        <label class="linha">Afastar as linhas no X <input id="op-fx" type="range" min="1" max="4" step="0.25" value="1"></label>
+        <label class="linha">Afastar as linhas no Y <input id="op-fy" type="range" min="1" max="4" step="0.25" value="1"></label>
+        <label class="linha">Transparência em volta do selecionado <select id="op-area">
+          <option value="0">desligada</option><option value="3">3 × 3</option><option value="5" selected>5 × 5</option>
+          <option value="7">7 × 7</option><option value="9">9 × 9</option><option value="11">11 × 11</option><option value="999">todos os outros stacks</option>
+        </select></label>
+        <label class="chave"><input id="op-rotulos" type="checkbox" checked><span>Nomes dos stacks</span></label>
+        <label class="chave"><input id="op-coords" type="checkbox" checked><span>Coordenadas no chão</span></label>
+        <label class="chave"><input id="op-chao" type="checkbox" checked><span>Chão</span></label>
+        <label class="chave"><input id="op-marcados" type="checkbox"><span>Destacar só o que é para mexer</span></label>
+        <label class="origem"><span>Piso do <code>:ip</code> (canto do preset)</span><span class="campos">y<input id="op-oy" type="number" value="1"> x<input id="op-ox" type="number" value="1"></span></label>
+      </div>
+    </details>
+    <details id="sec-ajuda"><summary>Como ler</summary>
+      <ul class="ajuda">
+        <li>As coordenadas são as do quarto, no formato <b>y:x</b>. O canto do preset fica no piso onde você dá o <code>:ip</code> (normalmente <b>y1:x1</b>).</li>
+        <li>As caixas de um stack contam <b>de baixo para cima</b>: o ativador, embaixo, é a caixa 1.</li>
+        <li>Cores: <span class="pill mao">vermelho</span> configurar à mão, <span class="pill conferir">amarelo</span> conferir, <span class="pill info">azul</span> informação.</li>
+        <li>Arraste para mover, use a roda do mouse para o zoom. Clique numa caixa para ver a configuração e os mobis que ela escolhe.</li>
+        <li>Para ver o que está atrás, use os controles de Exibição: afastar os stacks, ou só as linhas no X ou no Y.</li>
+        <li>No modo <b>Editar</b>: escolha uma caixa na paleta e clique no chão ou num stack. Clique numa caixa para configurar. Como no jogo, <kbd>Alt</kbd> + clique pega a caixa para mover (o clique seguinte solta) e <kbd>Ctrl</kbd> + clique remove. <kbd>Delete</kbd> apaga a selecionada, <kbd>Ctrl+Z</kbd> desfaz.</li>
+      </ul>
+    </details>
+  </aside>
+</main>
+<!--EMBUTIDO-->
+<script src="visualizador.js?v=4b0b876747"></script>
+</body>
+</html>

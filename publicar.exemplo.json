@@ -1,0 +1,6 @@
+{
+  "ssh": "usuario@seu-servidor",
+  "site": "/var/www/visualizador",
+  "servico": "/opt/visualizador-links",
+  "unidade": "visualizador-links"
+}
